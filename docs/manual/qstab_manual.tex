@@ -43,22 +43,23 @@
 \end{tikzpicture}
 \vfill
 \lead{Read with MATLAB open} The eleven introductory experiments have executable keys and use ordinary arrays or component structures. The interval article study adds 24 source-linked groups and saved comparison reports. Native MATLAB quaternion input is supported.\par
-\vspace{6mm}{\sffamily Version 0.20.0 \enspace / \enspace 27 November 2026}\par
-{\small\color{muted}Native MATLAB R2024b Update 2 validation records 748/748 public regression checks for 0.20.0-rc.1. The corrected 0.20.0-rc.2 passed 32/32 targeted checks and all 13 article groups with 139 comparisons and fresh exact proofs; all 221 recorded MATLAB source hashes match that candidate. Version 0.20.0 changes version text, documentation and metadata only. It has not been rerun in MATLAB after final packaging. See the validation ledger for the separate interval evidence.}\par
+\vspace{6mm}{\sffamily Version 0.20.1 \enspace / \enspace 15 December 2026}\par
+{\small\color{muted}Includes the JFI scalar polytope study: feedback-gain thresholds, a prescribed decay rate and independent rational certificate checks. Existing nominal and robust numerical algorithms retain their documented scope. Detailed source and execution evidence is in the validation ledger.}\par
+\smallskip{\small This work was co-funded by the European Union under the project ROBOPROX\\(reg. no. CZ.02.01.01/00/22\_008/0004590).\par}
 \clearpage
 {\setlength{\parskip}{0pt}\tableofcontents}
 \bigskip
 \lead{Example key} In the Command Window enter \m{qstab\_guide\_example('G04')}, replacing \m{G04} with the question you want to explore.
 \par\smallskip\begin{tabularx}{\linewidth}{@{}lYlY@{}}\toprule
 Key & Experiment & Key & Experiment\\\midrule
-G01 & Algebraic zero vs. point value & G07 & Six-generator cubic from the paper\\
+G01 & Algebraic zero vs. point value & G07 & Cubic from preprint version 1.0\\
 G02 & Delay reversal with grade & G08 & Certificate and witness\\
 G03 & Matrix right eigenpairs & G09 & Ball vs. component box\\
 G04 & First loss and later re-entry & G10 & Explore a random interval\\
 G05 & Line vs. independent box & G11 & Physical window and global radius\\
 G06 & Coarse and localized hulls &&\\\bottomrule
 \end{tabularx}\par
-\vfill\lead{Choose a route} For a first run read Sections~\ref{sec:start}--\ref{sec:nominal}. For a polytopic study begin with Sections~\ref{sec:families}, \ref{sec:poly} and~\ref{sec:paper}. For the interval article use Section~\ref{sec:intervalstudy}; for the scalar one-parameter article use Section~\ref{sec:oneparameterstudy}. For existing project data use the function directory in Section~\ref{sec:directory}, then consult the named MATLAB help entry for options.
+\vfill\lead{Choose a route} For a first run read Sections~\ref{sec:start}--\ref{sec:nominal}. For a polytopic study begin with Sections~\ref{sec:families} and~\ref{sec:poly}; the new JFI study is in Section~\ref{sec:jfistudy}, and Section~\ref{sec:paper} retains the earlier cubic example. For the interval article use Section~\ref{sec:intervalstudy}; for the scalar one-parameter article use Section~\ref{sec:oneparameterstudy}. For existing project data use the function directory in Section~\ref{sec:directory}, then consult the named MATLAB help entry for options.
 \topic{Install, run and inspect}{sec:start}
 Unpack the distribution into a writable folder. Open the directory containing \m{qstab\_setup.m}; it is the package root. In a normal public MATLAB session:
 \begin{lstlisting}
@@ -179,8 +180,8 @@ Use $p_t=s+1+t\qj$, $-2\le t\le2$. At $s=0$ the actual norm values are $1+t^2$, 
 \draw[line width=3pt,ink] (1,.5)--(5,.5);\node[right] at (5.15,.5){\small actual norm values};
 \end{tikzpicture}\end{center}
 In \m{valueset}, \m{Weights} uses \emph{one row per member}. In \m{valueenclosure}, each matrix in \m{VertexCells} uses \emph{one column per local vertex}, expressed in the coordinates of the original generators. A user-specified subdivision must cover the family if its union is to describe all members. This calculation proves exclusion at one frequency only.
-\topic{A cubic from the polytope study}{sec:paper}
-Six quaternion polynomials illustrate why a false zero in an outer hull matters for a control model. Write $A=s+1+\unit$, $B=s+3+\qk$ and let $u$ run through the four sign triples
+\topic{The cubic from preprint version 1.0}{sec:paper}
+This section preserves the cubic from preprint version 1.0. The JFI version 2.0 uses different fifth and sixth generators; see Section~\ref{sec:jfistudy}. Six quaternion polynomials illustrate why a false zero in an outer hull matters for a control model. Write $A=s+1+\unit$, $B=s+3+\qk$ and let $u$ run through the four sign triples
 \[
  (+,+,+),\quad(+,-,-),\quad(-,+,-),\quad(-,-,+).
 \]
@@ -473,4 +474,5 @@ results remain ordinary floating-point results with their usual guards.
 For source hashes, all example labels, commands and validation details,
 see \m{docs/interval\_article.md} and \m{verification/VALIDATION.md}.
 \input{oneparameter_update}
+\input{jfi_update}
 \end{document}

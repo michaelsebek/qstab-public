@@ -1,0 +1,39 @@
+{
+  "status": "PDF_BUILD_AND_VISUAL_CHECKS_OK",
+  "pageCount": 26,
+  "checks": {
+    "version_0_20_1": true,
+    "current_preprint_doi": true,
+    "historical_qstab_doi": true,
+    "new_full_launcher": true,
+    "exact_cli": true,
+    "matrix_scope": true,
+    "cover_acknowledgement": true,
+    "new_chapter_acknowledgement": true,
+    "no_latex_warnings": true,
+    "all_fonts_embedded_no_type3": true,
+    "page_count_26": true
+  },
+  "visuallyInspectedPages": [
+    1,
+    2,
+    11,
+    24,
+    25,
+    26
+  ],
+  "visualReview": "Final PNGs examined at readable scale: cover, contents, preserved version-1 cubic, and all three new JFI chapter pages. No clipping, overlap, broken tables or illegible symbols observed.",
+  "pdf": {
+    "path": "docs/qstab_manual.pdf",
+    "sha256": "860cd0413f2ef5ddda8a06e22140c68aead276e79e9af22a645196192e10079d",
+    "bytes": 492007
+  },
+  "sources": {
+    "docs/manual/guide_ranges.tex": "d7ef8a580455bbee1da081df8741585467ff03ce3c48e4596c682bf5f1874889",
+    "docs/manual/jfi_update.tex": "09d0c55f7df7e87051b30e23d6ffc5910bcb1831e5e8bdfb12b65f88a6cd7c71",
+    "docs/manual/oneparameter_update.tex": "9936b39c7159ea75131c02a1db9798385aa12a6989b151ed7df516f9d73730e0",
+    "docs/manual/qstab_manual.tex": "5f90dab63e5c8017c6a474b9dec8d2aad311af74f0dbb3693b4a9a5d26d42354"
+  },
+  "localBuildEnvironment": "Local pdflatex format and font map with direct TEXMF disk search; no system configuration changes.",
+  "layoutChanges": "Only the new cover acknowledgement and three new JFI chapter paragraph wraps were adjusted after inspection."
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "qstab.jfi.source-differences.1",
+  "baselineCommit": "7d2532fc7e11cceca300aaa7cd93d82c9a7cbd26",
+  "baselineVersion": "0.20.0",
+  "preparedVersion": "0.20.1",
+  "existingMatlabFiles": 221,
+  "byteIdenticalExistingMatlabFiles": 217,
+  "changedExistingMatlabFiles": [
+    {
+      "path": "qstab_setup.m",
+      "baselineSha256": "c25cd13c63ed96e1d88fb51adcd60bbbd6bc13d37973345acbba581971830710",
+      "preparedSha256": "0dd113192528a74ce883f57b5f545f70727213b6af939ad7c16f5169b62637f4",
+      "scope": "Version declarations or descriptive metadata; numerical algorithm unchanged"
+    },
+    {
+      "path": "run_qstab_public.m",
+      "baselineSha256": "462e6c167e7d2079974b356b96e4b88c2a338f1bf0e06c447e3be18f74ca6bf2",
+      "preparedSha256": "62b00a30843ec7644557c5aa4bfbc4ddbbd2f5982a14f86a0e4c43697a6221e1",
+      "scope": "Version declarations or descriptive metadata; numerical algorithm unchanged"
+    },
+    {
+      "path": "src/+qstab/Contents.m",
+      "baselineSha256": "e0a906c524e7bec64cb3c0841b4e5012354858c64fae9fe453b422ae6b58ea2c",
+      "preparedSha256": "cdbdea4968f2211608fa7f02f76e0fa6f7d6a263d96d4b361d13ec855804335f",
+      "scope": "Version declarations or descriptive metadata; numerical algorithm unchanged"
+    },
+    {
+      "path": "src/+qstab/about.m",
+      "baselineSha256": "085d9adde4b934f2f3b3528c9123982e1d4077c8569b27e528987503fc51b11a",
+      "preparedSha256": "04864934d03c67a73a4941c11e5541017b4a470cf34dbf4f7032572e38b4e9c2",
+      "scope": "Version declarations or descriptive metadata; numerical algorithm unchanged"
+    }
+  ],
+  "newMatlabFiles": [
+    {
+      "path": "reproducibility/qb03_jfi/matlab/check_JFI_R2.m",
+      "sha256": "336c4c20bb90d5c41d0ca002ab1c9b19c6010cab266e434d961b9d51c7400297"
+    },
+    {
+      "path": "run_qstab_jfi.m",
+      "sha256": "a0eb08dd91abec29647ce21d8f826d7f9d794cc2ee46701cbd0934814465cf2f"
+    }
+  ],
+  "removedExistingMatlabFiles": [],
+  "newDistributionNativeMatlabRun": true,
+  "nativeEvidence": "native-matlab-jfi-0.20.1.json",
+  "finalizationAfterNativeRun": {
+    "byteIdenticalMatlabFiles": 222,
+    "descriptiveOnlyChanges": [
+      {
+        "path": "src/+qstab/about.m",
+        "nativeSha256": "642805df556f73f29af3438374c5718083fb96d56ff2ebddfbc18ffc696aadd3",
+        "finalSha256": "04864934d03c67a73a4941c11e5541017b4a470cf34dbf4f7032572e38b4e9c2",
+        "scope": "Only the descriptive info.jfiValidation string is updated."
+      }
+    ],
+    "numericAlgorithmsChanged": false,
+    "launcherChanged": false,
+    "nativeRunRepeatedAfterTextFinalization": false
+  }
+}

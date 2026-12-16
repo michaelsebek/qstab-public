@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JFI scalar reproduction study</title><link rel="stylesheet" href="style.css"></head><body><main>
+<h1 id="reproduce-the-jfi-polytope-article">Reproduce the JFI polytope article</h1>
+<p>This chapter accompanies <strong>qstab 0.20.1</strong> and Michael Šebek's <em>Sharp Face Theorems for Robust Stability of Quaternionic Polynomials and Polynomial Matrices</em>, author preprint version 2.0, submitted to the <em>Journal of the Franklin Institute</em>: <a href="https://doi.org/10.5281/zenodo.25250141">doi:10.5281/zenodo.25250141</a>. The study covers the scalar computations in Section 5. Theorem 6 for uncertain polynomial matrices is outside the implemented robust family scope.</p>
+<h2 id="start-in-matlab">Start in MATLAB</h2>
+<p>From the directory containing <code>qstab_setup.m</code>, run:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode matlab"><code class="sourceCode matlab"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="va">qstab_setup</span>(<span class="ss">&#39;Examples&#39;</span><span class="op">,</span><span class="va">true</span>)<span class="op">;</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="va">run_qstab_jfi</span>(<span class="ss">&#39;list&#39;</span>)<span class="op">;</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="va">R</span> <span class="op">=</span> <span class="va">run_qstab_jfi</span>(<span class="ss">&#39;all&#39;</span><span class="op">,</span><span class="ss">&#39;Plots&#39;</span><span class="op">,</span><span class="va">true</span>)<span class="op">;</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="va">R</span>.<span class="va">status</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="va">R</span>.<span class="va">export</span>.<span class="va">status</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="va">R</span>.<span class="va">files</span>.<span class="va">zip</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="va">assert</span>(<span class="va">R</span>.<span class="va">ok</span> <span class="op">&amp;&amp;</span> <span class="va">R</span>.<span class="va">numericalArticleComplete</span>)<span class="op">;</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="va">assert</span>(<span class="va">R</span>.<span class="va">export</span>.<span class="va">ok</span> <span class="op">&amp;&amp;</span> <span class="va">isfile</span>(<span class="va">R</span>.<span class="va">files</span>.<span class="va">zip</span>))<span class="op">;</span></span></code></pre></div>
+<p>The catalogue describes the available selections. Run the study in the public qstab environment; the article calculations use ordinary real component arrays and public qstab functions. The user's internal polynomial and quaternion classes are not required. MATLAB does not launch Python.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Selection</th>
+<th>Work performed</th>
+<th>Completes the numerical article study?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>'all'</code></td>
+<td>Gain and witness calculations, all thirteen fresh subdivision runs, nine public qstab member checks and a test of all five mechanical facets</td>
+<td>Yes, when all required checks pass</td>
+</tr>
+<tr class="even">
+<td><code>'quick'</code></td>
+<td>Gain and witness calculations and the twenty triangles at <code>sigma=0.79</code></td>
+<td>No</td>
+</tr>
+<tr class="odd">
+<td><code>'qstab'</code></td>
+<td>Nine public qstab member checks and the five-facet mechanical family test</td>
+<td>No</td>
+</tr>
+<tr class="even">
+<td><code>'list'</code></td>
+<td>Print the selections without calculating or exporting results</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<p>Options are <code>Plots=false</code>, <code>Visible='off'</code>, <code>Verbose=true</code>, and <code>OutputDirectory</code> set by default to <code>qstab_jfi_results</code> beside the launcher. Each calculation uses a new run directory. The successfully rebuilt archive is <code>qstab_jfi_results.zip</code> beside the launcher. The output directory and ZIP path are reported in <code>R.outputDirectory</code> and <code>R.files.zip</code>.</p>
+<p>For a short run without figure export:</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode matlab"><code class="sourceCode matlab"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="va">R</span> <span class="op">=</span> <span class="va">run_qstab_jfi</span>(<span class="ss">&#39;quick&#39;</span><span class="op">,</span><span class="ss">&#39;Plots&#39;</span><span class="op">,</span><span class="va">false</span>)<span class="op">;</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="va">assert</span>(<span class="va">R</span>.<span class="va">ok</span>)<span class="op">;</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="va">assert</span>(<span class="va">R</span>.<span class="va">export</span>.<span class="va">ok</span> <span class="op">&amp;&amp;</span> <span class="va">isfile</span>(<span class="va">R</span>.<span class="va">files</span>.<span class="va">zip</span>))<span class="op">;</span></span></code></pre></div>
+<p>For the public qstab checks alone:</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode matlab"><code class="sourceCode matlab"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="va">R</span> <span class="op">=</span> <span class="va">run_qstab_jfi</span>(<span class="ss">&#39;qstab&#39;</span><span class="op">,</span><span class="ss">&#39;Plots&#39;</span><span class="op">,</span><span class="va">false</span>)<span class="op">;</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="va">R</span>.<span class="va">qstab</span>.<span class="va">familyStatus</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="va">R</span>.<span class="va">qstab</span>.<span class="va">familyDecision</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="va">R</span>.<span class="va">qstab</span>.<span class="va">processedFacets</span></span></code></pre></div>
+<p><code>R.ok</code> concerns the selected numerical checks and restoration of the MATLAB path, current folder and random-number state. <code>R.numericalArticleComplete</code> requires the full <code>'all'</code> selection, all thirteen numerical rows and the public qstab checks. <code>R.export.ok</code> concerns the saved files and ZIP. A successful numerical result does not imply a successful export. If export fails, <code>R.files.zip</code> is empty rather than pointing to an older archive.</p>
+<h2 id="what-is-reproduced">What is reproduced</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Manuscript location</th>
+<th>Computation</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Section 5.1, fixed controller</td>
+<td>Five correlated mechanical vertices, the open-loop example, the independent-box witness and the full correlated family at <code>k_D=1.5</code></td>
+<td>Public qstab nominal checks and a separate full-family decision</td>
+</tr>
+<tr class="even">
+<td>Section 5.1, variable gain</td>
+<td>Critical gain, independent-box threshold and the 69-by-5 nonexceptional coefficients</td>
+<td>New gain analysis, with double-precision and exact rational evidence distinguished</td>
+</tr>
+<tr class="odd">
+<td>Section 5.2, equation (35)</td>
+<td>Revised six-generator cubic family and the specified interior witness</td>
+<td>The actual JFI family, retaining the order of quaternion multiplication</td>
+</tr>
+<tr class="even">
+<td>Section 5.2, Table 1</td>
+<td>Direct full-simplex and fifteen-face subdivision at shifts <code>sigma=0</code> and <code>sigma=3/4</code></td>
+<td>Recomputed operation counts under the article's prescribed subdivision rules</td>
+</tr>
+<tr class="odd">
+<td>Section 5.2, intermediate rates</td>
+<td>Both subdivision choices at <code>sigma=1/4, 1/2, 5/8, 7/10</code></td>
+<td>Four further matched comparisons</td>
+</tr>
+<tr class="even">
+<td>Section 5.2, two-dimensional faces</td>
+<td>All twenty triangles at <code>sigma=79/100</code>, together with an admissible interior counterexample</td>
+<td>Stable two-dimensional subfamilies do not establish the stricter requirement on the whole family</td>
+</tr>
+</tbody>
+</table>
+<p>The thirteen subdivision runs comprise six full-simplex/three-face pairs and one twenty-triangle study. They are article calculations. Their operation counts are not the counters of <code>qstab.zeroexclude</code>, whose numerical algorithm has its own choices and budgets.</p>
+<h2 id="the-polynomial-data-and-the-shift">The polynomial data and the shift</h2>
+<p>Coefficients are stored in ascending powers. A four-row real component array records the <code>1</code>, <code>i</code>, <code>j</code>, <code>k</code> components of a scalar quaternionic polynomial; its rows are coordinates, not four separate scalar uncertainty parameters. Real convex weights are shared by every polynomial coefficient.</p>
+<p>For the cubic example, set <code>phi=s+1+i</code>, <code>psi=s+3+k</code> and <code>c_j=2+3*u_j</code>, with the four tetrahedral directions given in the paper. The first four generators are <code>p_j=phi*(s+c_j)*psi</code>. The last two are</p>
+<pre class="text"><code>p_5 = p_1 + (j*s+k)/5
+p_6 = p_1 + 2*j*s^2</code></pre>
+<p>The multiplication order is part of the definition. For a required decay rate <code>sigma</code>, the study forms <code>q_j(s)=p_j(s-sigma)</code>. Thus strict Hurwitz stability of every shifted member means that every original root satisfies <code>Re(lambda)&lt;-sigma</code>.</p>
+<p>The old <code>G07</code> example and <code>reproducibility/qb03</code> use different fifth and sixth generators. Their original certificate remains a valid reproduction of <a href="https://doi.org/10.5281/zenodo.24136448">preprint version 1.0</a>; it is not the certificate for the present example.</p>
+<h2 id="numerical-calculations-and-exact-certificates">Numerical calculations and exact certificates</h2>
+<p>The MATLAB article calculation constructs the polynomial data and repeats the specified subdivision searches in double precision. It compares newly computed results with separately stored article reference values. It does not obtain the operation counts by reading a certificate. A successful comparison establishes numerical reproduction in the reported environment.</p>
+<p>The exact rational workflow independently checks the gain identities and the stored certificates. Its coverage includes the initial parameter domains, bisection coverage, the affine constant-coefficient condition at zero frequency, strict Bernstein separation on positive-frequency intervals, coverage through the cutoff and the all-frequency tail bound. An exact replay is verification of the supplied certificates, not a fresh search for those certificates.</p>
+<p>The public qstab family test is a third, numerical calculation. <code>qstab.zeroexclude</code> applies its own adaptive algorithm and returns its own assurance and budget information. Its counters are not required to equal Table 1. A nominal unstable member is a counterexample; inability to certify a whole family within a budget is an unresolved result.</p>
+<h2 id="read-the-matlab-results">Read the MATLAB results</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Report field</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>R.paper.mechanical</code></td>
+<td>Fresh gain and mechanical calculations</td>
+</tr>
+<tr class="even">
+<td><code>R.paper.cubic</code></td>
+<td>Fresh cubic-family and witness calculations</td>
+</tr>
+<tr class="odd">
+<td><code>R.paper.search.counts</code></td>
+<td>Fresh operation counts for the selected subdivision runs</td>
+</tr>
+<tr class="even">
+<td><code>R.paper.search.fields</code></td>
+<td>Names of the eight operation counters</td>
+</tr>
+<tr class="odd">
+<td><code>R.paper.search.sigma</code>, <code>R.paper.search.generators</code></td>
+<td>Shift and number of generators for each numerical row</td>
+</tr>
+<tr class="even">
+<td><code>R.reference.counts</code></td>
+<td>The thirteen article target rows, kept separate from calculated data</td>
+</tr>
+<tr class="odd">
+<td><code>R.qstab</code></td>
+<td>Public qstab nominal checks and the mechanical family decision, when selected</td>
+</tr>
+<tr class="even">
+<td><code>R.exact</code></td>
+<td><code>NOT_RUN_BY_MATLAB</code>; no exact Python proof is claimed by this runner</td>
+</tr>
+</tbody>
+</table>
+<p><code>Plots=true</code> exports illustrations based on the calculated data. Numerical operation-count agreement, a numerical qstab decision and an exact rational replay retain their distinct meanings.</p>
+<h2 id="recorded-native-matlab-run">Recorded native MATLAB run</h2>
+<p>The complete <code>run_qstab_jfi('all','Plots',true)</code> study passed on <strong>16 December 2026</strong> in MATLAB <strong>R2024b Update 2</strong>, Windows PCWIN64. All thirteen numerical rows matched all eight article reference counters. The separate public qstab calculation passed nine nominal member checks and returned <code>stable</code> for all five mechanical facets, using 411 cells.</p>
+<p>The run returned <code>NATIVE_MATLAB_JFI_OK</code>, <code>R.numericalArticleComplete=true</code> and <code>EXPORTED_SAVED_JFI_RESULTS</code>. Both figures were saved as PNG and PDF together with MAT, JSON, TXT and CSV results. The MATLAB path, current folder and random-number state were restored. All 223 recorded MATLAB source hashes match the package used for the run; subsequent release finalization changes only descriptive validation text, documentation and evidence.</p>
+<p>The native runner reports <code>R.exact.status='NOT_RUN_BY_MATLAB'</code>, as intended. The successful exact rational verification of all thirteen certificates is a separate recorded computation. See the <a href="../verification/JFI_VALIDATION.html">JFI validation record</a> and <a href="../verification/native-matlab-jfi-0.20.1.json">portable native report</a> for the numerical results and source identity.</p>
+<h2 id="run-the-exact-rational-verification">Run the exact rational verification</h2>
+<p>From the repository root, in a terminal:</p>
+<pre class="text"><code>python reproducibility/qb03_jfi/replay.py --selection all --verify --output qstab_jfi_exact_results</code></pre>
+<p>The checker requires <strong>Python 3.10 or later</strong> and uses only the standard library; no <code>pip</code> installation is needed. Use <code>python3</code> if <code>python</code> does not select Python 3. This command verifies all thirteen stored rational certificates in addition to the gain identities and witnesses. The option <code>--verify</code> is required for the full certificate replay. Without it, the quick check covers the algebraic identities, witnesses and stored run summaries; it does not establish that all certificate leaves have been rechecked.</p>
+<p>The selected output directory contains <code>report.json</code>, <code>report.txt</code> and <code>certificate_summary.csv</code>. A successful full replay has <code>report.ok=true</code>, status <code>EXACT_CERTIFICATES_OK</code>, <code>report.scope.completeCertificatesVerified=13</code> and <code>report.scope.all13ProofsVerified=true</code>. The process exits with code zero on success and a nonzero code on failure. The default quick check reports <code>QUICK_CONSISTENCY_OK</code>, which has a narrower scope.</p>
+<p>The optional <code>--rerun</code> mode reconstructs the exact searches. It is separate from verifying the supplied certificates and is unnecessary for ordinary replay. Use <code>--verify --rerun --selection all</code> when both fresh searches and certificate verification are intended. The corresponding successful status is <code>EXACT_CERTIFICATES_AND_SEARCHES_OK</code>. <code>report.scope.freshSearches</code> records how many searches were rebuilt; it is zero for ordinary verification. Keep the exact report with the MATLAB results when recording both kinds of evidence.</p>
+<h2 id="reference-values-from-the-article">Reference values from the article</h2>
+<p>These are comparison targets, not substitutes for calculated results.</p>
+<p>The mechanical simplex is robustly Hurwitz exactly when <code>k_D &gt; k_crit</code>, where <code>k_crit=t_0-1/5</code> and <code>t_0</code> is the unique positive zero of <code>8*t^4-4*t^3-10*t^2-3*t-4</code>. Numerically, <code>k_crit</code> is approximately <strong>1.3738654350605</strong>. The independent-box threshold is approximately <strong>1.5861406616345</strong>. The interval between these thresholds quantifies the benefit of retaining the prescribed correlations.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Table 1 quantity</th>
+<th style="text-align: right;"><code>sigma=0</code>, full simplex</th>
+<th style="text-align: right;"><code>sigma=0</code>, fifteen faces</th>
+<th style="text-align: right;"><code>sigma=3/4</code>, full simplex</th>
+<th style="text-align: right;"><code>sigma=3/4</code>, fifteen faces</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Final parameter cells</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">1,008</td>
+<td style="text-align: right;">426</td>
+</tr>
+<tr class="even">
+<td>Parameter splits</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1,007</td>
+<td style="text-align: right;">411</td>
+</tr>
+<tr class="odd">
+<td>Attempted frequency intervals</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">333</td>
+<td style="text-align: right;">24,571</td>
+<td style="text-align: right;">9,945</td>
+</tr>
+<tr class="even">
+<td>Accepted frequency intervals</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">174</td>
+<td style="text-align: right;">7,898</td>
+<td style="text-align: right;">3,243</td>
+</tr>
+<tr class="odd">
+<td>Processed control polynomials</td>
+<td style="text-align: right;">525</td>
+<td style="text-align: right;">3,330</td>
+<td style="text-align: right;">515,991</td>
+<td style="text-align: right;">99,450</td>
+</tr>
+<tr class="even">
+<td>Certificate expansions</td>
+<td style="text-align: right;">273</td>
+<td style="text-align: right;">1,740</td>
+<td style="text-align: right;">165,858</td>
+<td style="text-align: right;">32,430</td>
+</tr>
+<tr class="odd">
+<td>Maximum parameter depth</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">11</td>
+</tr>
+</tbody>
+</table>
+<p>At <code>sigma=3/4</code>, the face computation uses approximately <strong>81% fewer processed controls</strong> and <strong>80% fewer certificate expansions</strong>. At <code>sigma=0</code>, the full-simplex calculation is cheaper. These are counts for this example and algorithm; they are not elapsed-time measurements or a general speed guarantee.</p>
+<p>At <code>sigma=79/100</code>, the twenty triangular subfamilies pass, but the weights <code>(0,1,2,2,0,5)/10</code> give a member whose shifted fifth Hurwitz determinant lies between <strong>-43408 and -43407</strong>. The witness invalidates the stricter requirement for the full family even though all two-dimensional faces pass.</p>
+<h2 id="relation-to-the-general-qstab-functions">Relation to the general qstab functions</h2>
+<p>The general scalar polytope test can use the existing complete four-generator reduction:</p>
+<div class="sourceCode" id="cb6"><pre class="sourceCode matlab"><code class="sourceCode matlab"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="va">F</span> <span class="op">=</span> <span class="va">qstab</span>.<span class="va">family</span>(<span class="ss">&#39;polytope&#39;</span><span class="op">,</span>{[<span class="fl">1</span> <span class="fl">1</span>]<span class="op">,</span>[<span class="fl">2</span> <span class="fl">1</span>]})<span class="op">;</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>[<span class="va">tf</span><span class="op">,</span><span class="va">Info</span>] <span class="op">=</span> <span class="va">qstab</span>.<span class="va">robuststable</span>(<span class="va">F</span><span class="op">,</span> <span class="op">...</span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>    <span class="ss">&#39;Method&#39;</span><span class="op">,</span><span class="ss">&#39;zeroexclusion&#39;</span><span class="op">,</span><span class="ss">&#39;Reduction&#39;</span><span class="op">,</span><span class="ss">&#39;four-generator&#39;</span>)<span class="op">;</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="va">tf</span></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="va">Info</span>.<span class="va">status</span></span></code></pre></div>
+<p>The reduction checks complete generator hulls, including interiors; it does not merely test the listed polynomials. A fixed-degree condition is checked on the full family before the reduced tests. Values <code>tf=1</code>, <code>tf=0</code> and <code>isnan(tf)</code> distinguish a sufficient numerical stability decision, a demonstrated failure of strict stability, and an unresolved result or unmet assumptions. Inspect <code>Info.status</code> and the witness or assurance fields.</p>
+<p>Theorem 2's root-region statements and Corollary 5's extrema explain why low-dimensional subfamilies suffice for the covered questions. They do not make a sampled plot a complete root-region computation or turn the stability test into a global spectral-abscissa optimizer. Proposition 7 bounds local enclosure error quadratically in the coefficient diameter. Proposition 8 concerns refinement with vanishing parameter and frequency meshes; finite time, depth or cell limits still allow an unresolved return.</p>
+<p>Nominal quaternion state matrices and the experimental nominal square polynomial-matrix companion are documented elsewhere. The robust matrix-family extension of Theorem 6 is not part of this study.</p>
+<h2 id="citation-and-source-identity">Citation and source identity</h2>
+<p>The JFI manuscript itself cites <a href="https://doi.org/10.5281/zenodo.24086085">qstab 0.18.0</a> for the fixed-gain mechanical calculation. That citation describes the software actually used for that calculation. The new scalar study accompanies qstab 0.20.1; a new calculation should cite its own software version, the JFI preprint and any exact certificate material used.</p>
+<p>The software version and the preprint version have separate identifiers. <a href="../CITATION.cff">CITATION.cff</a> and <a href="../CITATION.bib">CITATION.bib</a> contain the current references. The earlier G07 and <code>reproducibility/qb03</code> source inventory retain their original manuscript identity. See <a href="../verification/VALIDATION.html">the validation record</a> for the scope of the available computational evidence.</p>
+<h2 id="acknowledgements">Acknowledgements</h2>
+<p>This work was co-funded by the European Union under the project ROBOPROX (reg. no. CZ.02.01.01/00/22_008/0004590).</p>
+
+</main></body></html>

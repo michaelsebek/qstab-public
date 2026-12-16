@@ -1,0 +1,29 @@
+qstab JFI scalar study
+Status: NATIVE_MATLAB_JFI_OK
+Mode: all
+Run: 20261216T102328_tp8ee28139_cb61_4fd7_a0ed_6bbc1d5b45ea
+qstab version: 0.20.1
+Runtime: 24.2.0.2773142 (R2024b) Update 2 | PCWIN64
+Numerical checks OK: 1
+All numerical article checks: 1
+Path/folder/RNG restored: 1/1/1
+Preprint: https://doi.org/10.5281/zenodo.25250141
+Fresh double-precision checks and public qstab decisions. Reference values, exact certificate replay and matrix-polynomial results are separate.
+Exact replay: NOT_RUN_BY_MATLAB
+
+paper: PASSED (1.374 s)
+qstab: PASSED (0.634 s)
+
+Calculated kcrit: 1.37386543506053
+Calculated kbox: 1.58614066163451
+Calculated scaled gain minima: [4753854 682609200 1096540000 588000000 100000000]
+Cubic witness: Delta5 -43407.17719464; spectral abscissa -0.786932626936029
+Fresh comparison rows: 13
+qstab mechanical family: stable; decision 1; 5/5 facets
+
+Export: EXPORTED_SAVED_JFI_RESULTS
+Directory: verification/jfi-native-0.20.1/ (portable public copy)
+Original result archive: qstab_jfi_results.zip (retained by the author)
+
+All 223 recorded MATLAB source hashes and sizes match the tested distribution.
+Finalization changes only the descriptive info.jfiValidation field in about.m and documentation/evidence.

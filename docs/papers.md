@@ -1,25 +1,48 @@
 # Companion papers and reproducible code
 
-## Polytope preprint
+## Current polytope preprint: Journal of the Franklin Institute
 
-**Michael Šebek, “A Sharp Face Theorem for Robust Stability of Quaternionic Polynomial Polytopes.”** Preprint version 1.0, published on 11 November 2026 and submitted to *Automatica*: [doi:10.5281/zenodo.24136448](https://doi.org/10.5281/zenodo.24136448). This identifier belongs to the preprint. The included reproducibility material retains the supplied manuscript source version of 6 November 2026, as recorded in [the source inventory](../reproducibility/qb03/sources.json). Cite the software version separately using [CITATION.cff](../CITATION.cff).
+**Michael Šebek, “Sharp Face Theorems for Robust Stability of Quaternionic Polynomials and Polynomial Matrices.”** Author preprint, version 2.0, submitted to the *Journal of the Franklin Institute*: [doi:10.5281/zenodo.25250141](https://doi.org/10.5281/zenodo.25250141). This DOI identifies the preprint, not a published journal article. The [JFI scalar study](jfi_article.md) maps the implemented computations to the revised manuscript.
 
-A shared vector of real nonnegative weights defines every coefficient of a polytope member. Testing the generators alone is inadequate. In the scalar constant-degree setting covered by the paper the sharp face result reduces the tests to whole faces of dimension at most three; a four-generator implementation covers complete subfamilies, including interiors. The package also offers direct family tests. A successful numerical subdivision and a verification in exact rational arithmetic are different forms of evidence.
+```matlab
+qstab_setup('Examples',true);
+run_qstab_jfi('list');
+R = run_qstab_jfi('all','Plots',true);
+R.status
+R.export.status
+R.files.zip
+assert(R.ok && R.numericalArticleComplete);
+assert(R.export.ok && isfile(R.files.zip));
+```
+
+A shared vector of real nonnegative weights defines every coefficient of a polytope member. In the scalar fixed-degree setting, Theorem 2 reduces robust Hurwitz or Schur stability to whole faces of dimension at most three; equivalently, complete hulls of at most four generators suffice. The existing `Reduction='four-generator'` option tests these complete subfamilies after a degree check on the full family. The default method of `qstab.robuststable` is Lyapunov subdivision; use `Method='zeroexclusion'` to select the zero-exclusion route.
+
+The JFI study adds the mechanical gain threshold and the revised cubic decay-rate example. MATLAB calculations in double precision and exact rational certificate verification have distinct purposes and reports. The paper's finite-success result does not guarantee completion under a fixed numerical budget. An exhausted budget remains unresolved.
+
+Theorem 6 concerns uncertain polynomial matrices and is outside the implemented robust family scope. Existing nominal state-matrix and experimental nominal polynomial-matrix functions have their own documented assumptions. The statements about the boundary and full attainable root set in Theorem 2, the extrema in Corollary 5 and the enclosure bound in Proposition 7 do not by themselves define additional public solvers.
+
+The manuscript cites **qstab 0.18.0**, [doi:10.5281/zenodo.24086085](https://doi.org/10.5281/zenodo.24086085), for the fixed-gain mechanical calculation. That historical citation remains valid. Cite the software version used for a new calculation separately using [CITATION.cff](../CITATION.cff).
+
+## Earlier polytope preprint and reproduction
+
+**Michael Šebek, “A Sharp Face Theorem for Robust Stability of Quaternionic Polynomial Polytopes.”** Earlier preprint version 1.0, originally submitted to *Automatica*: [doi:10.5281/zenodo.24136448](https://doi.org/10.5281/zenodo.24136448). The material in `reproducibility/qb03` retains the supplied manuscript source version of 6 November 2026, as recorded in [the source inventory](../reproducibility/qb03/sources.json).
+
+These files reproduce the earlier polynomial data. In particular, its last two cubic generators differ from those in JFI equation (35); the stored certificate below does not reproduce the new Table 1. The files and their original source digests are retained.
 
 | Key | Reproduce | What it shows |
 |---|---|---|
 | G06 | `qstab_guide_example('G06')` | Two-generator teaching model: dividing the segment excludes zero at one frequency. |
-| G07 | `qstab_guide_example('G07')` | Six-generator cubic of the manuscript at zero frequency: a zero of the outer hull, but positive values for the selected actual members. |
-| Mechanical exact check | See command below | Quaternion identities, determinants, rational inequalities and the independent-box witness for the four-mode mechanical example. |
-| Cubic exact replay | Same command | An independent checker reconstructs the stored rational certificate: 15 four-generator subfamilies, 1,850 frequency cells, 18,500 Bernstein identities. The local lower bound 13730490575/1073741824 is for the tested faces on [0,30]; the analytical all-frequency bound 1296/361 has a different scope. |
+| G07 | `qstab_guide_example('G07')` | Earlier six-generator cubic at zero frequency: a zero of the outer hull, but positive values for the selected actual members. |
+| Mechanical exact check | See command below | Quaternion identities, determinants, rational inequalities and the independent-box witness for the earlier fixed-gain four-mode mechanical example. |
+| Cubic exact replay | Same command | An independent checker reconstructs the earlier rational certificate: 15 four-generator subfamilies, 1,850 frequency cells, 18,500 Bernstein identities. The local lower bound 13730490575/1073741824 is for the tested faces on [0,30]; the analytical all-frequency bound 1296/361 has a different scope. |
 
-From the repository root, if you want the paper checks in addition to MATLAB:
+From the repository root:
 
 ```text
 python reproducibility/qb03/replay.py
 ```
 
-Use `python3` on systems where `python` does not select Python 3. The dispatcher verifies the seven article files against their source digests, copies them into a temporary directory, and runs the two supplied checkers there with assertions enabled. No installation, network request or mutation of the distributed certificate is needed. The included generator is available for research but is not invoked by the replay. The source files reside in [reproducibility/qb03](../reproducibility/qb03/). The manuscript itself is not redistributed here.
+Use `python3` on systems where `python` does not select Python 3. This earlier-version dispatcher verifies the seven article files against their source digests, copies them into a temporary directory, and runs the two supplied checkers there with assertions enabled. No installation, network request or mutation of the distributed certificate is needed. The included generator is available for research but is not invoked by the replay. The source files reside in [reproducibility/qb03](../reproducibility/qb03/). The manuscript itself is not redistributed here.
 
 ## Interval manuscript and technical note
 

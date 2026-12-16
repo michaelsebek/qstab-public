@@ -1,0 +1,10 @@
+name,computed,reference,scope
+kcrit,1.3738654350605253,1.3738654350605499,mechanical_simplex
+kbox,1.5861406616345071,1.5861406616345071,independent_box
+scaled_gain_minimum_u0,4753854,4753854,69_monomials
+scaled_gain_minimum_u1,682609200,682609200,69_monomials
+scaled_gain_minimum_u2,1096540000,1096540000,69_monomials
+scaled_gain_minimum_u3,588000000,588000000,69_monomials
+scaled_gain_minimum_u4,100000000,100000000,69_monomials
+witness_spectral_abscissa,-0.78693262693602883,,one_member_not_global_maximum
+witness_delta5_at_sigma_0_79,-43407.177194640019,,one_member

@@ -1,0 +1,16 @@
+qstab JFI scalar exact reproduction
+
+Status: EXACT_SEARCHES_OK
+Selection: triangles
+Python: 3.12.16
+Exact gain coefficients recomputed: True
+Exact witnesses recomputed: True
+Archived summaries checked: 13
+Complete rational certificates verified: 0
+Fresh subdivision searches reproduced: 1
+Original source files unchanged: True
+Elapsed seconds: 17.257018
+
+A summary check alone does not verify a certificate or reproduce search costs.
+The triangles case certifies the 20 triangular faces, not their convex hull.
+This exact article check is separate from the floating-point MATLAB qstab routines.

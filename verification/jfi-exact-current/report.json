@@ -1,0 +1,1440 @@
+{
+  "schema": "qstab.qb03-jfi.exact-report.1",
+  "ok": true,
+  "status": "EXACT_CERTIFICATES_OK",
+  "startedUTC": "2026-12-15T20:12:59.557987+00:00",
+  "runtime": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "selection": "all",
+  "requested": {
+    "verify": true,
+    "rerun": false
+  },
+  "scope": {
+    "sourceFilesVerified": 24,
+    "gainCoefficientsRecomputed": true,
+    "witnessesRecomputed": true,
+    "archivedSummariesChecked": 13,
+    "selectedCertificates": 13,
+    "completeCertificatesVerified": 13,
+    "freshSearches": 0,
+    "sourceFilesUnchanged": true,
+    "all13ProofsVerified": true,
+    "all13SearchCostsReproduced": false,
+    "matlabInvoked": false,
+    "arithmetic": "fractions.Fraction",
+    "summaryMeaning": "Stored certificate counts, internally checked and compared with the article CSV. Unsuccessful trial counts are independently recomputed only by --rerun."
+  },
+  "proofVerification": [
+    {
+      "status": "all exact checks passed",
+      "mode": "full",
+      "checks": 361,
+      "scalar_bernstein_identities": 273,
+      "positive_bernstein_coefficients": 1911,
+      "parameter_frequency_cells": 13,
+      "vertex_hurwitz_determinants": [
+        [
+          "12",
+          "668",
+          "135584",
+          "73936000",
+          "52315560960",
+          "32435647795200"
+        ],
+        [
+          "12",
+          "668",
+          "135584",
+          "73936000",
+          "52315560960",
+          "32435647795200"
+        ],
+        [
+          "12",
+          "668",
+          "135584",
+          "73936000",
+          "52315560960",
+          "32435647795200"
+        ],
+        [
+          "12",
+          "668",
+          "135584",
+          "73936000",
+          "52315560960",
+          "32435647795200"
+        ],
+        [
+          "12",
+          "3334/5",
+          "677356/5",
+          "9284511756/125",
+          "6587850762256/125",
+          "103238209295313776/3125"
+        ],
+        [
+          "12",
+          "840",
+          "219936",
+          "115352576",
+          "75694602752",
+          "46930653706240"
+        ]
+      ],
+      "verification_runtime_s": 0.24015357899952505,
+      "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
+      "endpoint_h": [
+        "6",
+        "54",
+        "-18",
+        "211/5"
+      ],
+      "endpoint_dot_products": [
+        "7817/5",
+        "581/5",
+        "121",
+        "121",
+        "39296/25",
+        "7817/5"
+      ],
+      "note": "No sampling is used; scaled separation gaps are not asserted as uniform unscaled norm margins.",
+      "shift_sigma": "0",
+      "certificate": "s0_d7_full.json"
+    },
+    {
+      "status": "all exact checks passed",
+      "mode": "faces",
+      "checks": 2436,
+      "scalar_bernstein_identities": 1740,
+      "positive_bernstein_coefficients": 12180,
+      "parameter_frequency_cells": 174,
+      "vertex_hurwitz_determinants": [
+        [
+          "12",
+          "668",
+          "135584",
+          "73936000",
+          "52315560960",
+          "32435647795200"
+        ],
+        [
+          "12",
+          "668",
+          "135584",
+          "73936000",
+          "52315560960",
+          "32435647795200"
+        ],
+        [
+          "12",
+          "668",
+          "135584",
+          "73936000",
+          "52315560960",
+          "32435647795200"
+        ],
+        [
+          "12",
+          "668",
+          "135584",
+          "73936000",
+          "52315560960",
+          "32435647795200"
+        ],
+        [
+          "12",
+          "3334/5",
+          "677356/5",
+          "9284511756/125",
+          "6587850762256/125",
+          "103238209295313776/3125"
+        ],
+        [
+          "12",
+          "840",
+          "219936",
+          "115352576",
+          "75694602752",
+          "46930653706240"
+        ]
+      ],
+      "verification_runtime_s": 1.4057688280008733,
+      "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
+      "endpoint_h": [
+        "6",
+        "54",
+        "-18",
+        "211/5"
+      ],
+      "endpoint_dot_products": [
+        "7817/5",
+        "581/5",
+        "121",
+        "121",
+        "39296/25",
+        "7817/5"
+      ],
+      "note": "No sampling is used; scaled separation gaps are not asserted as uniform unscaled norm margins.",
+      "shift_sigma": "0",
+      "certificate": "s0_d7_faces.json"
+    },
+    {
+      "status": "all exact checks passed",
+      "mode": "full",
+      "checks": 15592,
+      "scalar_bernstein_identities": 11550,
+      "positive_bernstein_coefficients": 80850,
+      "parameter_frequency_cells": 550,
+      "vertex_hurwitz_determinants": [
+        [
+          "21/2",
+          "15029/32",
+          "2422903/32",
+          "253916044655/8192",
+          "445350225655335/32768",
+          "733681095500240262375/134217728"
+        ],
+        [
+          "21/2",
+          "15029/32",
+          "2422903/32",
+          "253916044655/8192",
+          "445350225655335/32768",
+          "733681095500240262375/134217728"
+        ],
+        [
+          "21/2",
+          "15029/32",
+          "2422903/32",
+          "253916044655/8192",
+          "445350225655335/32768",
+          "733681095500240262375/134217728"
+        ],
+        [
+          "21/2",
+          "15029/32",
+          "2422903/32",
+          "253916044655/8192",
+          "445350225655335/32768",
+          "733681095500240262375/134217728"
+        ],
+        [
+          "21/2",
+          "74953/160",
+          "60526567/800",
+          "159569158718871/5120000",
+          "7004121503046798623/512000000",
+          "292592251892363370576393031/52428800000000"
+        ],
+        [
+          "21/2",
+          "20277/32",
+          "4164999/32",
+          "382132317919/8192",
+          "618546678782951/32768",
+          "1015208911499560600231/134217728"
+        ]
+      ],
+      "verification_runtime_s": 8.792082112999196,
+      "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
+      "endpoint_h": [
+        "9",
+        "36",
+        "-16",
+        "4"
+      ],
+      "endpoint_dot_products": [
+        "27391/64",
+        "25279/64",
+        "1663/64",
+        "6847/64",
+        "137467/320",
+        "27263/64"
+      ],
+      "note": "No sampling is used; scaled separation gaps are not asserted as uniform unscaled norm margins.",
+      "shift_sigma": "1/4",
+      "certificate": "s1-4_d7_full.json"
+    },
+    {
+      "status": "all exact checks passed",
+      "mode": "faces",
+      "checks": 16647,
+      "scalar_bernstein_identities": 11110,
+      "positive_bernstein_coefficients": 77770,
+      "parameter_frequency_cells": 1111,
+      "vertex_hurwitz_determinants": [
+        [
+          "21/2",
+          "15029/32",
+          "2422903/32",
+          "253916044655/8192",
+          "445350225655335/32768",
+          "733681095500240262375/134217728"
+        ],
+        [
+          "21/2",
+          "15029/32",
+          "2422903/32",
+          "253916044655/8192",
+          "445350225655335/32768",
+          "733681095500240262375/134217728"
+        ],
+        [
+          "21/2",
+          "15029/32",
+          "2422903/32",
+          "253916044655/8192",
+          "445350225655335/32768",
+          "733681095500240262375/134217728"
+        ],
+        [
+          "21/2",
+          "15029/32",
+          "2422903/32",
+          "253916044655/8192",
+          "445350225655335/32768",
+          "733681095500240262375/134217728"
+        ],
+        [
+          "21/2",
+          "74953/160",
+          "60526567/800",
+          "159569158718871/5120000",
+          "7004121503046798623/512000000",
+          "292592251892363370576393031/52428800000000"
+        ],
+        [
+          "21/2",
+          "20277/32",
+          "4164999/32",
+          "382132317919/8192",
+          "618546678782951/32768",
+          "1015208911499560600231/134217728"
+        ]
+      ],
+      "verification_runtime_s": 9.50886132999949,
+      "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
+      "endpoint_h": [
+        "9",
+        "36",
+        "-16",
+        "4"
+      ],
+      "endpoint_dot_products": [
+        "27391/64",
+        "25279/64",
+        "1663/64",
+        "6847/64",
+        "137467/320",
+        "27263/64"
+      ],
+      "note": "No sampling is used; scaled separation gaps are not asserted as uniform unscaled norm margins.",
+      "shift_sigma": "1/4",
+      "certificate": "s1-4_d7_faces.json"
+    },
+    {
+      "status": "all exact checks passed",
+      "mode": "full",
+      "checks": 25833,
+      "scalar_bernstein_identities": 19257,
+      "positive_bernstein_coefficients": 134799,
+      "parameter_frequency_cells": 917,
+      "vertex_hurwitz_determinants": [
+        [
+          "9",
+          "1269/4",
+          "40608",
+          "12180285",
+          "2938656240",
+          "3115893944475/4"
+        ],
+        [
+          "9",
+          "1269/4",
+          "40608",
+          "12180285",
+          "2938656240",
+          "3115893944475/4"
+        ],
+        [
+          "9",
+          "1269/4",
+          "40608",
+          "12180285",
+          "2938656240",
+          "3115893944475/4"
+        ],
+        [
+          "9",
+          "1269/4",
+          "40608",
+          "12180285",
+          "2938656240",
+          "3115893944475/4"
+        ],
+        [
+          "9",
+          "6321/20",
+          "1014624/25",
+          "30636011241/2500",
+          "46038996485271/15625",
+          "159156810849581847/200000"
+        ],
+        [
+          "9",
+          "1893/4",
+          "73080",
+          "33718851/2",
+          "3906693936",
+          "4040742371679/4"
+        ]
+      ],
+      "verification_runtime_s": 15.839593237000372,
+      "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
+      "endpoint_h": [
+        "9",
+        "36",
+        "-16",
+        "4"
+      ],
+      "endpoint_dot_products": [
+        "2151/8",
+        "1983/8",
+        "663/8",
+        "927/8",
+        "10851/40",
+        "2087/8"
+      ],
+      "note": "No sampling is used; scaled separation gaps are not asserted as uniform unscaled norm margins.",
+      "shift_sigma": "1/2",
+      "certificate": "s1-2_d7_full.json"
+    },
+    {
+      "status": "all exact checks passed",
+      "mode": "faces",
+      "checks": 20903,
+      "scalar_bernstein_identities": 13890,
+      "positive_bernstein_coefficients": 97230,
+      "parameter_frequency_cells": 1389,
+      "vertex_hurwitz_determinants": [
+        [
+          "9",
+          "1269/4",
+          "40608",
+          "12180285",
+          "2938656240",
+          "3115893944475/4"
+        ],
+        [
+          "9",
+          "1269/4",
+          "40608",
+          "12180285",
+          "2938656240",
+          "3115893944475/4"
+        ],
+        [
+          "9",
+          "1269/4",
+          "40608",
+          "12180285",
+          "2938656240",
+          "3115893944475/4"
+        ],
+        [
+          "9",
+          "1269/4",
+          "40608",
+          "12180285",
+          "2938656240",
+          "3115893944475/4"
+        ],
+        [
+          "9",
+          "6321/20",
+          "1014624/25",
+          "30636011241/2500",
+          "46038996485271/15625",
+          "159156810849581847/200000"
+        ],
+        [
+          "9",
+          "1893/4",
+          "73080",
+          "33718851/2",
+          "3906693936",
+          "4040742371679/4"
+        ]
+      ],
+      "verification_runtime_s": 10.63836893899861,
+      "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
+      "endpoint_h": [
+        "9",
+        "36",
+        "-16",
+        "4"
+      ],
+      "endpoint_dot_products": [
+        "2151/8",
+        "1983/8",
+        "663/8",
+        "927/8",
+        "10851/40",
+        "2087/8"
+      ],
+      "note": "No sampling is used; scaled separation gaps are not asserted as uniform unscaled norm margins.",
+      "shift_sigma": "1/2",
+      "certificate": "s1-2_d7_faces.json"
+    },
+    {
+      "status": "all exact checks passed",
+      "mode": "full",
+      "checks": 45881,
+      "scalar_bernstein_identities": 33453,
+      "positive_bernstein_coefficients": 234171,
+      "parameter_frequency_cells": 1593,
+      "vertex_hurwitz_determinants": [
+        [
+          "33/4",
+          "65593/256",
+          "59910367/2048",
+          "62178778211495/8388608",
+          "1309362918040284195/1073741824",
+          "75111898400037461910118875/281474976710656"
+        ],
+        [
+          "33/4",
+          "65593/256",
+          "59910367/2048",
+          "62178778211495/8388608",
+          "1309362918040284195/1073741824",
+          "75111898400037461910118875/281474976710656"
+        ],
+        [
+          "33/4",
+          "65593/256",
+          "59910367/2048",
+          "62178778211495/8388608",
+          "1309362918040284195/1073741824",
+          "75111898400037461910118875/281474976710656"
+        ],
+        [
+          "33/4",
+          "65593/256",
+          "59910367/2048",
+          "62178778211495/8388608",
+          "1309362918040284195/1073741824",
+          "75111898400037461910118875/281474976710656"
+        ],
+        [
+          "33/4",
+          "326429/1280",
+          "299426843/10240",
+          "7819356113172939/1048576000",
+          "816372394738519813747/671088640000",
+          "1196031641697242121844321204403/4398046511104000000"
+        ],
+        [
+          "33/4",
+          "104505/256",
+          "108944223/2048",
+          "80207587807783/8388608",
+          "1725499337116625443/1073741824",
+          "94345515492876580587635675/281474976710656"
+        ]
+      ],
+      "verification_runtime_s": 24.287371660000645,
+      "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
+      "endpoint_h": [
+        "9",
+        "36",
+        "-16",
+        "4"
+      ],
+      "endpoint_dot_products": [
+        "100619/512",
+        "94667/512",
+        "54923/512",
+        "62411/512",
+        "510263/2560",
+        "94219/512"
+      ],
+      "note": "No sampling is used; scaled separation gaps are not asserted as uniform unscaled norm margins.",
+      "shift_sigma": "5/8",
+      "certificate": "s5-8_d7_full.json"
+    },
+    {
+      "status": "all exact checks passed",
+      "mode": "faces",
+      "checks": 24805,
+      "scalar_bernstein_identities": 16490,
+      "positive_bernstein_coefficients": 115430,
+      "parameter_frequency_cells": 1649,
+      "vertex_hurwitz_determinants": [
+        [
+          "33/4",
+          "65593/256",
+          "59910367/2048",
+          "62178778211495/8388608",
+          "1309362918040284195/1073741824",
+          "75111898400037461910118875/281474976710656"
+        ],
+        [
+          "33/4",
+          "65593/256",
+          "59910367/2048",
+          "62178778211495/8388608",
+          "1309362918040284195/1073741824",
+          "75111898400037461910118875/281474976710656"
+        ],
+        [
+          "33/4",
+          "65593/256",
+          "59910367/2048",
+          "62178778211495/8388608",
+          "1309362918040284195/1073741824",
+          "75111898400037461910118875/281474976710656"
+        ],
+        [
+          "33/4",
+          "65593/256",
+          "59910367/2048",
+          "62178778211495/8388608",
+          "1309362918040284195/1073741824",
+          "75111898400037461910118875/281474976710656"
+        ],
+        [
+          "33/4",
+          "326429/1280",
+          "299426843/10240",
+          "7819356113172939/1048576000",
+          "816372394738519813747/671088640000",
+          "1196031641697242121844321204403/4398046511104000000"
+        ],
+        [
+          "33/4",
+          "104505/256",
+          "108944223/2048",
+          "80207587807783/8388608",
+          "1725499337116625443/1073741824",
+          "94345515492876580587635675/281474976710656"
+        ]
+      ],
+      "verification_runtime_s": 12.620395899000869,
+      "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
+      "endpoint_h": [
+        "9",
+        "36",
+        "-16",
+        "4"
+      ],
+      "endpoint_dot_products": [
+        "100619/512",
+        "94667/512",
+        "54923/512",
+        "62411/512",
+        "510263/2560",
+        "94219/512"
+      ],
+      "note": "No sampling is used; scaled separation gaps are not asserted as uniform unscaled norm margins.",
+      "shift_sigma": "5/8",
+      "certificate": "s5-8_d7_faces.json"
+    },
+    {
+      "status": "all exact checks passed",
+      "mode": "full",
+      "checks": 80014,
+      "scalar_bernstein_identities": 58044,
+      "positive_bernstein_coefficients": 406308,
+      "parameter_frequency_cells": 2764,
+      "vertex_hurwitz_determinants": [
+        [
+          "39/5",
+          "22399/100",
+          "373270976/15625",
+          "53123963506939/9765625",
+          "20651362699226153232/30517578125",
+          "253884637865256092062476693/1907348632812500"
+        ],
+        [
+          "39/5",
+          "22399/100",
+          "373270976/15625",
+          "53123963506939/9765625",
+          "20651362699226153232/30517578125",
+          "253884637865256092062476693/1907348632812500"
+        ],
+        [
+          "39/5",
+          "22399/100",
+          "373270976/15625",
+          "53123963506939/9765625",
+          "20651362699226153232/30517578125",
+          "253884637865256092062476693/1907348632812500"
+        ],
+        [
+          "39/5",
+          "22399/100",
+          "373270976/15625",
+          "53123963506939/9765625",
+          "20651362699226153232/30517578125",
+          "253884637865256092062476693/1907348632812500"
+        ],
+        [
+          "39/5",
+          "22279/100",
+          "373154876/15625",
+          "106866587022453/19531250",
+          "20486048457688814057/30517578125",
+          "4123298858623065635300916013/30517578125000000"
+        ],
+        [
+          "39/5",
+          "37359/100",
+          "677941176/15625",
+          "129578382941803/19531250",
+          "27493017760711086032/30517578125",
+          "315968848851985784395664593/1907348632812500"
+        ]
+      ],
+      "verification_runtime_s": 38.67265844999929,
+      "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
+      "endpoint_h": [
+        "9",
+        "36",
+        "-16",
+        "4"
+      ],
+      "endpoint_dot_products": [
+        "155353/1000",
+        "150433/1000",
+        "120553/1000",
+        "125953/1000",
+        "158393/1000",
+        "139673/1000"
+      ],
+      "note": "No sampling is used; scaled separation gaps are not asserted as uniform unscaled norm margins.",
+      "shift_sigma": "7/10",
+      "certificate": "s7-10_d7_full.json"
+    },
+    {
+      "status": "all exact checks passed",
+      "mode": "faces",
+      "checks": 32353,
+      "scalar_bernstein_identities": 21400,
+      "positive_bernstein_coefficients": 149800,
+      "parameter_frequency_cells": 2140,
+      "vertex_hurwitz_determinants": [
+        [
+          "39/5",
+          "22399/100",
+          "373270976/15625",
+          "53123963506939/9765625",
+          "20651362699226153232/30517578125",
+          "253884637865256092062476693/1907348632812500"
+        ],
+        [
+          "39/5",
+          "22399/100",
+          "373270976/15625",
+          "53123963506939/9765625",
+          "20651362699226153232/30517578125",
+          "253884637865256092062476693/1907348632812500"
+        ],
+        [
+          "39/5",
+          "22399/100",
+          "373270976/15625",
+          "53123963506939/9765625",
+          "20651362699226153232/30517578125",
+          "253884637865256092062476693/1907348632812500"
+        ],
+        [
+          "39/5",
+          "22399/100",
+          "373270976/15625",
+          "53123963506939/9765625",
+          "20651362699226153232/30517578125",
+          "253884637865256092062476693/1907348632812500"
+        ],
+        [
+          "39/5",
+          "22279/100",
+          "373154876/15625",
+          "106866587022453/19531250",
+          "20486048457688814057/30517578125",
+          "4123298858623065635300916013/30517578125000000"
+        ],
+        [
+          "39/5",
+          "37359/100",
+          "677941176/15625",
+          "129578382941803/19531250",
+          "27493017760711086032/30517578125",
+          "315968848851985784395664593/1907348632812500"
+        ]
+      ],
+      "verification_runtime_s": 17.966323845999796,
+      "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
+      "endpoint_h": [
+        "9",
+        "36",
+        "-16",
+        "4"
+      ],
+      "endpoint_dot_products": [
+        "155353/1000",
+        "150433/1000",
+        "120553/1000",
+        "125953/1000",
+        "158393/1000",
+        "139673/1000"
+      ],
+      "note": "No sampling is used; scaled separation gaps are not asserted as uniform unscaled norm margins.",
+      "shift_sigma": "7/10",
+      "certificate": "s7-10_d7_faces.json"
+    },
+    {
+      "status": "all exact checks passed",
+      "mode": "full",
+      "checks": 227031,
+      "scalar_bernstein_identities": 165858,
+      "positive_bernstein_coefficients": 1161006,
+      "parameter_frequency_cells": 7898,
+      "vertex_hurwitz_determinants": [
+        [
+          "15/2",
+          "6535/32",
+          "666175/32",
+          "36065414375/8192",
+          "14409644140125/32768",
+          "10859006956489219125/134217728"
+        ],
+        [
+          "15/2",
+          "6535/32",
+          "666175/32",
+          "36065414375/8192",
+          "14409644140125/32768",
+          "10859006956489219125/134217728"
+        ],
+        [
+          "15/2",
+          "6535/32",
+          "666175/32",
+          "36065414375/8192",
+          "14409644140125/32768",
+          "10859006956489219125/134217728"
+        ],
+        [
+          "15/2",
+          "6535/32",
+          "666175/32",
+          "36065414375/8192",
+          "14409644140125/32768",
+          "10859006956489219125/134217728"
+        ],
+        [
+          "15/2",
+          "32483/160",
+          "16650463/800",
+          "22666030223391/5120000",
+          "222035235647966149/512000000",
+          "856998502475116511907409/10485760000000"
+        ],
+        [
+          "15/2",
+          "11271/32",
+          "1203567/32",
+          "42045291319/8192",
+          "19580314868509/32768",
+          "13582649040821139701/134217728"
+        ]
+      ],
+      "verification_runtime_s": 134.05307984200044,
+      "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
+      "endpoint_h": [
+        "9",
+        "36",
+        "-16",
+        "4"
+      ],
+      "endpoint_dot_products": [
+        "8245/64",
+        "8245/64",
+        "8245/64",
+        "8245/64",
+        "42249/320",
+        "7093/64"
+      ],
+      "note": "No sampling is used; scaled separation gaps are not asserted as uniform unscaled norm margins.",
+      "shift_sigma": "3/4",
+      "certificate": "s3-4_d7_full.json"
+    },
+    {
+      "status": "all exact checks passed",
+      "mode": "faces",
+      "checks": 48717,
+      "scalar_bernstein_identities": 32430,
+      "positive_bernstein_coefficients": 227010,
+      "parameter_frequency_cells": 3243,
+      "vertex_hurwitz_determinants": [
+        [
+          "15/2",
+          "6535/32",
+          "666175/32",
+          "36065414375/8192",
+          "14409644140125/32768",
+          "10859006956489219125/134217728"
+        ],
+        [
+          "15/2",
+          "6535/32",
+          "666175/32",
+          "36065414375/8192",
+          "14409644140125/32768",
+          "10859006956489219125/134217728"
+        ],
+        [
+          "15/2",
+          "6535/32",
+          "666175/32",
+          "36065414375/8192",
+          "14409644140125/32768",
+          "10859006956489219125/134217728"
+        ],
+        [
+          "15/2",
+          "6535/32",
+          "666175/32",
+          "36065414375/8192",
+          "14409644140125/32768",
+          "10859006956489219125/134217728"
+        ],
+        [
+          "15/2",
+          "32483/160",
+          "16650463/800",
+          "22666030223391/5120000",
+          "222035235647966149/512000000",
+          "856998502475116511907409/10485760000000"
+        ],
+        [
+          "15/2",
+          "11271/32",
+          "1203567/32",
+          "42045291319/8192",
+          "19580314868509/32768",
+          "13582649040821139701/134217728"
+        ]
+      ],
+      "verification_runtime_s": 28.81154100099957,
+      "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
+      "endpoint_h": [
+        "9",
+        "36",
+        "-16",
+        "4"
+      ],
+      "endpoint_dot_products": [
+        "8245/64",
+        "8245/64",
+        "8245/64",
+        "8245/64",
+        "42249/320",
+        "7093/64"
+      ],
+      "note": "No sampling is used; scaled separation gaps are not asserted as uniform unscaled norm margins.",
+      "shift_sigma": "3/4",
+      "certificate": "s3-4_d7_faces.json"
+    },
+    {
+      "status": "all exact checks passed",
+      "mode": "triangles",
+      "checks": 9988,
+      "scalar_bernstein_identities": 6030,
+      "positive_bernstein_coefficients": 42210,
+      "parameter_frequency_cells": 1005,
+      "vertex_hurwitz_determinants": [
+        [
+          "363/50",
+          "18934927/100000",
+          "145455877757047/7812500000",
+          "2894196541536634190519663/781250000000000000",
+          "9211253463104515927632041436723801/30517578125000000000000000",
+          "1610787793989173684330115453124715761460458906521/30517578125000000000000000000000000000"
+        ],
+        [
+          "363/50",
+          "18934927/100000",
+          "145455877757047/7812500000",
+          "2894196541536634190519663/781250000000000000",
+          "9211253463104515927632041436723801/30517578125000000000000000",
+          "1610787793989173684330115453124715761460458906521/30517578125000000000000000000000000000"
+        ],
+        [
+          "363/50",
+          "18934927/100000",
+          "145455877757047/7812500000",
+          "2894196541536634190519663/781250000000000000",
+          "9211253463104515927632041436723801/30517578125000000000000000",
+          "1610787793989173684330115453124715761460458906521/30517578125000000000000000000000000000"
+        ],
+        [
+          "363/50",
+          "18934927/100000",
+          "145455877757047/7812500000",
+          "2894196541536634190519663/781250000000000000",
+          "9211253463104515927632041436723801/30517578125000000000000000",
+          "1610787793989173684330115453124715761460458906521/30517578125000000000000000000000000000"
+        ],
+        [
+          "363/50",
+          "18814927/100000",
+          "145430879132047/7812500000",
+          "2909383903953691805244663/781250000000000000",
+          "9020887371499289970411865273523801/30517578125000000000000000",
+          "1617298998426886345178730997433341121149028906521/30517578125000000000000000000000000000"
+        ],
+        [
+          "363/50",
+          "33606927/100000",
+          "260833532467047/7812500000",
+          "3236322533342053998289663/781250000000000000",
+          "12900698777118193091629063421483801/30517578125000000000000000",
+          "2048127312292256943478854975161241069277711826521/30517578125000000000000000000000000000"
+        ]
+      ],
+      "verification_runtime_s": 5.492825764000372,
+      "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
+      "endpoint_h": [
+        "9",
+        "36",
+        "-16",
+        "4"
+      ],
+      "endpoint_dot_products": [
+        "108133249/1000000",
+        "112328449/1000000",
+        "135109249/1000000",
+        "131221249/1000000",
+        "111461249/1000000",
+        "88162049/1000000"
+      ],
+      "note": "No sampling is used; scaled separation gaps are not asserted as uniform unscaled norm margins.",
+      "shift_sigma": "79/100",
+      "certificate": "s79-100_d8_triangles.json"
+    }
+  ],
+  "searchReproduction": [],
+  "article": {
+    "title": "Sharp Face Theorems for Robust Stability of Quaternionic Polynomials and Polynomial Matrices",
+    "author": "Michael Šebek",
+    "preprintVersion": "2.0",
+    "doi": "10.5281/zenodo.25250141",
+    "status": "Author preprint submitted to the Journal of the Franklin Institute",
+    "pdfSha256": "6d4ee1ff2233204cc016b135ab84cdcd3e5372d1fc265e64262ba658974d9704"
+  },
+  "sourceInventory": {
+    "sha256": "cd04259c927ebdb924b0d554bdfe23fd84eebd13be031336ea35c1fe080d4e79",
+    "verifiedFiles": 24,
+    "origin": {
+      "authorArchive": "JFI_author_package_r2.zip",
+      "authorArchiveSha256": "97c4b72e208f29789c42bc58be422152ed9e580d6b24b64bdb645a1c50a51695",
+      "member": "Upload/JFI_supplement.zip",
+      "memberSha256": "59565b4acdca00d68e406e9ef859f5771de7c2c3a26be57d0edf3f0c0d2bceac",
+      "description": "Original article-specific exact-rational scripts and certificates from the author R2 package. The family in Eq. (35), gain result in Sec. 5.1 and Table 1 also appear in the public JFI preprint version 2.0. All files under source/ are preserved byte for byte."
+    }
+  },
+  "gain": {
+    "minimum_coefficients_excluding_alpha4_power4": [
+      "2376927/50000000",
+      "1706523/250000",
+      "54827/5000",
+      "147/25",
+      "1"
+    ],
+    "critical_gain_open_bracket": [
+      "2747730870121/2000000000000",
+      "6869327175303/5000000000000"
+    ],
+    "exceptional_term": "H(k_D + 1/5) / 8",
+    "checks": "70 monomials x 5 powers, vertex 4 identity and signs passed"
+  },
+  "witnesses": {
+    "affine_minor": "3456",
+    "positive_frequency": {
+      "status": "all exact witness checks passed",
+      "sigma": "3/4",
+      "omega": "1/2",
+      "pairs_one_based": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "values": [
+        [
+          "465645/4096",
+          "100455/1024"
+        ],
+        [
+          "-147795/4096",
+          "-20505/1024"
+        ],
+        [
+          "-90995/4096",
+          "-27545/1024"
+        ]
+      ],
+      "weights": [
+        "918817/4662144",
+        "1535537/4662144",
+        "40885/86336"
+      ],
+      "face_one_based": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "conclusion": "The unreduced norm-control enclosure contains zero at a strictly positive frequency on this face. Frequency subdivision alone cannot repair that enclosure."
+    },
+    "relative_interior": {
+      "shift_sigma": "79/100",
+      "weights": [
+        "0",
+        "1/10",
+        "1/5",
+        "1/5",
+        "0",
+        "1/2"
+      ],
+      "unshifted_coefficients": [
+        [
+          "9/5",
+          "39/5",
+          "-13/5",
+          "43/5"
+        ],
+        [
+          "46/5",
+          "43/5",
+          "2",
+          "9"
+        ],
+        [
+          "6",
+          "8/5",
+          "11/5",
+          "11/5"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "shifted_coefficients": [
+        [
+          "-2216439/1000000",
+          "25057/12500",
+          "-140349/50000",
+          "143151/50000"
+        ],
+        [
+          "15923/10000",
+          "759/125",
+          "-369/250",
+          "1381/250"
+        ],
+        [
+          "363/100",
+          "8/5",
+          "11/5",
+          "11/5"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "shifted_norm_in_ascending_powers": [
+        "25006882875121/1000000000000",
+        "286008774603/5000000000",
+        "1253351523/20000000",
+        "2218441/50000",
+        "57203/2000",
+        "363/50",
+        "1"
+      ],
+      "hurwitz_determinants": [
+        "363/50",
+        "16327807/100000",
+        "34036582045447/7812500000",
+        "45536440187543372990463/781250000000000000",
+        "-1324681921222942424944691155799/30517578125000000000000000",
+        "-33126165650812384495928346119532277671976679/30517578125000000000000000000000000000"
+      ],
+      "fifth_determinant_strict_bounds": [
+        -43408,
+        -43407
+      ],
+      "conclusion": "The shifted norm fails the strict Hurwitz test."
+    }
+  },
+  "certificateSummaries": [
+    {
+      "sigma": "0",
+      "route": "full",
+      "frequency_depth_limit": 7,
+      "initial_domains": 1,
+      "domain_dimension": 5,
+      "controls_per_cell": 21,
+      "parameter_cells": 1,
+      "parameter_splits": 0,
+      "attempted_intervals": 25,
+      "accepted_intervals": 13,
+      "processed_controls": 525,
+      "certificate_expansions": 273,
+      "maximum_parameter_depth": 0,
+      "positive_coefficients": 1911,
+      "splits_above_zero": 0
+    },
+    {
+      "sigma": "0",
+      "route": "faces",
+      "frequency_depth_limit": 7,
+      "initial_domains": 15,
+      "domain_dimension": 3,
+      "controls_per_cell": 10,
+      "parameter_cells": 15,
+      "parameter_splits": 0,
+      "attempted_intervals": 333,
+      "accepted_intervals": 174,
+      "processed_controls": 3330,
+      "certificate_expansions": 1740,
+      "maximum_parameter_depth": 0,
+      "positive_coefficients": 12180,
+      "splits_above_zero": 0
+    },
+    {
+      "sigma": "1/4",
+      "route": "full",
+      "frequency_depth_limit": 7,
+      "initial_domains": 1,
+      "domain_dimension": 5,
+      "controls_per_cell": 21,
+      "parameter_cells": 65,
+      "parameter_splits": 64,
+      "attempted_intervals": 1611,
+      "accepted_intervals": 550,
+      "processed_controls": 33831,
+      "certificate_expansions": 11550,
+      "maximum_parameter_depth": 9,
+      "positive_coefficients": 80850,
+      "splits_above_zero": 64
+    },
+    {
+      "sigma": "1/4",
+      "route": "faces",
+      "frequency_depth_limit": 7,
+      "initial_domains": 15,
+      "domain_dimension": 3,
+      "controls_per_cell": 10,
+      "parameter_cells": 144,
+      "parameter_splits": 129,
+      "attempted_intervals": 3243,
+      "accepted_intervals": 1111,
+      "processed_controls": 32430,
+      "certificate_expansions": 11110,
+      "maximum_parameter_depth": 5,
+      "positive_coefficients": 77770,
+      "splits_above_zero": 129
+    },
+    {
+      "sigma": "1/2",
+      "route": "full",
+      "frequency_depth_limit": 7,
+      "initial_domains": 1,
+      "domain_dimension": 5,
+      "controls_per_cell": 21,
+      "parameter_cells": 105,
+      "parameter_splits": 104,
+      "attempted_intervals": 2665,
+      "accepted_intervals": 917,
+      "processed_controls": 55965,
+      "certificate_expansions": 19257,
+      "maximum_parameter_depth": 9,
+      "positive_coefficients": 134799,
+      "splits_above_zero": 104
+    },
+    {
+      "sigma": "1/2",
+      "route": "faces",
+      "frequency_depth_limit": 7,
+      "initial_domains": 15,
+      "domain_dimension": 3,
+      "controls_per_cell": 10,
+      "parameter_cells": 184,
+      "parameter_splits": 169,
+      "attempted_intervals": 4119,
+      "accepted_intervals": 1389,
+      "processed_controls": 41190,
+      "certificate_expansions": 13890,
+      "maximum_parameter_depth": 5,
+      "positive_coefficients": 97230,
+      "splits_above_zero": 169
+    },
+    {
+      "sigma": "5/8",
+      "route": "full",
+      "frequency_depth_limit": 7,
+      "initial_domains": 1,
+      "domain_dimension": 5,
+      "controls_per_cell": 21,
+      "parameter_cells": 205,
+      "parameter_splits": 204,
+      "attempted_intervals": 5028,
+      "accepted_intervals": 1593,
+      "processed_controls": 105588,
+      "certificate_expansions": 33453,
+      "maximum_parameter_depth": 12,
+      "positive_coefficients": 234171,
+      "splits_above_zero": 203
+    },
+    {
+      "sigma": "5/8",
+      "route": "faces",
+      "frequency_depth_limit": 7,
+      "initial_domains": 15,
+      "domain_dimension": 3,
+      "controls_per_cell": 10,
+      "parameter_cells": 218,
+      "parameter_splits": 203,
+      "attempted_intervals": 4950,
+      "accepted_intervals": 1649,
+      "processed_controls": 49500,
+      "certificate_expansions": 16490,
+      "maximum_parameter_depth": 8,
+      "positive_coefficients": 115430,
+      "splits_above_zero": 197
+    },
+    {
+      "sigma": "7/10",
+      "route": "full",
+      "frequency_depth_limit": 7,
+      "initial_domains": 1,
+      "domain_dimension": 5,
+      "controls_per_cell": 21,
+      "parameter_cells": 365,
+      "parameter_splits": 364,
+      "attempted_intervals": 8787,
+      "accepted_intervals": 2764,
+      "processed_controls": 184527,
+      "certificate_expansions": 58044,
+      "maximum_parameter_depth": 13,
+      "positive_coefficients": 406308,
+      "splits_above_zero": 363
+    },
+    {
+      "sigma": "7/10",
+      "route": "faces",
+      "frequency_depth_limit": 7,
+      "initial_domains": 15,
+      "domain_dimension": 3,
+      "controls_per_cell": 10,
+      "parameter_cells": 290,
+      "parameter_splits": 275,
+      "attempted_intervals": 6590,
+      "accepted_intervals": 2140,
+      "processed_controls": 65900,
+      "certificate_expansions": 21400,
+      "maximum_parameter_depth": 8,
+      "positive_coefficients": 149800,
+      "splits_above_zero": 269
+    },
+    {
+      "sigma": "3/4",
+      "route": "full",
+      "frequency_depth_limit": 7,
+      "initial_domains": 1,
+      "domain_dimension": 5,
+      "controls_per_cell": 21,
+      "parameter_cells": 1008,
+      "parameter_splits": 1007,
+      "attempted_intervals": 24571,
+      "accepted_intervals": 7898,
+      "processed_controls": 515991,
+      "certificate_expansions": 165858,
+      "maximum_parameter_depth": 19,
+      "positive_coefficients": 1161006,
+      "splits_above_zero": 1002
+    },
+    {
+      "sigma": "3/4",
+      "route": "faces",
+      "frequency_depth_limit": 7,
+      "initial_domains": 15,
+      "domain_dimension": 3,
+      "controls_per_cell": 10,
+      "parameter_cells": 426,
+      "parameter_splits": 411,
+      "attempted_intervals": 9945,
+      "accepted_intervals": 3243,
+      "processed_controls": 99450,
+      "certificate_expansions": 32430,
+      "maximum_parameter_depth": 11,
+      "positive_coefficients": 227010,
+      "splits_above_zero": 390
+    },
+    {
+      "sigma": "79/100",
+      "route": "triangles",
+      "frequency_depth_limit": 8,
+      "initial_domains": 20,
+      "domain_dimension": 2,
+      "controls_per_cell": 6,
+      "parameter_cells": 130,
+      "parameter_splits": 110,
+      "attempted_intervals": 3148,
+      "accepted_intervals": 1005,
+      "processed_controls": 18888,
+      "certificate_expansions": 6030,
+      "maximum_parameter_depth": 9,
+      "positive_coefficients": 42210,
+      "splits_above_zero": 99
+    }
+  ],
+  "selectedCertificates": [
+    "s0_d7_full.json",
+    "s0_d7_faces.json",
+    "s1-4_d7_full.json",
+    "s1-4_d7_faces.json",
+    "s1-2_d7_full.json",
+    "s1-2_d7_faces.json",
+    "s5-8_d7_full.json",
+    "s5-8_d7_faces.json",
+    "s7-10_d7_full.json",
+    "s7-10_d7_faces.json",
+    "s3-4_d7_full.json",
+    "s3-4_d7_faces.json",
+    "s79-100_d8_triangles.json"
+  ],
+  "elapsedSeconds": 308.7442789960005
+}

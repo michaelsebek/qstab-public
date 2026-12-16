@@ -1,0 +1,147 @@
+{
+  "schema": "qstab.qb03-jfi.source-inventory.1",
+  "article": {
+    "title": "Sharp Face Theorems for Robust Stability of Quaternionic Polynomials and Polynomial Matrices",
+    "author": "Michael Šebek",
+    "preprintVersion": "2.0",
+    "doi": "10.5281/zenodo.25250141",
+    "status": "Author preprint submitted to the Journal of the Franklin Institute",
+    "pdfSha256": "6d4ee1ff2233204cc016b135ab84cdcd3e5372d1fc265e64262ba658974d9704"
+  },
+  "origin": {
+    "authorArchive": "JFI_author_package_r2.zip",
+    "authorArchiveSha256": "97c4b72e208f29789c42bc58be422152ed9e580d6b24b64bdb645a1c50a51695",
+    "member": "Upload/JFI_supplement.zip",
+    "memberSha256": "59565b4acdca00d68e406e9ef859f5771de7c2c3a26be57d0edf3f0c0d2bceac",
+    "description": "Original article-specific exact-rational scripts and certificates from the author R2 package. The family in Eq. (35), gain result in Sec. 5.1 and Table 1 also appear in the public JFI preprint version 2.0. All files under source/ are preserved byte for byte."
+  },
+  "scope": "Exact gain coefficient calculation, geometric and Hurwitz witnesses, and 13 rational cubic certificates. The software core, native MATLAB check and historical qb03 reproduction have separate scope and provenance.",
+  "historicalSoftwareUsedInArticle": {
+    "version": "0.18.0",
+    "doi": "10.5281/zenodo.24086085",
+    "scope": "Fixed-gain mechanical example"
+  },
+  "files": [
+    {
+      "path": "source/README.md",
+      "bytes": 4668,
+      "sha256": "0df59a5a5683f94411437bdfdf16a7254505cc90be79fa643831f6e171e68dca"
+    },
+    {
+      "path": "source/SHA256SUMS.txt",
+      "bytes": 2073,
+      "sha256": "2cfe4d65c1568dd402a5aa7ac656a8623d7f9be2c0314ffe09967199e1ebfeb3"
+    },
+    {
+      "path": "source/certificates/s0_d7_faces.json",
+      "bytes": 69281,
+      "sha256": "acefbdc49cc49e8de51778b7de335f1a19592f95d3f485fac546d0b81fc19fc0"
+    },
+    {
+      "path": "source/certificates/s0_d7_full.json",
+      "bytes": 8688,
+      "sha256": "afd152daa10bd502f911ec54aa3705c0fdb7e0bdfa6417f1fe97589514af1b71"
+    },
+    {
+      "path": "source/certificates/s1-2_d7_faces.json",
+      "bytes": 573638,
+      "sha256": "d6f8feb587d60b803d321484855c58df08900a5a4ef027e4566d03f84dd6edce"
+    },
+    {
+      "path": "source/certificates/s1-2_d7_full.json",
+      "bytes": 406803,
+      "sha256": "8c0579e2d49e0ed676ca0b18e70b4a2a1dc4df55f96c9aca255deb6c769abff5"
+    },
+    {
+      "path": "source/certificates/s1-4_d7_faces.json",
+      "bytes": 467989,
+      "sha256": "599def53eb70868ea44878afdb3be9d6d5045594cd30ee21b24c536e9d928cec"
+    },
+    {
+      "path": "source/certificates/s1-4_d7_full.json",
+      "bytes": 248972,
+      "sha256": "64ceed566009e3ae4f6a764156916c8af028822dd301df2c91f19189e603addb"
+    },
+    {
+      "path": "source/certificates/s3-4_d7_faces.json",
+      "bytes": 1343008,
+      "sha256": "373a6d5ab40a5588804bcd8622ee096612e6cd0aad2c5c752dea62217a4ec9a4"
+    },
+    {
+      "path": "source/certificates/s3-4_d7_full.json",
+      "bytes": 3577534,
+      "sha256": "55c10d66ea422c4e7e9f4928375c5ff0b9e64338a806755fea160992ad4025e3"
+    },
+    {
+      "path": "source/certificates/s5-8_d7_faces.json",
+      "bytes": 694444,
+      "sha256": "9bae6d6408ea828e8cd165d45bf7842f50b2dbe4af935806723ae754ea6b3747"
+    },
+    {
+      "path": "source/certificates/s5-8_d7_full.json",
+      "bytes": 727927,
+      "sha256": "8becd995fdeabbe62d995772e6128db4ed8af0609bd2602e485f1f2bbae8de8a"
+    },
+    {
+      "path": "source/certificates/s7-10_d7_faces.json",
+      "bytes": 924092,
+      "sha256": "b287b994f172eed7c700c92b21ba46fc62427c7e5a13c687f9626eab3e753275"
+    },
+    {
+      "path": "source/certificates/s7-10_d7_full.json",
+      "bytes": 1295176,
+      "sha256": "dfc0e27db3e18d7a486938c32deb1eba0da06e3ed6facc6b8533b6b456e5be17"
+    },
+    {
+      "path": "source/certificates/s79-100_d8_triangles.json",
+      "bytes": 433012,
+      "sha256": "35a806ed7a3d304f40840c1fa491057baf423855f940a30f14b8e0afd777d77b"
+    },
+    {
+      "path": "source/comparison.csv",
+      "bytes": 1064,
+      "sha256": "83bf183d4b5c767772a924e290a64a646c1a35f41973bd572325bbdcacf273a2"
+    },
+    {
+      "path": "source/gain.py",
+      "bytes": 3386,
+      "sha256": "f527023c7ee9292b4d0fe4a9570062bf072aea28c32f520dbfadff1d3929dd67"
+    },
+    {
+      "path": "source/gain_coefficients.csv",
+      "bytes": 4758,
+      "sha256": "e9c0638eda0701e57e5ff1672976ce2bf3243384f59e5d73ad71fa57cf60057d"
+    },
+    {
+      "path": "source/generate.py",
+      "bytes": 8844,
+      "sha256": "d4e0024b657f6ce440068fe4ed6954c26f4ec7f5dbe210114ae0a0339cd1026c"
+    },
+    {
+      "path": "source/rational_separator.py",
+      "bytes": 2151,
+      "sha256": "fa1bd59890eb3b1ca89a6834a5f729034ed4d03905400a84d1461a87ec0c279d"
+    },
+    {
+      "path": "source/reproduce.py",
+      "bytes": 4616,
+      "sha256": "fa99c2cc6150427cc9379ac6cf1bc9114b4a2ec3a0fc77a61ab7c6047daf9a44"
+    },
+    {
+      "path": "source/verify.py",
+      "bytes": 6871,
+      "sha256": "61202d853dc2b29b34d408b7167cfeb7a7c06fc35678a06bfa7db849dba4e829"
+    },
+    {
+      "path": "source/witnesses.json",
+      "bytes": 2419,
+      "sha256": "25d6e355f837f4ccab0d348348b2d6929877435322e068e68ff79e5bda9fb975"
+    },
+    {
+      "path": "source/witnesses.py",
+      "bytes": 3245,
+      "sha256": "c65220df955944daede7eedc4a4b201c1b3455c82ce7a6a56b4cd7ae613b62a4"
+    }
+  ],
+  "acknowledgement": "This work was co-funded by the European Union under the project ROBOPROX (reg. no. CZ.02.01.01/00/22_008/0004590)."
+}

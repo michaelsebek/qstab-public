@@ -1,0 +1,14 @@
+{
+  "section": "Control and certification examples",
+  "r2_r3_bytes_equal": false,
+  "utf8_bytes_r2": 19448,
+  "utf8_bytes_r3": 19780,
+  "r2_sha256": "4860662de1900457cb0b379337ac6840627120a88d8e97d2e6828a1e17039583",
+  "r3_sha256": "71dd01cf628f552876fad690b07ef71436bb196dafc29d89f3c8bf809806a9d1",
+  "old_source": "JFI_author_package_r2.zip/Source/manuscript.tex",
+  "new_source": "JFI_author_package_r3.zip/Upload/JFI_LaTeX_r3.zip/manuscript.tex",
+  "cubic_section_except_computational_verification_bytes_equal": true,
+  "cubic_section_r2_sha256": "ddffbcdd127726dbec37be799720e526d80a47db1ba0cba191fa73961067d738",
+  "cubic_section_r3_sha256": "ddffbcdd127726dbec37be799720e526d80a47db1ba0cba191fa73961067d738",
+  "differences": "The exact coefficient expansion is described through integer scaling by 10^8 in R3; the five reported rational minima are unchanged. The Software paragraph is replaced by Computational verification, adding the separate MATLAB evidence. The entire cubic subsection before that paragraph is byte-identical."
+}

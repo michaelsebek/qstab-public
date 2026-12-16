@@ -1,4 +1,17 @@
-# Validation of qstab 0.20.0
+# Validation of qstab
+
+## qstab 0.20.1: complete native JFI study
+
+The JFI launcher passed in native MATLAB R2024b Update 2 on 16 December 2026:
+all 13 numerical rows, nine nominal members, all five mechanical facets and
+PNG/PDF/result-ZIP export. All 223 recorded source hashes and byte sizes match
+the tested distribution. Finalization changes only one descriptive validation
+string and documentation/evidence. See [JFI_VALIDATION.md](JFI_VALIDATION.md)
+for the new native run, the earlier standalone result and the independently
+verified exact certificates. The historical general regression suite was not
+rerun as part of this JFI study.
+
+## Historical qstab 0.20.0 evidence
 
 ## Native MATLAB evidence and final source provenance
 

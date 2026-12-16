@@ -1,0 +1,450 @@
+{
+  "schema": "qstab.qb03-jfi.exact-report.1",
+  "ok": true,
+  "status": "EXACT_SEARCHES_OK",
+  "startedUTC": "2026-12-15T20:15:08.663436+00:00",
+  "runtime": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "selection": "triangles",
+  "requested": {
+    "verify": false,
+    "rerun": true
+  },
+  "scope": {
+    "sourceFilesVerified": 24,
+    "gainCoefficientsRecomputed": true,
+    "witnessesRecomputed": true,
+    "archivedSummariesChecked": 13,
+    "selectedCertificates": 1,
+    "completeCertificatesVerified": 0,
+    "freshSearches": 1,
+    "sourceFilesUnchanged": true,
+    "all13ProofsVerified": false,
+    "all13SearchCostsReproduced": false,
+    "matlabInvoked": false,
+    "arithmetic": "fractions.Fraction",
+    "summaryMeaning": "Stored certificate counts, internally checked and compared with the article CSV. Unsuccessful trial counts are independently recomputed only by --rerun."
+  },
+  "proofVerification": [],
+  "searchReproduction": [
+    {
+      "certificate": "s79-100_d8_triangles.json",
+      "status": "SEARCH_REPRODUCED",
+      "actualSummary": {
+        "sigma": "79/100",
+        "route": "triangles",
+        "frequency_depth_limit": 8,
+        "initial_domains": 20,
+        "domain_dimension": 2,
+        "controls_per_cell": 6,
+        "parameter_cells": 130,
+        "parameter_splits": 110,
+        "attempted_intervals": 3148,
+        "accepted_intervals": 1005,
+        "processed_controls": 18888,
+        "certificate_expansions": 6030,
+        "maximum_parameter_depth": 9,
+        "positive_coefficients": 42210,
+        "splits_above_zero": 99
+      },
+      "runtimeSeconds": 16.73431910200088,
+      "comparison": "trees, leaves, vertices, endpoint, failed terminal intervals and summary"
+    }
+  ],
+  "article": {
+    "title": "Sharp Face Theorems for Robust Stability of Quaternionic Polynomials and Polynomial Matrices",
+    "author": "Michael Šebek",
+    "preprintVersion": "2.0",
+    "doi": "10.5281/zenodo.25250141",
+    "status": "Author preprint submitted to the Journal of the Franklin Institute",
+    "pdfSha256": "6d4ee1ff2233204cc016b135ab84cdcd3e5372d1fc265e64262ba658974d9704"
+  },
+  "sourceInventory": {
+    "sha256": "cd04259c927ebdb924b0d554bdfe23fd84eebd13be031336ea35c1fe080d4e79",
+    "verifiedFiles": 24,
+    "origin": {
+      "authorArchive": "JFI_author_package_r2.zip",
+      "authorArchiveSha256": "97c4b72e208f29789c42bc58be422152ed9e580d6b24b64bdb645a1c50a51695",
+      "member": "Upload/JFI_supplement.zip",
+      "memberSha256": "59565b4acdca00d68e406e9ef859f5771de7c2c3a26be57d0edf3f0c0d2bceac",
+      "description": "Original article-specific exact-rational scripts and certificates from the author R2 package. The family in Eq. (35), gain result in Sec. 5.1 and Table 1 also appear in the public JFI preprint version 2.0. All files under source/ are preserved byte for byte."
+    }
+  },
+  "gain": {
+    "minimum_coefficients_excluding_alpha4_power4": [
+      "2376927/50000000",
+      "1706523/250000",
+      "54827/5000",
+      "147/25",
+      "1"
+    ],
+    "critical_gain_open_bracket": [
+      "2747730870121/2000000000000",
+      "6869327175303/5000000000000"
+    ],
+    "exceptional_term": "H(k_D + 1/5) / 8",
+    "checks": "70 monomials x 5 powers, vertex 4 identity and signs passed"
+  },
+  "witnesses": {
+    "affine_minor": "3456",
+    "positive_frequency": {
+      "status": "all exact witness checks passed",
+      "sigma": "3/4",
+      "omega": "1/2",
+      "pairs_one_based": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "values": [
+        [
+          "465645/4096",
+          "100455/1024"
+        ],
+        [
+          "-147795/4096",
+          "-20505/1024"
+        ],
+        [
+          "-90995/4096",
+          "-27545/1024"
+        ]
+      ],
+      "weights": [
+        "918817/4662144",
+        "1535537/4662144",
+        "40885/86336"
+      ],
+      "face_one_based": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "conclusion": "The unreduced norm-control enclosure contains zero at a strictly positive frequency on this face. Frequency subdivision alone cannot repair that enclosure."
+    },
+    "relative_interior": {
+      "shift_sigma": "79/100",
+      "weights": [
+        "0",
+        "1/10",
+        "1/5",
+        "1/5",
+        "0",
+        "1/2"
+      ],
+      "unshifted_coefficients": [
+        [
+          "9/5",
+          "39/5",
+          "-13/5",
+          "43/5"
+        ],
+        [
+          "46/5",
+          "43/5",
+          "2",
+          "9"
+        ],
+        [
+          "6",
+          "8/5",
+          "11/5",
+          "11/5"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "shifted_coefficients": [
+        [
+          "-2216439/1000000",
+          "25057/12500",
+          "-140349/50000",
+          "143151/50000"
+        ],
+        [
+          "15923/10000",
+          "759/125",
+          "-369/250",
+          "1381/250"
+        ],
+        [
+          "363/100",
+          "8/5",
+          "11/5",
+          "11/5"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "shifted_norm_in_ascending_powers": [
+        "25006882875121/1000000000000",
+        "286008774603/5000000000",
+        "1253351523/20000000",
+        "2218441/50000",
+        "57203/2000",
+        "363/50",
+        "1"
+      ],
+      "hurwitz_determinants": [
+        "363/50",
+        "16327807/100000",
+        "34036582045447/7812500000",
+        "45536440187543372990463/781250000000000000",
+        "-1324681921222942424944691155799/30517578125000000000000000",
+        "-33126165650812384495928346119532277671976679/30517578125000000000000000000000000000"
+      ],
+      "fifth_determinant_strict_bounds": [
+        -43408,
+        -43407
+      ],
+      "conclusion": "The shifted norm fails the strict Hurwitz test."
+    }
+  },
+  "certificateSummaries": [
+    {
+      "sigma": "0",
+      "route": "full",
+      "frequency_depth_limit": 7,
+      "initial_domains": 1,
+      "domain_dimension": 5,
+      "controls_per_cell": 21,
+      "parameter_cells": 1,
+      "parameter_splits": 0,
+      "attempted_intervals": 25,
+      "accepted_intervals": 13,
+      "processed_controls": 525,
+      "certificate_expansions": 273,
+      "maximum_parameter_depth": 0,
+      "positive_coefficients": 1911,
+      "splits_above_zero": 0
+    },
+    {
+      "sigma": "0",
+      "route": "faces",
+      "frequency_depth_limit": 7,
+      "initial_domains": 15,
+      "domain_dimension": 3,
+      "controls_per_cell": 10,
+      "parameter_cells": 15,
+      "parameter_splits": 0,
+      "attempted_intervals": 333,
+      "accepted_intervals": 174,
+      "processed_controls": 3330,
+      "certificate_expansions": 1740,
+      "maximum_parameter_depth": 0,
+      "positive_coefficients": 12180,
+      "splits_above_zero": 0
+    },
+    {
+      "sigma": "1/4",
+      "route": "full",
+      "frequency_depth_limit": 7,
+      "initial_domains": 1,
+      "domain_dimension": 5,
+      "controls_per_cell": 21,
+      "parameter_cells": 65,
+      "parameter_splits": 64,
+      "attempted_intervals": 1611,
+      "accepted_intervals": 550,
+      "processed_controls": 33831,
+      "certificate_expansions": 11550,
+      "maximum_parameter_depth": 9,
+      "positive_coefficients": 80850,
+      "splits_above_zero": 64
+    },
+    {
+      "sigma": "1/4",
+      "route": "faces",
+      "frequency_depth_limit": 7,
+      "initial_domains": 15,
+      "domain_dimension": 3,
+      "controls_per_cell": 10,
+      "parameter_cells": 144,
+      "parameter_splits": 129,
+      "attempted_intervals": 3243,
+      "accepted_intervals": 1111,
+      "processed_controls": 32430,
+      "certificate_expansions": 11110,
+      "maximum_parameter_depth": 5,
+      "positive_coefficients": 77770,
+      "splits_above_zero": 129
+    },
+    {
+      "sigma": "1/2",
+      "route": "full",
+      "frequency_depth_limit": 7,
+      "initial_domains": 1,
+      "domain_dimension": 5,
+      "controls_per_cell": 21,
+      "parameter_cells": 105,
+      "parameter_splits": 104,
+      "attempted_intervals": 2665,
+      "accepted_intervals": 917,
+      "processed_controls": 55965,
+      "certificate_expansions": 19257,
+      "maximum_parameter_depth": 9,
+      "positive_coefficients": 134799,
+      "splits_above_zero": 104
+    },
+    {
+      "sigma": "1/2",
+      "route": "faces",
+      "frequency_depth_limit": 7,
+      "initial_domains": 15,
+      "domain_dimension": 3,
+      "controls_per_cell": 10,
+      "parameter_cells": 184,
+      "parameter_splits": 169,
+      "attempted_intervals": 4119,
+      "accepted_intervals": 1389,
+      "processed_controls": 41190,
+      "certificate_expansions": 13890,
+      "maximum_parameter_depth": 5,
+      "positive_coefficients": 97230,
+      "splits_above_zero": 169
+    },
+    {
+      "sigma": "5/8",
+      "route": "full",
+      "frequency_depth_limit": 7,
+      "initial_domains": 1,
+      "domain_dimension": 5,
+      "controls_per_cell": 21,
+      "parameter_cells": 205,
+      "parameter_splits": 204,
+      "attempted_intervals": 5028,
+      "accepted_intervals": 1593,
+      "processed_controls": 105588,
+      "certificate_expansions": 33453,
+      "maximum_parameter_depth": 12,
+      "positive_coefficients": 234171,
+      "splits_above_zero": 203
+    },
+    {
+      "sigma": "5/8",
+      "route": "faces",
+      "frequency_depth_limit": 7,
+      "initial_domains": 15,
+      "domain_dimension": 3,
+      "controls_per_cell": 10,
+      "parameter_cells": 218,
+      "parameter_splits": 203,
+      "attempted_intervals": 4950,
+      "accepted_intervals": 1649,
+      "processed_controls": 49500,
+      "certificate_expansions": 16490,
+      "maximum_parameter_depth": 8,
+      "positive_coefficients": 115430,
+      "splits_above_zero": 197
+    },
+    {
+      "sigma": "7/10",
+      "route": "full",
+      "frequency_depth_limit": 7,
+      "initial_domains": 1,
+      "domain_dimension": 5,
+      "controls_per_cell": 21,
+      "parameter_cells": 365,
+      "parameter_splits": 364,
+      "attempted_intervals": 8787,
+      "accepted_intervals": 2764,
+      "processed_controls": 184527,
+      "certificate_expansions": 58044,
+      "maximum_parameter_depth": 13,
+      "positive_coefficients": 406308,
+      "splits_above_zero": 363
+    },
+    {
+      "sigma": "7/10",
+      "route": "faces",
+      "frequency_depth_limit": 7,
+      "initial_domains": 15,
+      "domain_dimension": 3,
+      "controls_per_cell": 10,
+      "parameter_cells": 290,
+      "parameter_splits": 275,
+      "attempted_intervals": 6590,
+      "accepted_intervals": 2140,
+      "processed_controls": 65900,
+      "certificate_expansions": 21400,
+      "maximum_parameter_depth": 8,
+      "positive_coefficients": 149800,
+      "splits_above_zero": 269
+    },
+    {
+      "sigma": "3/4",
+      "route": "full",
+      "frequency_depth_limit": 7,
+      "initial_domains": 1,
+      "domain_dimension": 5,
+      "controls_per_cell": 21,
+      "parameter_cells": 1008,
+      "parameter_splits": 1007,
+      "attempted_intervals": 24571,
+      "accepted_intervals": 7898,
+      "processed_controls": 515991,
+      "certificate_expansions": 165858,
+      "maximum_parameter_depth": 19,
+      "positive_coefficients": 1161006,
+      "splits_above_zero": 1002
+    },
+    {
+      "sigma": "3/4",
+      "route": "faces",
+      "frequency_depth_limit": 7,
+      "initial_domains": 15,
+      "domain_dimension": 3,
+      "controls_per_cell": 10,
+      "parameter_cells": 426,
+      "parameter_splits": 411,
+      "attempted_intervals": 9945,
+      "accepted_intervals": 3243,
+      "processed_controls": 99450,
+      "certificate_expansions": 32430,
+      "maximum_parameter_depth": 11,
+      "positive_coefficients": 227010,
+      "splits_above_zero": 390
+    },
+    {
+      "sigma": "79/100",
+      "route": "triangles",
+      "frequency_depth_limit": 8,
+      "initial_domains": 20,
+      "domain_dimension": 2,
+      "controls_per_cell": 6,
+      "parameter_cells": 130,
+      "parameter_splits": 110,
+      "attempted_intervals": 3148,
+      "accepted_intervals": 1005,
+      "processed_controls": 18888,
+      "certificate_expansions": 6030,
+      "maximum_parameter_depth": 9,
+      "positive_coefficients": 42210,
+      "splits_above_zero": 99
+    }
+  ],
+  "selectedCertificates": [
+    "s79-100_d8_triangles.json"
+  ],
+  "elapsedSeconds": 17.257017985999482
+}

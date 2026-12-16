@@ -1,0 +1,25 @@
+{
+  "schema": "qstab.qb03-jfi.wrapper-validation.1",
+  "passed": 3,
+  "failed": 0,
+  "scope": "New Python replay wrapper guards only; numerical proof audits have their own reports.",
+  "cases": [
+    {
+      "name": "optimized Python is rejected before certificate imports",
+      "ok": true,
+      "exitCode": 1
+    },
+    {
+      "name": "modified archived source is rejected",
+      "ok": true,
+      "message": "Source fingerprint mismatch: source/gain.py"
+    },
+    {
+      "name": "report output inside frozen sources is rejected before writing",
+      "ok": true,
+      "message": "The output directory must be outside the archived source folder."
+    }
+  ],
+  "sourceFilesChecked": 24,
+  "wrapperSha256": "1cec9c0fb6c49eb71d4eb8d17efb70426911715c9b16cfc627d934549f820905"
+}

@@ -1,0 +1,16 @@
+{
+  "parser": "MISS_HIT Core",
+  "parserVersion": "0.9.44",
+  "grammar": "MATLAB 2022a",
+  "exitCode": 0,
+  "files": [
+    "run_qstab_jfi.m"
+  ],
+  "priorTwoFileParsePassed": true,
+  "notNativeRun": true,
+  "stdout": "MISS_HIT Style Summary: 1 file(s) analysed, everything seems fine",
+  "stderr": "",
+  "wrapperSha256": "a0eb08dd91abec29647ce21d8f826d7f9d794cc2ee46701cbd0934814465cf2f",
+  "checkerSha256": "336c4c20bb90d5c41d0ca002ab1c9b19c6010cab266e434d961b9d51c7400297",
+  "change": "Replace isfinite test with isnan/isinf in JSON converter only."
+}

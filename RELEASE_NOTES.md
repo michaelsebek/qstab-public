@@ -1,3 +1,21 @@
+# qstab 0.20.1
+
+Adds the scalar reproduction study for the revised polytope preprint submitted to the *Journal of the Franklin Institute*. `run_qstab_jfi` provides a common entry point for the mechanical feedback-gain calculation, the revised cubic family, the matched subdivision comparisons and the two-dimensional-face counterexample. Exact rational certificate verification is provided separately from MATLAB double-precision calculations. See [the JFI study](docs/jfi_article.md) for commands, reference values and the relation to the general qstab solvers.
+
+The documentation and citation metadata now identify preprint version 2.0, *Sharp Face Theorems for Robust Stability of Quaternionic Polynomials and Polynomial Matrices*, [doi:10.5281/zenodo.25250141](https://doi.org/10.5281/zenodo.25250141). The original G07 example and `reproducibility/qb03` retain the polynomial data and source identities of the earlier preprint. In particular, their cubic certificate does not reproduce the revised Table 1.
+
+The general scalar numerical and symbolic methods retain their existing interfaces and assurance levels. This update adds no robust polynomial-matrix family API. Theorem 6 is identified as a result of the paper outside the implemented robust-family scope; existing nominal matrix features retain their documented status.
+
+**Native JFI validation passed:** `run_qstab_jfi('all','Plots',true)` completed on 16 December 2026 in MATLAB R2024b Update 2, Windows PCWIN64. All 13 numerical rows matched all eight reference counters. The separate public qstab calculation passed nine nominal member checks and returned a stable result for all five mechanical facets using 411 cells. Both figures were exported as PNG and PDF, and the result ZIP was saved successfully. The caller's path, current folder and RNG state were restored. [JFI validation](verification/JFI_VALIDATION.md) · [Native report](verification/native-matlab-jfi-0.20.1.json).
+
+The recorded hashes of all 223 MATLAB files match the tested package. Finalization updates only the validation description in `qstab.about`, documentation and saved evidence; numerical algorithms, the article checker, launcher and test implementations are unchanged. The separate exact rational verification of all 13 certificates remains documented independently. Historical 0.20.0 regression totals below are not counts for the new JFI workflow.
+
+### Acknowledgements
+
+This work was co-funded by the European Union under the project ROBOPROX (reg. no. CZ.02.01.01/00/22_008/0004590).
+
+---
+
 # qstab 0.20.0
 
 Adds the scalar one-quaternion study, exact first-positive-ray certificates (`qstab.raycertificate`) and verification of supplied global-radius bounds (`qstab.radiuscertificate`). Extends fixed-frequency gain geometry, ordered SVD diagnostics, original-polynomial evaluation witnesses and frequency scaling. Decimal/scientific text and polynomial zero identities now remain exact throughout the symbolic branch. See [the one-parameter guide](docs/oneparameter_article.md).

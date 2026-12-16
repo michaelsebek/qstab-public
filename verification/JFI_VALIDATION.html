@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JFI scalar study: native validation</title><link rel="stylesheet" href="../docs/style.css"></head><body><main><h1 id="validation-of-the-jfi-scalar-study-in-qstab-0201">Validation of the JFI scalar study in qstab 0.20.1</h1>
+<p><strong>The complete qstab 0.20.1 JFI study passed natively on 16 December 2026.</strong> The saved result archive binds that run to all 223 delivered MATLAB source files. The earlier standalone article check and the independent exact rational verification retain their separate records below.</p>
+<h2 id="complete-native-matlab-run">Complete native MATLAB run</h2>
+<p>The author supplied run <code>20261216T102328_tp8ee28139_cb61_4fd7_a0ed_6bbc1d5b45ea</code>, using MATLAB <code>24.2.0.2773142 (R2024b) Update 2</code>, PCWIN64. Its eleven-file ZIP passes CRC checks. MAT and JSON agree throughout, including all 13 rows of eight computed operation counters and their reference values.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Check</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Complete JFI numerical study</td>
+<td><code>NATIVE_MATLAB_JFI_OK</code>, both requested groups passed</td>
+</tr>
+<tr class="even">
+<td>Article comparisons</td>
+<td>All 13 rows and 104 counters agree with their references</td>
+</tr>
+<tr class="odd">
+<td>Current public qstab</td>
+<td>Nine nominal members passed; all five mechanical facets stable at gain 1.5, 411 processed cells</td>
+</tr>
+<tr class="even">
+<td>Environment</td>
+<td>Path, current folder and RNG restoration reported successful</td>
+</tr>
+<tr class="odd">
+<td>Graphics and export</td>
+<td>Two PNG and two PDF figures, MAT/JSON/TXT/CSV and current-run ZIP exported; <code>EXPORTED_SAVED_JFI_RESULTS</code>, no recorded errors</td>
+</tr>
+<tr class="even">
+<td>Source reconciliation</td>
+<td>All 223 paths, SHA-256 digests and byte sizes match the tested distribution; no extra or missing MATLAB sources</td>
+</tr>
+<tr class="odd">
+<td>Exact rational replay</td>
+<td>Not launched by MATLAB; the separately verified 13 certificates retain the record below</td>
+</tr>
+</tbody>
+</table>
+<p><a href="native-matlab-jfi-0.20.1.json">Portable native evidence</a> retains the full source manifest and the original archive/artifact digests. The <a href="jfi-native-0.20.1/report.txt">readable report</a>, <a href="jfi-native-0.20.1/computed_counts.csv">computed counts</a>, <a href="jfi-native-0.20.1/reference_counts.csv">reference counts</a>, and <a href="jfi-native-0.20.1/values.csv">computed values</a> omit personal installation paths. The original native figures are included in the same directory.</p>
+<p>This run does not repeat the historical 748-check general regression suite. <code>NOT_RUN_BY_MATLAB</code> is the intended status of the separate Python proof replay.</p>
+<h3 id="finalization-after-the-native-run">Finalization after the native run</h3>
+<p>All tested numerical algorithms, examples, tests, the new launcher and the original article checker remain byte-identical. Of the 223 MATLAB files, <strong>222 are identical to the native-run sources</strong>. The sole change is the descriptive <code>info.jfiValidation</code> string in <code>src/+qstab/about.m</code>, which now reports the completed native run. Documentation, portable evidence and the distribution manifest are updated. No new MATLAB run is claimed after these text-only finalization edits.</p>
+<h2 id="sources-and-original-native-matlab-evidence">Sources and original native MATLAB evidence</h2>
+<p>The article is Michael Šebek's <em>Sharp Face Theorems for Robust Stability of Quaternionic Polynomials and Polynomial Matrices</em>, author preprint 2.0, submitted to the Journal of the Franklin Institute: <a href="https://doi.org/10.5281/zenodo.25250141">10.5281/zenodo.25250141</a>.</p>
+<p>The 24 files in <code>reproducibility/qb03_jfi/source/</code> are byte-for-byte copies from <code>JFI_author_package_r2.zip → Upload/JFI_supplement.zip</code>. <a href="../reproducibility/qb03_jfi/sources.json">sources.json</a> records their hashes. The revised cubic definition, Table 1 and the associated subsection in the R2 and R3 author packages agree; later editorial changes clarify the gain coefficient expansion and the independent MATLAB checks. <a href="jfi-manuscript-source-comparison.json">Source comparison</a>.</p>
+<p>The unchanged numerical checker has SHA-256 <code>336c4c20bb90d5c41d0ca002ab1c9b19c6010cab266e434d961b9d51c7400297</code>. The author supplied it together with <code>JFI_R2_vysledek.mat</code>. That report records MATLAB <code>24.2.0.2773142 (R2024b) Update 2</code>, PCWIN64, start <code>20261215T075813</code>, and <code>PASS</code> for mode <code>all</code>. Its elapsed time was 1.5182575 seconds, a property of that particular run rather than a portable timing claim.</p>
+<p>The original MAT report has no embedded source fingerprint, so the historical byte-level binding of source and execution is not asserted. The report also does not include the optional <code>qstab</code> mode or the new launcher's export code. <a href="native-matlab-jfi-original.json">Portable evidence</a> retains the source/report digests and computed data; <a href="jfi-original-native-counts.csv">original counts</a> provide all 13 rows. Personal installation paths are not included.</p>
+<h2 id="exact-checks-freshly-executed-during-release-preparation">Exact checks freshly executed during release preparation</h2>
+<p>The command was:</p>
+<pre class="text"><code>python reproducibility/qb03_jfi/replay.py --selection all --verify --output qstab_jfi_exact_results</code></pre>
+<p>All 13 proof certificates passed in Python 3.12.16 using the standard-library <code>fractions.Fraction</code> arithmetic. The independent verification checked:</p>
+<ul>
+<li>391,525 scalar Bernstein identities;</li>
+<li>2,740,675 strictly positive Bernstein coefficients;</li>
+<li>24,446 accepted parameter-frequency intervals;</li>
+<li>the initial parameter domains, exact subdivision coverage, zero-frequency endpoint, finite-frequency coverage, common tail bound and stable reference vertices, as recorded separately for each certificate;</li>
+<li>the exact gain coefficients and the two article witnesses.</li>
+</ul>
+<p>The run took about 308.74 seconds in this build environment. This is a verification duration, not a comparison of the qstab algorithms. <a href="jfi-exact-current/report.json">Current JSON report</a>, <a href="jfi-exact-current/report.txt">readable report</a>, and <a href="jfi-exact-current/certificate_summary.csv">certificate summary</a> retain the actual results. The source files were unchanged after execution.</p>
+<p>A separate fresh exact search reproduced the twenty-triangle study at <code>sigma=79/100</code>: 130 final cells, 3,148 attempts, 18,888 processed controls, 1,005 accepted intervals and 6,030 expansions. The complete trees, weights, certificates and unsuccessful terminal trials were compared, not just these counters. <a href="jfi-exact-search-triangles/report.json">Search report</a>.</p>
+<p>Three targeted wrapper checks also passed: rejection of Python <code>-O</code>, rejection of changed original source bytes, and rejection of output inside the frozen source directory. <a href="jfi-exact-wrapper-checks.json">Wrapper checks</a>.</p>
+<p>These are article-specific exact certificates, separate from the double- precision public qstab solver. They do not establish polynomial-matrix support or change the assurance of the general numerical routines.</p>
+<h2 id="new-matlab-launcher-and-public-source-scope">New MATLAB launcher and public source scope</h2>
+<p><code>run_qstab_jfi.m</code> and the original checker passed static syntax parsing with MISS_HIT Core 0.9.44, MATLAB 2022a grammar (the parser's latest supported grammar): two files, no syntax errors. This is not a MATLAB execution. <a href="jfi-launcher-static-review.json">Launcher review</a>.</p>
+<p>Against GitHub main commit <code>7d2532fc7e11cceca300aaa7cd93d82c9a7cbd26</code>, 217 of the 221 existing MATLAB files are byte-identical. Four files change only version/descriptive text: <code>qstab_setup.m</code>, <code>run_qstab_public.m</code>, <code>src/+qstab/about.m</code>, and <code>src/+qstab/Contents.m</code>. The new launcher and original article checker are separate additions. No existing algorithm, example or test is changed, and <code>reproducibility/qb03</code> retains its earlier preprint data. <a href="release-0.20.1-differences.json">Exact source differences</a>.</p>
+<p>The updated PDF manual has 26 pages. Its cover, contents, historical cubic page and all three new JFI pages were visually inspected. The final build has no unresolved references, overflowing boxes or missing characters; fonts are embedded. <a href="jfi-manual-review.json">Manual review</a>.</p>
+<h2 id="repeating-the-validated-native-study">Repeating the validated native study</h2>
+<p>In the extracted public package, run:</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode matlab"><code class="sourceCode matlab"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="va">qstab_setup</span>(<span class="ss">&#39;Examples&#39;</span><span class="op">,</span><span class="va">true</span>)<span class="op">;</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="va">R</span> <span class="op">=</span> <span class="va">run_qstab_jfi</span>(<span class="ss">&#39;all&#39;</span><span class="op">,</span><span class="ss">&#39;Plots&#39;</span><span class="op">,</span><span class="va">true</span>)<span class="op">;</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="va">assert</span>(<span class="va">R</span>.<span class="va">ok</span> <span class="op">&amp;&amp;</span> <span class="va">R</span>.<span class="va">numericalArticleComplete</span>)<span class="op">;</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="va">assert</span>(<span class="va">R</span>.<span class="va">export</span>.<span class="va">ok</span> <span class="op">&amp;&amp;</span> <span class="va">isfile</span>(<span class="va">R</span>.<span class="va">files</span>.<span class="va">zip</span>))<span class="op">;</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="va">assert</span>(<span class="va">isequal</span>(<span class="va">size</span>(<span class="va">R</span>.<span class="va">paper</span>.<span class="va">search</span>.<span class="va">counts</span>)<span class="op">,</span>[<span class="fl">13</span> <span class="fl">8</span>]))<span class="op">;</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="va">assert</span>(<span class="va">R</span>.<span class="va">qstab</span>.<span class="va">nominalChecks</span><span class="op">==</span><span class="fl">9</span> <span class="op">&amp;&amp;</span> <span class="va">R</span>.<span class="va">qstab</span>.<span class="va">processedFacets</span><span class="op">==</span><span class="fl">5</span>)<span class="op">;</span></span></code></pre></div>
+<p>This recomputes all numerical article rows, performs the separate current public-qstab checks, restores path/folder/RNG, and exercises the new result export. A successful complete native status is <code>NATIVE_MATLAB_JFI_OK</code>, with export status <code>EXPORTED_SAVED_JFI_RESULTS</code>. A failure or unresolved family decision remains visible. Python is not launched by MATLAB.</p>
+<p>The author has already completed and supplied this full run. Repeating it is optional for a new installation or changed sources; it is not required again for the text-only finalization described above. Keep each result archive with its corresponding source version.</p>
+<h2 id="acknowledgements">Acknowledgements</h2>
+<p>This work was co-funded by the European Union under the project ROBOPROX (reg. no. CZ.02.01.01/00/22_008/0004590).</p>
+</main></body></html>

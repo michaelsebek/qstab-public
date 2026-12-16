@@ -9,7 +9,7 @@ authors:
   orcid: https://orcid.org/0000-0003-0927-2988
   affiliation: Czech Technical University in Prague, Faculty of Electrical Engineering, Department of Control
     Engineering
-version: 0.20.0
+version: 0.20.1
 repository-code: https://github.com/michaelsebek/qstab-public
 url: https://github.com/michaelsebek/qstab-public
 license: MIT
@@ -34,11 +34,27 @@ references:
   - family-names: Šebek
     given-names: Michael
     orcid: https://orcid.org/0000-0003-0927-2988
+  title: Sharp Face Theorems for Robust Stability of Quaternionic Polynomials and Polynomial Matrices
+  year: 2026
+  version: '2.0'
+  doi: 10.5281/zenodo.25250141
+  url: https://doi.org/10.5281/zenodo.25250141
+  notes: Author preprint, version 2.0; submitted to the Journal of the Franklin Institute.
+    The DOI identifies the preprint. The current robust polynomial-family routines implement
+    scalar methods; the polynomial-matrix extension in Theorem 6 is outside their scope.
+
+- type: unpublished
+  authors:
+  - family-names: Šebek
+    given-names: Michael
+    orcid: https://orcid.org/0000-0003-0927-2988
   title: A Sharp Face Theorem for Robust Stability of Quaternionic Polynomial Polytopes
   year: 2026
   doi: 10.5281/zenodo.24136448
   url: https://doi.org/10.5281/zenodo.24136448
-  notes: Preprint, version 1.0; submitted to Automatica. The DOI identifies the preprint, not a journal article.
+  notes: Earlier preprint, version 1.0, submitted to Automatica. Source for the historical
+    G07 example and reproducibility/qb03 certificate files, which retain their original data.
+    The revised JFI preprint is cited separately above.
 
 - type: unpublished
   authors:

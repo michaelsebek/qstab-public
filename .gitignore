@@ -15,3 +15,6 @@ oneparameter_test_results/
 qstab_oneparameter_results.zip
 qstab_oneparameter_test_results.zip
 /docs/manual/qstab_manual.pdf
+qstab_jfi_results/
+qstab_jfi_results.zip
+qstab_jfi_exact_results/

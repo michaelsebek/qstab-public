@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>run_qstab_jfi</title><link rel="stylesheet" href="../style.css"></head><body><main>
+<h1 id="run_qstab_jfi">run_qstab_jfi</h1>
+<p><a href="../api_index.html">Function index</a> · <a href="../jfi_article.html">Study</a> · <a href="../qstab_manual.pdf">Manual</a> · <a href="../../run_qstab_jfi.m">MATLAB source</a></p>
+<h2 id="help-and-calling-sequences">Help and calling sequences</h2>
+<pre class="text"><code>RUN_QSTAB_JFI Reproduce the scalar examples of the JFI polytope preprint.
+  R = RUN_QSTAB_JFI runs the two scalar examples, all 13 subdivision
+  comparisons, and a separate regression using this public qstab package.
+  R = RUN_QSTAB_JFI(&#39;all&#39;,&#39;Plots&#39;,true) also exports two numerical figures.
+  R = RUN_QSTAB_JFI(&#39;quick&#39;) checks the gain calculation, the cubic witness
+  and the 20 triangular subfamilies at decay rate 0.79. It omits the other
+  12 subdivision comparisons and the separate qstab regression.
+  R = RUN_QSTAB_JFI(&#39;qstab&#39;) runs only the public qstab regression: nine
+  nominal members and all five tetrahedral facets of the mechanical family.
+  C = RUN_QSTAB_JFI(&#39;list&#39;) prints and returns the mode catalogue. It does
+  not execute a calculation, change the path or create a result folder.
+
+  Name/value options (case-insensitive, complete names):
+    Plots            false  Save PNG/PDF figures from calculated results.
+    Visible          &#39;off&#39;  &#39;on&#39; also keeps the new figure windows open.
+    Verbose          true   Print the captured calculation log and paths.
+    OutputDirectory  &#39;&#39;     Parent of per-run result folders; the default
+                            is &lt;package&gt;/qstab_jfi_results. A relative path
+                            is interpreted relative to this package root.
+  The fixed archive is &lt;package&gt;/qstab_jfi_results.zip, independent of the
+  MATLAB current folder and OutputDirectory. Each raw result folder has a
+  unique run ID. Previous raw results are retained. The fixed ZIP is replaced
+  only after a new archive has been created and read back successfully.
+
+  Outputs
+  R.paper contains the fresh independent MATLAB calculation. In &#39;all&#39; mode,
+  R.paper.search.counts has 13 rows; its columns, decay rates and generator
+  counts are in .fields, .sigma and .generators. R.reference contains the
+  separately labelled reference values. R.qstab contains the separate
+  public qstab result, including familyDecision and familyStatus.
+
+  R.ok means every requested numerical group passed and the caller&#39;s path,
+  current folder and RNG were restored. R.numericalArticleComplete additionally
+  requires &#39;all&#39;, all 13 comparisons and the qstab family result. The success
+  status is NATIVE_MATLAB_JFI_OK for a complete MATLAB run. Selected modes and
+  Octave have distinct statuses. A qstab result NaN remains unresolved.
+
+  Export is separate: inspect R.export.ok, R.export.status and R.files.zip.
+  R.files.zip names an archive made by THIS run; it is empty if archiving
+  fails, even when an older fixed ZIP exists. Calculation failures are saved
+  with their error and available results. MAT, TXT, JSON and CSV are exported.
+  Nonfinite and complex data have explicit tagged representations in JSON;
+  MAT retains the original MATLAB values. Plot failures do not erase results.
+
+  Scope
+  The source is preprint version 2.0, DOI 10.5281/zenodo.25250141, submitted
+  to the Journal of the Franklin Institute. The original check_JFI_R2.m is
+  retained unchanged. Its numerical search reconstructs the operation counts
+  in double precision; it does not read or prove the rational certificates.
+  The qstab regression has its own numerical algorithm and budgets, so its
+  cell count is not compared with Table 1. No Python process is launched.
+  Exact rational proof replay is a separate command documented in
+  docs/jfi_article.md. The matrix-polynomial Theorem 6 is outside this run.
+
+  The launcher temporarily uses this package and MATLAB-root paths, verifies
+  selected source locations, and restores the caller&#39;s environment. It does
+  not initialize an internal toolbox, clear classes or edit startup/savepath.
+  Existing figures are retained; only this invocation&#39;s hidden figures close.
+
+  Example (start in the extracted qstab_public directory):
+    C = run_qstab_jfi(&#39;list&#39;);
+    R = run_qstab_jfi(&#39;all&#39;,&#39;Plots&#39;,true);
+    R.status
+    R.paper.mechanical.kcrit
+    R.paper.search.counts
+    assert(R.ok &amp;&amp; R.export.ok,&#39;Inspect the current result folder.&#39;);
+    assert(isfile(R.files.zip),&#39;This run did not create an archive.&#39;);
+    fprintf(&#39;Results: %s\n&#39;,R.files.zip);
+
+  See also qstab_setup, qstab_check_installation, run_qstab_public,
+  qstab.zeroexclude, qstab.robuststable.
+
+  This work was co-funded by the European Union under the project ROBOPROX
+  (reg. no. CZ.02.01.01/00/22_008/0004590).</code></pre>
+
+</main></body></html>

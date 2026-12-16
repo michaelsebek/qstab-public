@@ -1,0 +1,175 @@
+\topic{Reproduce the JFI polytope article}{sec:jfistudy}
+The current companion preprint is Michael \v{S}ebek,
+\emph{Sharp Face Theorems for Robust Stability of Quaternionic Polynomials
+and Polynomial Matrices}, version 2.0, submitted to the Journal of the
+Franklin Institute, \href{https://doi.org/10.5281/zenodo.25250141}{DOI
+10.5281/zenodo.25250141}. The following study covers the scalar examples
+in its Section~5. Its matrix-family Theorem~6 is outside the robust
+polynomial-family routines implemented in qstab.
+
+\lead{Run the numerical study} After the ordinary public setup, enter:
+\begin{lstlisting}
+qstab_setup('Examples',true);
+catalogue = run_qstab_jfi('list');
+R = run_qstab_jfi('all','Plots',true);
+R.status
+R.qstab.familyStatus
+R.files.zip
+assert(R.ok)
+assert(R.numericalArticleComplete)
+assert(R.export.ok && isfile(R.files.zip))
+\end{lstlisting}
+The launcher computes both examples, all thirteen subdivision comparisons,
+and a separate public-qstab check of nine members and the five complete
+mechanical facets. Base MATLAB is sufficient for these component-array
+inputs. Python and Symbolic Math Toolbox are not needed for this call.
+\m{R.paper} contains the independently computed article results;
+\m{R.qstab} contains the public solver comparison. The report preserves
+the numerical method and scope of each calculation.
+
+\begin{center}\begin{tabularx}{\linewidth}{@{}p{.17\linewidth}Y@{}}
+\toprule Selection & Work performed\\\midrule
+\m{'list'} & Display the catalogue without running calculations or writing results.\\
+\m{'all'} & Both examples, thirteen subdivision runs, and the public-qstab checks.\\
+\m{'quick'} & The shorter numerical selection described by MATLAB help; it does not replace the thirteen-run study.\\
+\m{'qstab'} & Nine nominal member checks and a robust fixed-gain mechanical test with the installed public numerical core.\\\bottomrule
+\end{tabularx}\end{center}
+
+\lead{Read and retain the results} \m{R.ok} records success of the requested
+numerical checks.\par
+\m{R.numericalArticleComplete} also requires the full
+thirteen-row study and the public-qstab comparison. Neither field claims
+that the separate exact Python proof audit was run.
+\m{R.export.ok} reports whether the requested files and figures were saved.
+Each run has its own directory below \m{qstab\_jfi\_results}; the current
+ZIP is \m{qstab\_jfi\_results.zip} beside the launcher. Inspect
+\m{R.files.zip} for the actual saved archive. A failed export does not
+turn an older ZIP into evidence for the current run.
+
+\lead{Old and new cubic studies} The teaching experiment G07 and
+\m{reproducibility/qb03} retain the original
+\href{https://doi.org/10.5281/zenodo.24136448}{version 1.0 preprint}.
+The JFI study is in \m{reproducibility/qb03\_jfi}. The two cubic families
+have different fifth and sixth generators. Their certificates and operation
+counts are not interchangeable. The earlier G07 illustration remains a
+valid example of a coarse outer hull that contains a false zero.
+
+\clearpage
+\subsection*{Two scalar questions, with explicit inputs}
+\lead{Feedback gains for the correlated mechanical family}
+The normalized closed-loop family is
+\[
+ p(s)=s^2+(c+k_D+g)s+2+2\unit,\qquad
+ g=g_1\unit+g_2\qj+g_3\qk,
+\]
+where the real parameter vector $(c,g_1,g_2,g_3)$ ranges over the convex
+hull of the five rows
+\[
+ \frac1{10}\begin{bmatrix}
+ 3&5&0&0\\2&0&5&0\\2&0&0&5\\2&-5&-5&-5\\1&0&0&0
+ \end{bmatrix}.
+\]
+The original fixed controller uses $k_D=3/2$. The new gain calculation
+finds the unique positive zero $t_0$ of
+\[
+ H(t)=8t^4-4t^3-10t^2-3t-4,
+ \qquad k_{\rm crit}=t_0-\frac15\simeq1.3738654350605.
+\]
+The correlated simplex is strictly Hurwitz exactly for
+$k_D>k_{\rm crit}$. The independent parameter box has the stricter
+threshold
+\[
+ k_{\rm box}=\frac{1+\sqrt{33}}4-\frac1{10}
+ \simeq1.5861406616345.
+\]
+Thus $k_{\rm crit}<k_D\leq k_{\rm box}$ is admitted by the correlated
+model and excluded by the independent box. Equality at a critical value
+is not strict stability. The study checks the polynomial defining the
+threshold, nearby member spectra, and the $69\times5$ coefficient table
+used in the sufficiency argument. The exact replay independently checks
+that coefficient table in rational arithmetic.
+
+\lead{A prescribed decay rate for the new cubic family}
+Let $\phi=s+1+\unit$, $\psi=s+3+\qk$, and
+$c_j=2+3u_j$, with
+\[
+ (u_1,u_2,u_3,u_4)=
+ (\unit+\qj+\qk,\ \unit-\qj-\qk,\ -\unit+\qj-\qk,\ -\unit-\qj+\qk).
+\]
+The six generators in the new article are
+\[
+ p_j=\phi(s+c_j)\psi\quad(1\leq j\leq4),\qquad
+ p_5=p_1+\tfrac15(\qj s+\qk),\qquad p_6=p_1+2\qj s^2.
+\]
+Quaternion products keep the displayed order. The formal indeterminate
+$s$ is central. For a required decay rate $\sigma$, form
+$q_j(s)=p_j(s-\sigma)$; Hurwitz stability of this shifted family is
+equivalent to $\operatorname{Re}\lambda<-\sigma$ for the original one.
+The study compares the whole five-dimensional simplex with its fifteen
+tetrahedral three-faces. It also checks the admissible weights
+$(0,1,2,2,0,5)/10$: this member satisfies the $\sigma=3/4$ requirement
+but violates the stricter $\sigma=79/100$ requirement.
+
+\clearpage
+\subsection*{Numerical comparisons and exact proof audit}
+The thirteen numerical rows are stored in \m{R.paper.search.counts}.\par
+The column names are in \m{R.paper.search.fields}; the corresponding shifts
+and numbers of generators are retained alongside them. The reference rows are separate
+from the calculated output. Table~1 of the article selects these four
+rows:
+\begin{center}\begin{tabular}{@{}lrrrr@{}}\toprule
+ & $\sigma=0$ & $\sigma=0$ & $\sigma=3/4$ & $\sigma=3/4$\\
+ & full & faces & full & faces\\\midrule
+Final parameter cells & 1 & 15 & 1008 & 426\\
+Processed controls & 525 & 3330 & 515991 & 99450\\
+Accepted expansions & 273 & 1740 & 165858 & 32430\\\bottomrule
+\end{tabular}\end{center}
+These are operation counts for the article's specified subdivision
+algorithm. They are not elapsed-time measurements and are not the cell
+counts of \m{qstab.zeroexclude}. Reduction is advantageous in the more
+demanding decay-rate test; the direct whole-simplex test is cheaper at
+$\sigma=0$. No universal speed-up is asserted.
+
+\lead{Audit all stored rational certificates}
+Open a terminal in the package root and run:
+\begin{lstlisting}[language={}]
+python reproducibility/qb03_jfi/replay.py --selection all --verify --output qstab_jfi_exact_results
+\end{lstlisting}
+The replay checks the original source fingerprints, computes the gain and
+witness checks, and independently verifies the thirteen stored rational
+certificates. It does not merely accept their saved success flags.
+The optional \m{--rerun} mode reconstructs the subdivision searches,
+including unsuccessful trials; proof verification does not require that
+more expensive search to be repeated. The Python dependencies and output
+fields are listed in \m{reproducibility/qb03\_jfi/README.md}.
+
+\lead{What the general routines implement}
+Theorem~2's scalar four-generator stability reduction is available through
+\m{qstab.zeroexclude}.\par
+Select the zero-exclusion method explicitly when calling \m{qstab.robuststable}.
+The full leading-coefficient hull is checked
+before reduction. The local enclosure estimate in Proposition~7 has
+order $H^2$, where $H$ is the real coefficient diameter. It explains the
+benefit of parameter refinement but is not a new stopping guarantee for
+a calculation with finite time and depth budgets. A budget-limited
+calculation may remain undecided.
+
+The article also characterizes the boundary of the attainable root set
+and worst spectral locations. This release adds their concrete scalar
+study; it does not introduce a general global optimizer of spectral
+abscissa or a complete root-region construction.
+
+\lead{Matrices and citation}
+Nominal state-matrix spectra and experimental nominal polynomial-matrix
+companions retain their documented scope. Theorem~6's uncertain
+matrix-polynomial families are not accepted by the scalar robust-family
+interface. Cite the new preprint for its mathematical results and the
+software version actually used for a computation. The article's original
+fixed-gain calculation cites qstab~0.18.0,
+\href{https://doi.org/10.5281/zenodo.24086085}{DOI 10.5281/zenodo.24086085};
+that historical statement is preserved. For source and execution evidence
+see \m{verification/JFI\_VALIDATION.md}.
+
+\lead{Acknowledgement}
+This work was co-funded by the European Union under the project ROBOPROX
+(reg. no. CZ.02.01.01/00/22\_008/0004590).

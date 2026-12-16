@@ -1,30 +1,24 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Companion papers and reproducible code</title><link rel="stylesheet" href="style.css"></head><body><main><h1 id="companion-papers-and-reproducible-code">Companion papers and
-reproducible code</h1>
-<h2 id="polytope-preprint">Polytope preprint</h2>
-<p><strong>Michael Šebek, “A Sharp Face Theorem for Robust Stability of
-Quaternionic Polynomial Polytopes.”</strong> Preprint version 1.0,
-published on 11 November 2026 and submitted to <em>Automatica</em>: <a
-href="https://doi.org/10.5281/zenodo.24136448">doi:10.5281/zenodo.24136448</a>.
-This identifier belongs to the preprint. The included reproducibility
-material retains the supplied manuscript source version of 6 November
-2026, as recorded in <a href="../reproducibility/qb03/sources.json">the
-source inventory</a>. Cite the software version separately using <a
-href="../CITATION.cff">CITATION.cff</a>.</p>
-<p>A shared vector of real nonnegative weights defines every coefficient
-of a polytope member. Testing the generators alone is inadequate. In the
-scalar constant-degree setting covered by the paper the sharp face
-result reduces the tests to whole faces of dimension at most three; a
-four-generator implementation covers complete subfamilies, including
-interiors. The package also offers direct family tests. A successful
-numerical subdivision and a verification in exact rational arithmetic
-are different forms of evidence.</p>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Companion papers and reproducible code</title><link rel="stylesheet" href="style.css"></head><body><main>
+<h1 id="companion-papers-and-reproducible-code">Companion papers and reproducible code</h1>
+<h2 id="current-polytope-preprint-journal-of-the-franklin-institute">Current polytope preprint: Journal of the Franklin Institute</h2>
+<p><strong>Michael Šebek, “Sharp Face Theorems for Robust Stability of Quaternionic Polynomials and Polynomial Matrices.”</strong> Author preprint, version 2.0, submitted to the <em>Journal of the Franklin Institute</em>: <a href="https://doi.org/10.5281/zenodo.25250141">doi:10.5281/zenodo.25250141</a>. This DOI identifies the preprint, not a published journal article. The <a href="jfi_article.html">JFI scalar study</a> maps the implemented computations to the revised manuscript.</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode matlab"><code class="sourceCode matlab"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="va">qstab_setup</span>(<span class="ss">&#39;Examples&#39;</span><span class="op">,</span><span class="va">true</span>)<span class="op">;</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="va">run_qstab_jfi</span>(<span class="ss">&#39;list&#39;</span>)<span class="op">;</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="va">R</span> <span class="op">=</span> <span class="va">run_qstab_jfi</span>(<span class="ss">&#39;all&#39;</span><span class="op">,</span><span class="ss">&#39;Plots&#39;</span><span class="op">,</span><span class="va">true</span>)<span class="op">;</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="va">R</span>.<span class="va">status</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="va">R</span>.<span class="va">export</span>.<span class="va">status</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="va">R</span>.<span class="va">files</span>.<span class="va">zip</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="va">assert</span>(<span class="va">R</span>.<span class="va">ok</span> <span class="op">&amp;&amp;</span> <span class="va">R</span>.<span class="va">numericalArticleComplete</span>)<span class="op">;</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="va">assert</span>(<span class="va">R</span>.<span class="va">export</span>.<span class="va">ok</span> <span class="op">&amp;&amp;</span> <span class="va">isfile</span>(<span class="va">R</span>.<span class="va">files</span>.<span class="va">zip</span>))<span class="op">;</span></span></code></pre></div>
+<p>A shared vector of real nonnegative weights defines every coefficient of a polytope member. In the scalar fixed-degree setting, Theorem 2 reduces robust Hurwitz or Schur stability to whole faces of dimension at most three; equivalently, complete hulls of at most four generators suffice. The existing <code>Reduction='four-generator'</code> option tests these complete subfamilies after a degree check on the full family. The default method of <code>qstab.robuststable</code> is Lyapunov subdivision; use <code>Method='zeroexclusion'</code> to select the zero-exclusion route.</p>
+<p>The JFI study adds the mechanical gain threshold and the revised cubic decay-rate example. MATLAB calculations in double precision and exact rational certificate verification have distinct purposes and reports. The paper's finite-success result does not guarantee completion under a fixed numerical budget. An exhausted budget remains unresolved.</p>
+<p>Theorem 6 concerns uncertain polynomial matrices and is outside the implemented robust family scope. Existing nominal state-matrix and experimental nominal polynomial-matrix functions have their own documented assumptions. The statements about the boundary and full attainable root set in Theorem 2, the extrema in Corollary 5 and the enclosure bound in Proposition 7 do not by themselves define additional public solvers.</p>
+<p>The manuscript cites <strong>qstab 0.18.0</strong>, <a href="https://doi.org/10.5281/zenodo.24086085">doi:10.5281/zenodo.24086085</a>, for the fixed-gain mechanical calculation. That historical citation remains valid. Cite the software version used for a new calculation separately using <a href="../CITATION.cff">CITATION.cff</a>.</p>
+<h2 id="earlier-polytope-preprint-and-reproduction">Earlier polytope preprint and reproduction</h2>
+<p><strong>Michael Šebek, “A Sharp Face Theorem for Robust Stability of Quaternionic Polynomial Polytopes.”</strong> Earlier preprint version 1.0, originally submitted to <em>Automatica</em>: <a href="https://doi.org/10.5281/zenodo.24136448">doi:10.5281/zenodo.24136448</a>. The material in <code>reproducibility/qb03</code> retains the supplied manuscript source version of 6 November 2026, as recorded in <a href="../reproducibility/qb03/sources.json">the source inventory</a>.</p>
+<p>These files reproduce the earlier polynomial data. In particular, its last two cubic generators differ from those in JFI equation (35); the stored certificate below does not reproduce the new Table 1. The files and their original source digests are retained.</p>
 <table>
-<colgroup>
-<col style="width: 33%" />
-<col style="width: 33%" />
-<col style="width: 33%" />
-</colgroup>
 <thead>
 <tr class="header">
 <th>Key</th>
@@ -36,89 +30,35 @@ are different forms of evidence.</p>
 <tr class="odd">
 <td>G06</td>
 <td><code>qstab_guide_example('G06')</code></td>
-<td>Two-generator teaching model: dividing the segment excludes zero at
-one frequency.</td>
+<td>Two-generator teaching model: dividing the segment excludes zero at one frequency.</td>
 </tr>
 <tr class="even">
 <td>G07</td>
 <td><code>qstab_guide_example('G07')</code></td>
-<td>Six-generator cubic of the manuscript at zero frequency: a zero of
-the outer hull, but positive values for the selected actual
-members.</td>
+<td>Earlier six-generator cubic at zero frequency: a zero of the outer hull, but positive values for the selected actual members.</td>
 </tr>
 <tr class="odd">
 <td>Mechanical exact check</td>
 <td>See command below</td>
-<td>Quaternion identities, determinants, rational inequalities and the
-independent-box witness for the four-mode mechanical example.</td>
+<td>Quaternion identities, determinants, rational inequalities and the independent-box witness for the earlier fixed-gain four-mode mechanical example.</td>
 </tr>
 <tr class="even">
 <td>Cubic exact replay</td>
 <td>Same command</td>
-<td>An independent checker reconstructs the stored rational certificate:
-15 four-generator subfamilies, 1,850 frequency cells, 18,500 Bernstein
-identities. The local lower bound 13730490575/1073741824 is for the
-tested faces on [0,30]; the analytical all-frequency bound 1296/361 has
-a different scope.</td>
+<td>An independent checker reconstructs the earlier rational certificate: 15 four-generator subfamilies, 1,850 frequency cells, 18,500 Bernstein identities. The local lower bound 13730490575/1073741824 is for the tested faces on [0,30]; the analytical all-frequency bound 1296/361 has a different scope.</td>
 </tr>
 </tbody>
 </table>
-<p>From the repository root, if you want the paper checks in addition to
-MATLAB:</p>
+<p>From the repository root:</p>
 <pre class="text"><code>python reproducibility/qb03/replay.py</code></pre>
-<p>Use <code>python3</code> on systems where <code>python</code> does
-not select Python 3. The dispatcher verifies the seven article files
-against their source digests, copies them into a temporary directory,
-and runs the two supplied checkers there with assertions enabled. No
-installation, network request or mutation of the distributed certificate
-is needed. The included generator is available for research but is not
-invoked by the replay. The source files reside in <a
-href="../reproducibility/qb03/">reproducibility/qb03</a>. The manuscript
-itself is not redistributed here.</p>
-<h2 id="interval-manuscript-and-technical-note">Interval manuscript and
-technical note</h2>
-<p>The interval study uses Michael Šebek’s manuscript
-<strong>“Kharitonov-Type Face Reductions and Exact Stability Tests for
-Quaternionic Interval Polynomials”</strong>, source version 7, together
-with the supplied supplement version 5. The main article remains a
-manuscript with its own publication record.</p>
-<p>The companion technical note <strong>“Quaternionic Interval
-Polynomials: Worked Examples and Verification Guide”</strong>, version
-1.0, was published on 20 November 2026: <a
-href="https://doi.org/10.5281/zenodo.24389775">doi:10.5281/zenodo.24389775</a>.
-This DOI identifies the technical note. The precise source fingerprints
-used by the software study are listed in the <a
-href="interval_article.html#source-identity-and-publication-status">interval
-reproduction chapter</a>.</p>
-<p>Run <code>run_qstab_intervals('all','Plots',true)</code> after
-<code>qstab_setup('Examples',true)</code> to compute all 24
-source-linked groups, retain their 110 result comparisons and export
-eight figures with their numerical data. See <a
-href="interval_article.html">the interval reproduction chapter</a> for
-individual example keys, output locations, dependencies and the separate
-optional exact-rational replay. Ordinary MATLAB numerical decisions and
-exact certificate replay provide distinct forms of evidence; their
-executed scopes are recorded in <a
-href="../verification/VALIDATION.html">the validation ledger</a>.</p>
-<p><strong>Other methods.</strong> One-quaternion, coefficient-ball and
-matrix routines are documented and runnable in the same release. Each
-method retains its own assumptions and references. See the <a
-href="qstab_manual.pdf">manual</a> for assumptions, budgets and what
-each return value means.</p>
-<h2 id="scalar-one-parameter-manuscript">Scalar one-parameter
-manuscript</h2>
-<p>Michael Šebek, <strong>“Stability Radii of Quaternionic Polynomial
-Families With One Constant Quaternion Parameter”</strong>, supplied
-manuscript revision 7 (26 November 2026), is the source for the new
-study. The author plans submission to <em>Systems &amp; Control
-Letters</em>; no journal acceptance, publication or new DOI is asserted
-here.</p>
-<p>The <a href="oneparameter_article.html">scalar one-parameter
-chapter</a> maps E1–E7, tangency variants and directional diagnostics to
-executable keys. <code>run_qstab_oneparameter</code> retains source
-rational data, actual results and independent comparisons. The original
-thirteen-ray/376-check replay, nine global radius certificates and 42
-additional identities are preserved separately from the reusable new
-solvers. The manuscript PDF and private toolbox source are not
-redistributed in public.</p>
+<p>Use <code>python3</code> on systems where <code>python</code> does not select Python 3. This earlier-version dispatcher verifies the seven article files against their source digests, copies them into a temporary directory, and runs the two supplied checkers there with assertions enabled. No installation, network request or mutation of the distributed certificate is needed. The included generator is available for research but is not invoked by the replay. The source files reside in <a href="../reproducibility/qb03/">reproducibility/qb03</a>. The manuscript itself is not redistributed here.</p>
+<h2 id="interval-manuscript-and-technical-note">Interval manuscript and technical note</h2>
+<p>The interval study uses Michael Šebek's manuscript <strong>“Kharitonov-Type Face Reductions and Exact Stability Tests for Quaternionic Interval Polynomials”</strong>, source version 7, together with the supplied supplement version 5. The main article remains a manuscript with its own publication record.</p>
+<p>The companion technical note <strong>“Quaternionic Interval Polynomials: Worked Examples and Verification Guide”</strong>, version 1.0, was published on 20 November 2026: <a href="https://doi.org/10.5281/zenodo.24389775">doi:10.5281/zenodo.24389775</a>. This DOI identifies the technical note. The precise source fingerprints used by the software study are listed in the <a href="interval_article.html#source-identity-and-publication-status">interval reproduction chapter</a>.</p>
+<p>Run <code>run_qstab_intervals('all','Plots',true)</code> after <code>qstab_setup('Examples',true)</code> to compute all 24 source-linked groups, retain their 110 result comparisons and export eight figures with their numerical data. See <a href="interval_article.html">the interval reproduction chapter</a> for individual example keys, output locations, dependencies and the separate optional exact-rational replay. Ordinary MATLAB numerical decisions and exact certificate replay provide distinct forms of evidence; their executed scopes are recorded in <a href="../verification/VALIDATION.html">the validation ledger</a>.</p>
+<p><strong>Other methods.</strong> One-quaternion, coefficient-ball and matrix routines are documented and runnable in the same release. Each method retains its own assumptions and references. See the <a href="qstab_manual.pdf">manual</a> for assumptions, budgets and what each return value means.</p>
+<h2 id="scalar-one-parameter-manuscript">Scalar one-parameter manuscript</h2>
+<p>Michael Šebek, <strong>“Stability Radii of Quaternionic Polynomial Families With One Constant Quaternion Parameter”</strong>, supplied manuscript revision 7 (26 November 2026), is the source for the new study. The author plans submission to <em>Systems &amp; Control Letters</em>; no journal acceptance, publication or new DOI is asserted here.</p>
+<p>The <a href="oneparameter_article.html">scalar one-parameter chapter</a> maps E1–E7, tangency variants and directional diagnostics to executable keys. <code>run_qstab_oneparameter</code> retains source rational data, actual results and independent comparisons. The original thirteen-ray/376-check replay, nine global radius certificates and 42 additional identities are preserved separately from the reusable new solvers. The manuscript PDF and private toolbox source are not redistributed in public.</p>
+
 </main></body></html>

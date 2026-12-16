@@ -1,104 +1,47 @@
-<h1 id="qstab-quaternion-stability-toolbox-for-matlab">qstab ·
-Quaternion Stability Toolbox for MATLAB</h1>
-<p><strong>Version 0.20.0</strong> · <a
-href="docs/qstab_manual.pdf">Read the illustrated guide</a> · <a
-href="docs/api_index.md">Function reference</a> · <a
-href="docs/oneparameter_article.md">Scalar one-parameter article</a> ·
-<a href="docs/interval_article.md">Interval article</a> · <a
-href="docs/installation.md">Installation and dependencies</a></p>
-<p>Test nominal and robust strict stability for scalar quaternionic
-polynomials; compute right spectra of quaternion state matrices and
-representatives of algebraic zero classes. Families may be polytopes,
-independent coefficient intervals, real affine families, or one constant
-quaternion acting from a specified side. Coefficient balls and component
-boxes, continuous and discrete tests, radii, witnesses, and sampled
-plots are included in this release. Robust polynomial matrices are
-outside the supported scope; the square polynomial-matrix companion is a
-nominal experimental feature.</p>
-<p><strong>Validation:</strong> native MATLAB R2024b Update 2 records
-identify the tested sources separately: the rc.1 transcript reports
-<strong>748/748 ordinary public checks</strong>; the corrected rc.2
-reports show <strong>32/32 targeted checks</strong> and <strong>13/13
-article groups with 139/139 comparisons</strong>, including fresh exact
-proofs. All <strong>221 recorded MATLAB source hashes</strong> match the
-delivered rc.2. The final 0.20.0 changes version/descriptive text,
-documentation and metadata; algorithms, examples and tests retain their
-rc.2 contents. A new native run of the renamed final distribution is not
-claimed. <a href="verification/VALIDATION.md">Validation and
-scope</a>.</p>
-<h3 id="reproduce-the-scalar-one-parameter-article">Reproduce the scalar
-one-parameter article</h3>
-<div class="sourceCode" id="cb1"><pre
-class="sourceCode matlab"><code class="sourceCode matlab"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="va">qstab_setup</span>(<span class="ss">&#39;Examples&#39;</span><span class="op">,</span><span class="va">true</span>)<span class="op">;</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="va">R</span> <span class="op">=</span> <span class="va">run_qstab_oneparameter</span>(<span class="ss">&#39;all&#39;</span><span class="op">,</span><span class="ss">&#39;Plots&#39;</span><span class="op">,</span><span class="va">true</span><span class="op">,</span><span class="ss">&#39;ExactCertificates&#39;</span><span class="op">,</span><span class="ss">&#39;auto&#39;</span>)<span class="op">;</span></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="va">R</span>.<span class="va">status</span></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="va">R</span>.<span class="va">articleComplete</span></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="va">R</span>.<span class="va">archiveFile</span></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="va">assert</span>(<span class="va">R</span>.<span class="va">ok</span><span class="op">,</span><span class="ss">&#39;Inspect the saved report: %s&#39;</span><span class="op">,</span><span class="va">R</span>.<span class="va">archiveFile</span>)</span></code></pre></div>
-<p>This calculates E1–E7, the two additional tangency variants and
-directional diagnostics from manuscript revision 7.
-<code>run_qstab_oneparameter('list')</code> lists the keys; use
-<code>'E1'</code> for one case. The automatic ZIP is
-<code>qstab_oneparameter_results.zip</code> at the package root.
-Optional Symbolic Math Toolbox enables fresh
-<code>qstab.raycertificate</code> and
-<code>qstab.radiuscertificate</code> proofs plus the 42 algebraic
-identities. An absent or skipped exact engine is explicit:
-<code>R.ok</code> can be true while <code>R.articleComplete</code> is
-false. No Python process is launched by MATLAB. See <a
-href="docs/oneparameter_article.md">all commands, output locations and
-assumptions</a>.</p>
-<p><code>qstab.freqmargin</code> now also describes the nearest-gain
-geometry and both evaluation-side zero witnesses. CT scalar margin calls
-record automatic or explicit frequency scaling; E7 can be supplied in
-its original units. The new exact ray enclosure is the first
-<strong>positive</strong> contact, including tangencies; the existing
-numerical ray output remains a <strong>signed stable
-interval</strong>.</p>
-<h3 id="reproduce-the-interval-article-and-supplement">Reproduce the
-interval article and supplement</h3>
-<div class="sourceCode" id="cb2"><pre
-class="sourceCode matlab"><code class="sourceCode matlab"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="va">qstab_setup</span>(<span class="ss">&#39;Examples&#39;</span><span class="op">,</span><span class="va">true</span>)<span class="op">;</span></span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="va">R</span> <span class="op">=</span> <span class="va">run_qstab_intervals</span>(<span class="ss">&#39;all&#39;</span><span class="op">,</span><span class="ss">&#39;Plots&#39;</span><span class="op">,</span><span class="va">true</span>)<span class="op">;</span></span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="va">R</span>.<span class="va">archiveFile</span></span>
-<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="va">assert</span>(<span class="va">R</span>.<span class="va">ok</span><span class="op">,</span><span class="ss">&#39;Inspect the saved interval report: %s&#39;</span><span class="op">,</span><span class="va">R</span>.<span class="va">archiveFile</span>)</span></code></pre></div>
-<p>This runs the 24 source-linked groups from
-<code>IJRCN_manuscript_v7</code> and
-<code>IJRCN_Zenodo-supplement_v5</code>. Use
-<code>run_qstab_intervals('list')</code> to see the key or
-<code>run_qstab_intervals('I19','Plots',true)</code> for the five-gain
-regulator. Each run retains actual results, separate reference values,
-comparison checks and diagnostics. The current-run ZIP is
-<code>qstab_interval_results.zip</code> beside the launcher. Native
-quaternion is the default; <code>UseQuaternion=false</code> explicitly
-selects ordinary component structs. The optional exact certificate
-replay is separate from numerical root checks; see <a
-href="docs/interval_article.md">instructions and scope</a>.</p>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>qstab · Quaternion Stability Toolbox for MATLAB</title><link rel="stylesheet" href="docs/style.css"></head><body><main>
+<h1 id="qstab--quaternion-stability-toolbox-for-matlab">qstab · Quaternion Stability Toolbox for MATLAB</h1>
+<p><strong>Version 0.20.1</strong> · <a href="docs/qstab_manual.pdf">Read the illustrated guide</a> · <a href="docs/api_index.html">Function reference</a> · <a href="docs/jfi_article.html">JFI polytope article</a> · <a href="docs/oneparameter_article.html">Scalar one-parameter article</a> · <a href="docs/interval_article.html">Interval article</a> · <a href="docs/installation.html">Installation and dependencies</a></p>
+<p>Test nominal and robust strict stability for scalar quaternionic polynomials; compute right spectra of quaternion state matrices and representatives of algebraic zero classes. Families may be polytopes, independent coefficient intervals, real affine families, or one constant quaternion acting from a specified side. Coefficient balls and component boxes, continuous and discrete tests, radii, witnesses, and sampled plots are included in this release. Robust polynomial matrices are outside the supported scope; the square polynomial-matrix companion is a nominal experimental feature.</p>
+<p><strong>JFI study verified in native MATLAB:</strong> on 16 December 2026, <code>run_qstab_jfi('all','Plots',true)</code> completed in MATLAB R2024b Update 2 on Windows. All <strong>13 numerical comparison rows</strong>, <strong>nine nominal qstab checks</strong> and <strong>five mechanical facets</strong> passed; both figures and the result archive were exported. <a href="verification/JFI_VALIDATION.html">JFI validation</a> · <a href="verification/native-matlab-jfi-0.20.1.json">Native report</a>.</p>
+<p><strong>Earlier validation records:</strong> the native MATLAB R2024b Update 2 records for the 0.20.0 candidates cover <strong>748/748 ordinary public checks</strong> for rc.1, and <strong>32/32 targeted checks</strong> plus <strong>13/13 one-parameter article groups with 139/139 comparisons</strong> for the corrected rc.2. These historical totals are separate from the JFI study. See the <a href="verification/VALIDATION.html">validation record</a> for their scope.</p>
+<h3 id="reproduce-the-jfi-polytope-article">Reproduce the JFI polytope article</h3>
+<div class="sourceCode" id="cb1"><pre class="sourceCode matlab"><code class="sourceCode matlab"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="va">qstab_setup</span>(<span class="ss">&#39;Examples&#39;</span><span class="op">,</span><span class="va">true</span>)<span class="op">;</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="va">run_qstab_jfi</span>(<span class="ss">&#39;list&#39;</span>)<span class="op">;</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="va">R</span> <span class="op">=</span> <span class="va">run_qstab_jfi</span>(<span class="ss">&#39;all&#39;</span><span class="op">,</span><span class="ss">&#39;Plots&#39;</span><span class="op">,</span><span class="va">true</span>)<span class="op">;</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="va">R</span>.<span class="va">status</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="va">R</span>.<span class="va">export</span>.<span class="va">status</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="va">R</span>.<span class="va">files</span>.<span class="va">zip</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="va">assert</span>(<span class="va">R</span>.<span class="va">ok</span> <span class="op">&amp;&amp;</span> <span class="va">R</span>.<span class="va">numericalArticleComplete</span>)<span class="op">;</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="va">assert</span>(<span class="va">R</span>.<span class="va">export</span>.<span class="va">ok</span> <span class="op">&amp;&amp;</span> <span class="va">isfile</span>(<span class="va">R</span>.<span class="va">files</span>.<span class="va">zip</span>))<span class="op">;</span></span></code></pre></div>
+<p>This study follows preprint <strong>version 2.0</strong>, submitted to the <em>Journal of the Franklin Institute</em>. It covers the mechanical feedback-gain threshold, the revised cubic family and the comparison between full-simplex and face subdivision for a prescribed decay rate. The MATLAB calculations and the separate exact rational certificate checks have distinct reports. <a href="docs/jfi_article.html">Commands, reference values and scope</a>.</p>
+<p>The robust polynomial-family routines support scalar quaternionic polynomials. <strong>Theorem 6 for uncertain polynomial matrices is outside their implemented scope.</strong> The earlier <code>G07</code> example and <code>reproducibility/qb03</code> certificates remain available as reproductions of preprint version 1.0; their cubic family is different from the JFI example.</p>
+<h3 id="reproduce-the-scalar-one-parameter-article">Reproduce the scalar one-parameter article</h3>
+<div class="sourceCode" id="cb2"><pre class="sourceCode matlab"><code class="sourceCode matlab"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="va">qstab_setup</span>(<span class="ss">&#39;Examples&#39;</span><span class="op">,</span><span class="va">true</span>)<span class="op">;</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="va">R</span> <span class="op">=</span> <span class="va">run_qstab_oneparameter</span>(<span class="ss">&#39;all&#39;</span><span class="op">,</span><span class="ss">&#39;Plots&#39;</span><span class="op">,</span><span class="va">true</span><span class="op">,</span><span class="ss">&#39;ExactCertificates&#39;</span><span class="op">,</span><span class="ss">&#39;auto&#39;</span>)<span class="op">;</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="va">R</span>.<span class="va">status</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="va">R</span>.<span class="va">articleComplete</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="va">R</span>.<span class="va">archiveFile</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="va">assert</span>(<span class="va">R</span>.<span class="va">ok</span><span class="op">,</span><span class="ss">&#39;Inspect the saved report: %s&#39;</span><span class="op">,</span><span class="va">R</span>.<span class="va">archiveFile</span>)</span></code></pre></div>
+<p>This calculates E1–E7, the two additional tangency variants and directional diagnostics from manuscript revision 7. <code>run_qstab_oneparameter('list')</code> lists the keys; use <code>'E1'</code> for one case. The automatic ZIP is <code>qstab_oneparameter_results.zip</code> at the package root. Optional Symbolic Math Toolbox enables fresh <code>qstab.raycertificate</code> and <code>qstab.radiuscertificate</code> proofs plus the 42 algebraic identities. An absent or skipped exact engine is explicit: <code>R.ok</code> can be true while <code>R.articleComplete</code> is false. No Python process is launched by MATLAB. See <a href="docs/oneparameter_article.html">all commands, output locations and assumptions</a>.</p>
+<p><code>qstab.freqmargin</code> now also describes the nearest-gain geometry and both evaluation-side zero witnesses. CT scalar margin calls record automatic or explicit frequency scaling; E7 can be supplied in its original units. The new exact ray enclosure is the first <strong>positive</strong> contact, including tangencies; the existing numerical ray output remains a <strong>signed stable interval</strong>.</p>
+<h3 id="reproduce-the-interval-article-and-supplement">Reproduce the interval article and supplement</h3>
+<div class="sourceCode" id="cb3"><pre class="sourceCode matlab"><code class="sourceCode matlab"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="va">qstab_setup</span>(<span class="ss">&#39;Examples&#39;</span><span class="op">,</span><span class="va">true</span>)<span class="op">;</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="va">R</span> <span class="op">=</span> <span class="va">run_qstab_intervals</span>(<span class="ss">&#39;all&#39;</span><span class="op">,</span><span class="ss">&#39;Plots&#39;</span><span class="op">,</span><span class="va">true</span>)<span class="op">;</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="va">R</span>.<span class="va">archiveFile</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="va">assert</span>(<span class="va">R</span>.<span class="va">ok</span><span class="op">,</span><span class="ss">&#39;Inspect the saved interval report: %s&#39;</span><span class="op">,</span><span class="va">R</span>.<span class="va">archiveFile</span>)</span></code></pre></div>
+<p>This runs the 24 source-linked groups from <code>IJRCN_manuscript_v7</code> and <code>IJRCN_Zenodo-supplement_v5</code>. Use <code>run_qstab_intervals('list')</code> to see the key or <code>run_qstab_intervals('I19','Plots',true)</code> for the five-gain regulator. Each run retains actual results, separate reference values, comparison checks and diagnostics. The current-run ZIP is <code>qstab_interval_results.zip</code> beside the launcher. Native quaternion is the default; <code>UseQuaternion=false</code> explicitly selects ordinary component structs. The optional exact certificate replay is separate from numerical root checks; see <a href="docs/interval_article.html">instructions and scope</a>.</p>
 <h3 id="first-minute">First minute</h3>
-<p>Unzip to a new folder. Change the MATLAB current folder to the
-directory containing <code>qstab_setup.m</code>. Run:</p>
-<div class="sourceCode" id="cb3"><pre
-class="sourceCode matlab"><code class="sourceCode matlab"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="va">qstab_setup</span>(<span class="ss">&#39;Examples&#39;</span><span class="op">,</span><span class="va">true</span>)<span class="op">;</span></span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="va">F</span> <span class="op">=</span> <span class="va">qstab</span>.<span class="va">family</span>(<span class="ss">&#39;polytope&#39;</span><span class="op">,</span>{[<span class="fl">1</span> <span class="fl">1</span>]<span class="op">,</span>[<span class="fl">2</span> <span class="fl">1</span>]})<span class="op">;</span>    <span class="co">% p(s)=s+a, 1 &lt;= a &lt;= 2</span></span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>[<span class="va">tf</span><span class="op">,</span><span class="va">info</span>] <span class="op">=</span> <span class="va">qstab</span>.<span class="va">robuststable</span>(<span class="va">F</span>)<span class="op">;</span></span>
-<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="va">tf</span>                                             <span class="co">% 1</span></span>
-<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a><span class="va">info</span>.<span class="va">status</span></span>
-<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="va">R</span> <span class="op">=</span> <span class="va">qstab_guide_example</span>(<span class="ss">&#39;G06&#39;</span>)<span class="op">;</span>                <span class="co">% one checked, headless example</span></span></code></pre></div>
-<p>Use <code>tf==1</code>, <code>tf==0</code>, and
-<code>isnan(tf)</code>: the three results are strictly stable,
-demonstrably not strictly stable, and undecided or unmet assumptions.
-Open <code>info.status</code> for the distinction. For a robust failure
-also inspect its witness. Coefficients are <strong>ascending</strong>;
-[2 3 1] is 2+3s+s². Scalar roots are algebraic similarity classes: they
-need not vanish under point evaluation at the displayed
-representative.</p>
-<h3 id="from-question-to-runnable-code">From question to runnable
-code</h3>
+<p>Unzip to a new folder. Change the MATLAB current folder to the directory containing <code>qstab_setup.m</code>. Run:</p>
+<div class="sourceCode" id="cb4"><pre class="sourceCode matlab"><code class="sourceCode matlab"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="va">qstab_setup</span>(<span class="ss">&#39;Examples&#39;</span><span class="op">,</span><span class="va">true</span>)<span class="op">;</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="va">F</span> <span class="op">=</span> <span class="va">qstab</span>.<span class="va">family</span>(<span class="ss">&#39;polytope&#39;</span><span class="op">,</span>{[<span class="fl">1</span> <span class="fl">1</span>]<span class="op">,</span>[<span class="fl">2</span> <span class="fl">1</span>]})<span class="op">;</span>    <span class="co">% p(s)=s+a, 1 &lt;= a &lt;= 2</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>[<span class="va">tf</span><span class="op">,</span><span class="va">info</span>] <span class="op">=</span> <span class="va">qstab</span>.<span class="va">robuststable</span>(<span class="va">F</span>)<span class="op">;</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="va">tf</span>                                             <span class="co">% 1</span></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="va">info</span>.<span class="va">status</span></span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a><span class="va">R</span> <span class="op">=</span> <span class="va">qstab_guide_example</span>(<span class="ss">&#39;G06&#39;</span>)<span class="op">;</span>                <span class="co">% one checked, headless example</span></span></code></pre></div>
+<p>Use <code>tf==1</code>, <code>tf==0</code>, and <code>isnan(tf)</code>: the three results are strictly stable, demonstrably not strictly stable, and undecided or unmet assumptions. Open <code>info.status</code> for the distinction. For a robust failure also inspect its witness. Coefficients are <strong>ascending</strong>; [2 3 1] is 2+3s+s². Scalar roots are algebraic similarity classes: they need not vanish under point evaluation at the displayed representative.</p>
+<h3 id="from-question-to-runnable-code">From question to runnable code</h3>
 <table>
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 50%" />
-</colgroup>
 <thead>
 <tr class="header">
 <th>Question</th>
@@ -107,8 +50,7 @@ code</h3>
 </thead>
 <tbody>
 <tr class="odd">
-<td>How do I enter quaternion coefficients or select continuous,
-forward, or delay time?</td>
+<td>How do I enter quaternion coefficients or select continuous, forward, or delay time?</td>
 <td>Guide examples G01 and G02</td>
 </tr>
 <tr class="even">
@@ -116,64 +58,40 @@ forward, or delay time?</td>
 <td>G03 · <code>qstab.eig</code>, <code>qstab.eigpairs</code></td>
 </tr>
 <tr class="odd">
-<td>How far can one quaternion move in a fixed direction? What if its
-physical range is bounded?</td>
+<td>How far can one quaternion move in a fixed direction? What if its physical range is bounded?</td>
 <td>G04 and G11 · <code>qstab.raymargin</code></td>
 </tr>
 <tr class="even">
-<td>How do independent component intervals differ from shared
-parameters?</td>
+<td>How do independent component intervals differ from shared parameters?</td>
 <td>G05 · <code>qstab.family</code></td>
 </tr>
 <tr class="odd">
-<td>How can a local enclosure exclude zero when the global one
-cannot?</td>
-<td>G06 and G07 · <a href="docs/papers.md">polytope article and exact
-checks</a></td>
+<td>How can a local enclosure exclude zero when the global one cannot?</td>
+<td>G06 and G07 · <a href="docs/papers.html#earlier-polytope-preprint-and-reproduction">earlier polytope examples and exact checks</a></td>
 </tr>
 <tr class="even">
+<td>How do I reproduce the revised polytope article submitted to JFI?</td>
+<td><code>run_qstab_jfi</code> · <a href="docs/jfi_article.html">JFI scalar study</a></td>
+</tr>
+<tr class="odd">
 <td>How do I inspect a certificate or a destabilising member?</td>
 <td>G08</td>
 </tr>
-<tr class="odd">
-<td>What changes when the perturbation set is a ball instead of a
-box?</td>
+<tr class="even">
+<td>What changes when the perturbation set is a ball instead of a box?</td>
 <td>G09</td>
 </tr>
-<tr class="even">
-<td>How do I plot sampled zero classes or the values of a seeded random
-family?</td>
-<td>G10 · <code>qstab.plotFamilyZeros</code>,
-<code>qstab.plotFamilyValues</code></td>
+<tr class="odd">
+<td>How do I plot sampled zero classes or the values of a seeded random family?</td>
+<td>G10 · <code>qstab.plotFamilyZeros</code>, <code>qstab.plotFamilyValues</code></td>
 </tr>
 </tbody>
 </table>
-<p><code>qstab_guide_example()</code> lists the keys;
-<code>qstab_guide_example('all')</code> executes all eleven in local
-function workspaces. The examples do not write files, download software
-or open figures. To make figures, use the explicit plot calls in the
-guide. To validate a full <strong>native</strong> installation
-separately, use <code>report=run_qstab_public('Figures',false)</code>.
-That acceptance run writes <code>qstab_test_results.zip</code> beside
-the runner; it checks basic graphics even when optional figure export is
-disabled. <a href="verification/VALIDATION.md">Read the validation
-record</a>.</p>
+<p><code>qstab_guide_example()</code> lists the keys; <code>qstab_guide_example('all')</code> executes all eleven in local function workspaces. The examples do not write files, download software or open figures. To make figures, use the explicit plot calls in the guide. To validate a full <strong>native</strong> installation separately, use <code>report=run_qstab_public('Figures',false)</code>. That acceptance run writes <code>qstab_test_results.zip</code> beside the runner; it checks basic graphics even when optional figure export is disabled. <a href="verification/VALIDATION.html">Read the validation record</a>.</p>
 <h3 id="article-citation-and-license">Article, citation and license</h3>
-<p>The companion texts include M. Šebek’s preprint <a
-href="https://doi.org/10.5281/zenodo.24136448"><em>A Sharp Face Theorem
-for Robust Stability of Quaternionic Polynomial Polytopes</em></a>,
-submitted to Automatica, and the manuscript <em>Kharitonov-Type Face
-Reductions and Exact Stability Tests for Quaternionic Interval
-Polynomials</em>. The published technical note <a
-href="https://doi.org/10.5281/zenodo.24389775"><em>Quaternionic Interval
-Polynomials: Worked Examples and Verification Guide</em></a> supplies
-worked examples and verification guidance. The software version and the
-mathematical texts have separate citation records. The package also
-includes methods outside those texts’ scope. <a
-href="docs/papers.md">Polytope research notes</a> · <a
-href="docs/interval_article.md">Interval study and references</a> · <a
-href="CITATION.cff">Cite this version</a> · <a href="LICENSE">MIT
-license</a> · <a href="RELEASE_NOTES.md">Release notes</a>.</p>
-<p>For optional integrations and MathWorks product checks, see <a
-href="docs/installation.md">installation</a>. There is no mandatory
-third-party GitHub download.</p>
+<p>The companion texts include M. Šebek's preprint <a href="https://doi.org/10.5281/zenodo.25250141"><em>Sharp Face Theorems for Robust Stability of Quaternionic Polynomials and Polynomial Matrices</em></a>, version 2.0, submitted to the <em>Journal of the Franklin Institute</em>, and the manuscript <em>Kharitonov-Type Face Reductions and Exact Stability Tests for Quaternionic Interval Polynomials</em>. The published technical note <a href="https://doi.org/10.5281/zenodo.24389775"><em>Quaternionic Interval Polynomials: Worked Examples and Verification Guide</em></a> supplies worked examples and verification guidance. The software version and the mathematical texts have separate citation records. The package also includes methods outside those texts' scope. <a href="docs/papers.html">Polytope research notes</a> · <a href="docs/interval_article.html">Interval study and references</a> · <a href="CITATION.cff">Cite this version</a> · <a href="LICENSE">MIT license</a> · <a href="RELEASE_NOTES.html">Release notes</a>.</p>
+<p>For optional integrations and MathWorks product checks, see <a href="docs/installation.html">installation</a>. There is no mandatory third-party GitHub download.</p>
+<h3 id="acknowledgements">Acknowledgements</h3>
+<p>This work was co-funded by the European Union under the project ROBOPROX (reg. no. CZ.02.01.01/00/22_008/0004590).</p>
+
+</main></body></html>

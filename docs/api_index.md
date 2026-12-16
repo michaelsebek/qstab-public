@@ -81,6 +81,7 @@ Use qualified names, e.g. `help qstab.raymargin`. These entries show the source 
 
 ## Setup, checks and worked examples
 
+- [run_qstab_jfi](reference/support_run_qstab_jfi.md): Recompute the revised JFI scalar article, all 13 numerical comparisons and a separate public-qstab check; export a fresh result ZIP. [Study and exact checks](jfi_article.md).
 - [run_qstab_oneparameter](oneparameter_article.md): Recompute scalar one-parameter article examples and optional exact proofs, with a fresh result ZIP.
 - [test_qstab_oneparameter](reference/support_test_qstab_oneparameter.md): Run numerical, article integration and optional exact regression groups.
 - [plot_qstab_oneparameter](reference/example_plot_qstab_oneparameter.md): Plot saved one-parameter results without rerunning their solvers.

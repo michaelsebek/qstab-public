@@ -1,4 +1,4 @@
-% qstab - Quaternion Stability Toolbox, version 0.20.0.
+% qstab - Quaternion Stability Toolbox, version 0.20.1.
 %
 % Family definitions and exploration (standard MATLAB structs)
 %   family           - Define interval, polytope, affine or one-quaternion uncertainty.
@@ -104,3 +104,5 @@
 %   run_qstab_oneparameter - Current manuscript examples, comparisons and result ZIP.
 %   plot_qstab_oneparameter - Regenerate article illustrations from saved run data.
 %   verify_qstab_oneparameter_identities - Optional symbolic model/identity checks.
+
+% JFI scalar article study: run_qstab_jfi; see docs/jfi_article.html.

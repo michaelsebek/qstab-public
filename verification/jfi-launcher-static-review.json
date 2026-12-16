@@ -1,0 +1,28 @@
+{
+  "scope": "Static wrapper review and supplied native-reference consistency; the new wrapper has not been run in MATLAB here.",
+  "checkerByteIdentical": true,
+  "checkerSha256": "336c4c20bb90d5c41d0ca002ab1c9b19c6010cab266e434d961b9d51c7400297",
+  "referenceShape": [
+    13,
+    8
+  ],
+  "all13ReferenceRowsMatchSuppliedNativeResult": true,
+  "suppliedNativeStatus": "PASS",
+  "suppliedNativeMode": "all",
+  "suppliedNativeRuntime": "24.2.0.2773142 (R2024b) Update 2",
+  "newWrapperRuntimeExecuted": false,
+  "parser": {
+    "name": "MISS_HIT Core",
+    "version": "0.9.44",
+    "grammar": "MATLAB 2022a",
+    "filesAnalyzed": 2,
+    "syntaxErrors": 0,
+    "exitCode": 0,
+    "notNativeRun": true,
+    "lastFilesAnalyzed": [
+      "run_qstab_jfi.m"
+    ]
+  },
+  "wrapperSha256": "a0eb08dd91abec29647ce21d8f826d7f9d794cc2ee46701cbd0934814465cf2f",
+  "lastChange": "Replace isfinite test with isnan/isinf in JSON converter only."
+}

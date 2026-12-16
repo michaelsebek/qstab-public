@@ -1,0 +1,156 @@
+{
+  "schema": "qstab.jfi.native-independent-review.1",
+  "status": "NATIVE_RESULT_ARCHIVE_REVIEW_OK",
+  "archive": {
+    "name": "qstab_jfi_results.zip",
+    "bytes": 268838,
+    "sha256": "3a81c37a3c9aafe6698ec257d32f6f4a997877d59ba00c3420f02b2acb8857c2",
+    "crcOK": true,
+    "entries": [
+      "computed_counts.csv",
+      "console.txt",
+      "jfi_gain_thresholds.pdf",
+      "jfi_gain_thresholds.png",
+      "jfi_operation_counts.pdf",
+      "jfi_operation_counts.png",
+      "reference_counts.csv",
+      "report.json",
+      "report.mat",
+      "report.txt",
+      "values.csv"
+    ]
+  },
+  "run": {
+    "runId": "20261216T102328_tp8ee28139_cb61_4fd7_a0ed_6bbc1d5b45ea",
+    "mode": "all",
+    "version": "0.20.1",
+    "runtime": "24.2.0.2773142 (R2024b) Update 2",
+    "platform": "PCWIN64",
+    "status": "NATIVE_MATLAB_JFI_OK",
+    "ok": true,
+    "numericalArticleComplete": true,
+    "elapsedSecondsBeforeExport": 3.5881927,
+    "originalPaperCalculationSeconds": 1.3479856,
+    "groupSeconds": {
+      "paper": 1.3742647,
+      "qstab": 0.6339494
+    }
+  },
+  "consistency": {
+    "matJsonLeafValuesCompared": 6126,
+    "matJsonDifferences": 0,
+    "emptyMatlabStringsNormalized": 233,
+    "all13RowsAll8CountersMatchReference": true,
+    "csvRows": {
+      "computed_counts.csv": 13,
+      "reference_counts.csv": 13
+    },
+    "valuesCsvRowsChecked": 9,
+    "consoleEqualsReportField": true,
+    "summaryMatchesReport": true
+  },
+  "results": {
+    "mechanical": {
+      "kcrit": 1.3738654350605253,
+      "kbox": 1.586140661634507,
+      "sufficientWindow": [
+        1.486140661634507,
+        1.586140661634507
+      ],
+      "vertex4": [
+        2.8497634154966978e-06,
+        -2.8497534362292853e-06
+      ],
+      "box": [
+        3.0712288859313652e-06,
+        -3.0712178260561274e-06
+      ],
+      "scaledMinima": [
+        4753854.0,
+        682609200.0,
+        1096540000.0,
+        588000000.0,
+        100000000.0
+      ]
+    },
+    "cubicWitness": {
+      "minor": 3455.9999999999877,
+      "residual": 0,
+      "delta5": -43407.17719464002,
+      "abscissa": -0.7869326269360288,
+      "shifted": 0.0030673730639695918
+    },
+    "qstab": {
+      "version": "0.20.1",
+      "citedVersion": false,
+      "nominalChecks": 9,
+      "familyDecision": 1,
+      "familyStatus": "stable",
+      "message": "Every required complete generator subfamily is stable by norm-value zero exclusion; the qB03 four-generator theorem applies.",
+      "processedCells": 411,
+      "processedFacets": 5
+    },
+    "minimumAngularDecisionMargin": 0.00014189487689320046,
+    "angleMarginScope": "Floating-point branch-decision margin; not an exact rational proof."
+  },
+  "environmentRestored": {
+    "path": true,
+    "currentFolder": true,
+    "rng": true
+  },
+  "export": {
+    "ok": true,
+    "status": "EXPORTED_SAVED_JFI_RESULTS",
+    "errors": []
+  },
+  "graphics": [
+    {
+      "stem": "jfi_gain_thresholds",
+      "pngSize": [
+        1400,
+        800
+      ],
+      "pdfPages": 1,
+      "pngSha256": "9b57d3d68675018251454d7ea05472bc5ddf77649d455bfd5862984285eb0f27",
+      "pdfSha256": "c34d513f5c4a00b1234b46861285a75cffd62dd5a02ec3ac8fb8ddf1536f41e8",
+      "visualReview": "Original PNG and Poppler-rendered PDF inspected; legible labels, no clipping or overlap; corresponding plotted data and labels agree."
+    },
+    {
+      "stem": "jfi_operation_counts",
+      "pngSize": [
+        1400,
+        800
+      ],
+      "pdfPages": 1,
+      "pngSha256": "03785d31ec6b833b8c8a71a2c140ac8ebfa5110913b3cb40e78a36036a643e99",
+      "pdfSha256": "958eeabd6890dfcd2371ab56d2a1fe87d32a96d516b27bdd2aca9dc20cab09b5",
+      "visualReview": "Original PNG and Poppler-rendered PDF inspected; legible labels, no clipping or overlap; corresponding plotted data and labels agree."
+    }
+  ],
+  "exactReplay": {
+    "executed": false,
+    "status": "NOT_RUN_BY_MATLAB",
+    "instructions": "docs/jfi_article.md",
+    "note": "The separate Python replay verifies exact rational certificates."
+  },
+  "sourceManifest": {
+    "sourceCount": 223,
+    "hashingAvailable": true,
+    "complete": true,
+    "checkerIntegrity": {
+      "relativePath": "reproducibility/qb03_jfi/matlab/check_JFI_R2.m",
+      "expectedSha256": "336c4c20bb90d5c41d0ca002ab1c9b19c6010cab266e434d961b9d51c7400297",
+      "observedSha256": "336c4c20bb90d5c41d0ca002ab1c9b19c6010cab266e434d961b9d51c7400297",
+      "status": "MATCHED_ORIGINAL"
+    },
+    "comparisonWithDistributedBytes": "Assigned to parent; not independently claimed in this audit."
+  },
+  "reviewScope": "Read-only inspection of supplied native reports, CSV/TXT and figure exports. No MATLAB, Octave, solver, subdivision search or rational-certificate replay was newly executed for this review.",
+  "limitations": [
+    "This report proves completion of the requested JFI workflow, not a fresh run of the entire general qstab regression suite.",
+    "The five-facet qstab count (411 cells) belongs to its separate numerical algorithm, not to the article Table 1 search counts.",
+    "The cubic interior witness violates decay rate sigma=0.79 while retaining negative original spectral abscissa; it is not an unstable Hurwitz witness.",
+    "The reported 3.5881927 seconds ends before graphics/export, so it is not full end-to-end wall time."
+  ],
+  "issues": []
+}
