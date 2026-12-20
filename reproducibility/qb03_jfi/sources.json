@@ -5,7 +5,7 @@
     "author": "Michael Šebek",
     "preprintVersion": "2.0",
     "doi": "10.5281/zenodo.25250141",
-    "status": "Author preprint submitted to the Journal of the Franklin Institute",
+    "status": "Author preprint",
     "pdfSha256": "6d4ee1ff2233204cc016b135ab84cdcd3e5372d1fc265e64262ba658974d9704"
   },
   "origin": {
@@ -13,7 +13,7 @@
     "authorArchiveSha256": "97c4b72e208f29789c42bc58be422152ed9e580d6b24b64bdb645a1c50a51695",
     "member": "Upload/JFI_supplement.zip",
     "memberSha256": "59565b4acdca00d68e406e9ef859f5771de7c2c3a26be57d0edf3f0c0d2bceac",
-    "description": "Original article-specific exact-rational scripts and certificates from the author R2 package. The family in Eq. (35), gain result in Sec. 5.1 and Table 1 also appear in the public JFI preprint version 2.0. All files under source/ are preserved byte for byte."
+    "description": "Original article-specific exact-rational scripts and certificates from the author R2 package. The family in Eq. (35), gain result in Sec. 5.1 and Table 1 also appear in the public preprint version 2.0. All files under source/ are preserved byte for byte."
   },
   "scope": "Exact gain coefficient calculation, geometric and Hurwitz witnesses, and 13 rational cubic certificates. The software core, native MATLAB check and historical qb03 reproduction have separate scope and provenance.",
   "historicalSoftwareUsedInArticle": {

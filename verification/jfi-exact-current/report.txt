@@ -9,7 +9,7 @@ Archived summaries checked: 13
 Complete rational certificates verified: 13
 Fresh subdivision searches reproduced: 0
 Original source files unchanged: True
-Elapsed seconds: 308.744279
+Elapsed seconds: 156.040652
 
 A summary check alone does not verify a certificate or reproduce search costs.
 The triangles case certifies the 20 triangular faces, not their convex hull.

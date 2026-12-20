@@ -5,7 +5,7 @@
 ## Help and calling sequences
 
 ```text
-RUN_QSTAB_JFI Reproduce the scalar examples of the JFI polytope preprint.
+RUN_QSTAB_JFI Reproduce the scalar examples of the polytope preprint, version 2.0.
   R = RUN_QSTAB_JFI runs the two scalar examples, all 13 subdivision
   comparisons, and a separate regression using this public qstab package.
   R = RUN_QSTAB_JFI('all','Plots',true) also exports two numerical figures.
@@ -50,9 +50,9 @@ RUN_QSTAB_JFI Reproduce the scalar examples of the JFI polytope preprint.
   MAT retains the original MATLAB values. Plot failures do not erase results.
 
   Scope
-  The source is preprint version 2.0, DOI 10.5281/zenodo.25250141, submitted
-  to the Journal of the Franklin Institute. The original check_JFI_R2.m is
-  retained unchanged. Its numerical search reconstructs the operation counts
+  The source is preprint version 2.0, DOI 10.5281/zenodo.25250141.
+  The original check_JFI_R2.m is retained unchanged. Its numerical
+  search reconstructs the operation counts
   in double precision; it does not read or prove the rational certificates.
   The qstab regression has its own numerical algorithm and budgets, so its
   cell count is not compared with Table 1. No Python process is launched.

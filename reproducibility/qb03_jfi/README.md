@@ -1,8 +1,7 @@
-# Scalar reproduction for the JFI polytope preprint
+# Scalar reproduction for the polytope preprint, version 2.0
 
 **Michael Šebek, _Sharp Face Theorems for Robust Stability of Quaternionic
-Polynomials and Polynomial Matrices_, author preprint version 2.0, submitted
-to the Journal of the Franklin Institute.**
+Polynomials and Polynomial Matrices_, author preprint version 2.0.**
 [doi:10.5281/zenodo.25250141](https://doi.org/10.5281/zenodo.25250141).
 
 This directory contains the original exact-rational scripts and certificates

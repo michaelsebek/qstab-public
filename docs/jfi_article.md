@@ -1,6 +1,6 @@
-# Reproduce the JFI polytope article
+# Reproduce the scalar polytope examples
 
-This chapter accompanies **qstab 0.20.1** and Michael Šebek's *Sharp Face Theorems for Robust Stability of Quaternionic Polynomials and Polynomial Matrices*, author preprint version 2.0, submitted to the *Journal of the Franklin Institute*: [doi:10.5281/zenodo.25250141](https://doi.org/10.5281/zenodo.25250141). The study covers the scalar computations in Section 5. Theorem 6 for uncertain polynomial matrices is outside the implemented robust family scope.
+This chapter accompanies **qstab 0.20.1** and Michael Šebek's *Sharp Face Theorems for Robust Stability of Quaternionic Polynomials and Polynomial Matrices*, author preprint version 2.0: [doi:10.5281/zenodo.25250141](https://doi.org/10.5281/zenodo.25250141). The study covers the scalar computations in Section 5. Theorem 6 for uncertain polynomial matrices is outside the implemented robust family scope.
 
 ## Start in MATLAB
 
@@ -104,7 +104,7 @@ The complete `run_qstab_jfi('all','Plots',true)` study passed on **16 December 2
 
 The run returned `NATIVE_MATLAB_JFI_OK`, `R.numericalArticleComplete=true` and `EXPORTED_SAVED_JFI_RESULTS`. Both figures were saved as PNG and PDF together with MAT, JSON, TXT and CSV results. The MATLAB path, current folder and random-number state were restored. All 223 recorded MATLAB source hashes match the package used for the run; subsequent release finalization changes only descriptive validation text, documentation and evidence.
 
-The native runner reports `R.exact.status='NOT_RUN_BY_MATLAB'`, as intended. The successful exact rational verification of all thirteen certificates is a separate recorded computation. See the [JFI validation record](../verification/JFI_VALIDATION.md) and [portable native report](../verification/native-matlab-jfi-0.20.1.json) for the numerical results and source identity.
+The native runner reports `R.exact.status='NOT_RUN_BY_MATLAB'`, as intended. The successful exact rational verification of all thirteen certificates is a separate recorded computation. See the [validation record](../verification/JFI_VALIDATION.md) and [portable native report](../verification/native-matlab-jfi-0.20.1.json) for the numerical results and source identity.
 
 ## Run the exact rational verification
 
@@ -160,7 +160,7 @@ Nominal quaternion state matrices and the experimental nominal square polynomial
 
 ## Citation and source identity
 
-The JFI manuscript itself cites [qstab 0.18.0](https://doi.org/10.5281/zenodo.24086085) for the fixed-gain mechanical calculation. That citation describes the software actually used for that calculation. The new scalar study accompanies qstab 0.20.1; a new calculation should cite its own software version, the JFI preprint and any exact certificate material used.
+The version 2.0 preprint cites [qstab 0.18.0](https://doi.org/10.5281/zenodo.24086085) for the fixed-gain mechanical calculation. That citation describes the software actually used for that calculation. The new scalar study accompanies qstab 0.20.1; a new calculation should cite its own software version, the JFI preprint and any exact certificate material used.
 
 The software version and the preprint version have separate identifiers. [CITATION.cff](../CITATION.cff) and [CITATION.bib](../CITATION.bib) contain the current references. The earlier G07 and `reproducibility/qb03` source inventory retain their original manuscript identity. See [the validation record](../verification/VALIDATION.md) for the scope of the available computational evidence.
 

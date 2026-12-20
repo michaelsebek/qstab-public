@@ -1,8 +1,10 @@
-# Validation of the JFI scalar study in qstab 0.20.1
+# Validation of the scalar polytope study in qstab 0.20.1
 
-**The complete qstab 0.20.1 JFI study passed natively on 16 December 2026.**
-The saved result archive binds that run to all 223 delivered MATLAB source
-files. The earlier standalone article check and the independent exact rational
+**The complete qstab 0.20.1 scalar polytope study passed natively on 16 December 2026.**
+The saved result archive binds that run to the 223 MATLAB files distributed with the original v0.20.1 tag.
+The documentation update changes only comments in run_qstab_jfi.m
+and a bibliographic string in src/+qstab/about.m among these files.
+The original MATLAB evidence and source hashes below refer to that tag. The earlier standalone article check and the independent exact rational
 verification retain their separate records below.
 
 ## Complete native MATLAB run
@@ -46,8 +48,7 @@ text-only finalization edits.
 ## Sources and original native MATLAB evidence
 
 The article is Michael Šebek's *Sharp Face Theorems for Robust Stability of
-Quaternionic Polynomials and Polynomial Matrices*, author preprint 2.0,
-submitted to the Journal of the Franklin Institute:
+Quaternionic Polynomials and Polynomial Matrices*, author preprint 2.0:
 [10.5281/zenodo.25250141](https://doi.org/10.5281/zenodo.25250141).
 
 The 24 files in `reproducibility/qb03_jfi/source/` are byte-for-byte copies
@@ -91,7 +92,7 @@ All 13 proof certificates passed in Python 3.12.16 using the standard-library
   vertices, as recorded separately for each certificate;
 - the exact gain coefficients and the two article witnesses.
 
-The run took about 308.74 seconds in this build environment. This is a
+On 20 December 2026 the repeat verification took 156.04 seconds. This is a
 verification duration, not a comparison of the qstab algorithms.
 [Current JSON report](jfi-exact-current/report.json),
 [readable report](jfi-exact-current/report.txt), and

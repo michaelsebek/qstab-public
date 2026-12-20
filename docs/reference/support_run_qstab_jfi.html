@@ -3,7 +3,7 @@
 <h1 id="run_qstab_jfi">run_qstab_jfi</h1>
 <p><a href="../api_index.html">Function index</a> · <a href="../jfi_article.html">Study</a> · <a href="../qstab_manual.pdf">Manual</a> · <a href="../../run_qstab_jfi.m">MATLAB source</a></p>
 <h2 id="help-and-calling-sequences">Help and calling sequences</h2>
-<pre class="text"><code>RUN_QSTAB_JFI Reproduce the scalar examples of the JFI polytope preprint.
+<pre class="text"><code>RUN_QSTAB_JFI Reproduce the scalar examples of the polytope preprint, version 2.0.
   R = RUN_QSTAB_JFI runs the two scalar examples, all 13 subdivision
   comparisons, and a separate regression using this public qstab package.
   R = RUN_QSTAB_JFI(&#39;all&#39;,&#39;Plots&#39;,true) also exports two numerical figures.
@@ -48,9 +48,9 @@
   MAT retains the original MATLAB values. Plot failures do not erase results.
 
   Scope
-  The source is preprint version 2.0, DOI 10.5281/zenodo.25250141, submitted
-  to the Journal of the Franklin Institute. The original check_JFI_R2.m is
-  retained unchanged. Its numerical search reconstructs the operation counts
+  The source is preprint version 2.0, DOI 10.5281/zenodo.25250141.
+  The original check_JFI_R2.m is retained unchanged. Its numerical
+  search reconstructs the operation counts
   in double precision; it does not read or prove the rational certificates.
   The qstab regression has its own numerical algorithm and budgets, so its
   cell count is not compared with Table 1. No Python process is launched.

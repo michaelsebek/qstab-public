@@ -1,6 +1,6 @@
 # Scalar one-parameter article: calculations, certificates and saved results
 
-Version 0.20.0 accompanies Michael Šebek's *Stability Radii of Quaternionic Polynomial Families With One Constant Quaternion Parameter*, supplied revision 7 of 26 November 2026. Submission to *Systems & Control Letters* is planned. This description does not assert journal acceptance or a newly assigned DOI. The manuscript itself is not redistributed.
+Version 0.20.0 accompanies Michael Šebek's *Stability Radii of Quaternionic Polynomial Families With One Constant Quaternion Parameter*, supplied revision 7 of 26 November 2026. The manuscript itself is not redistributed.
 
 ## Run one example or the whole article
 

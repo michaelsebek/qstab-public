@@ -1,8 +1,8 @@
 # Companion papers and reproducible code
 
-## Current polytope preprint: Journal of the Franklin Institute
+## Polytope preprint, version 2.0
 
-**Michael Šebek, “Sharp Face Theorems for Robust Stability of Quaternionic Polynomials and Polynomial Matrices.”** Author preprint, version 2.0, submitted to the *Journal of the Franklin Institute*: [doi:10.5281/zenodo.25250141](https://doi.org/10.5281/zenodo.25250141). This DOI identifies the preprint, not a published journal article. The [JFI scalar study](jfi_article.md) maps the implemented computations to the revised manuscript.
+**Michael Šebek, “Sharp Face Theorems for Robust Stability of Quaternionic Polynomials and Polynomial Matrices.”** Author preprint, version 2.0: [doi:10.5281/zenodo.25250141](https://doi.org/10.5281/zenodo.25250141). This DOI identifies the preprint, not a published journal article. The [Scalar polytope study](jfi_article.md) maps the implemented computations to the revised manuscript.
 
 ```matlab
 qstab_setup('Examples',true);
@@ -17,7 +17,7 @@ assert(R.export.ok && isfile(R.files.zip));
 
 A shared vector of real nonnegative weights defines every coefficient of a polytope member. In the scalar fixed-degree setting, Theorem 2 reduces robust Hurwitz or Schur stability to whole faces of dimension at most three; equivalently, complete hulls of at most four generators suffice. The existing `Reduction='four-generator'` option tests these complete subfamilies after a degree check on the full family. The default method of `qstab.robuststable` is Lyapunov subdivision; use `Method='zeroexclusion'` to select the zero-exclusion route.
 
-The JFI study adds the mechanical gain threshold and the revised cubic decay-rate example. MATLAB calculations in double precision and exact rational certificate verification have distinct purposes and reports. The paper's finite-success result does not guarantee completion under a fixed numerical budget. An exhausted budget remains unresolved.
+The scalar polytope study adds the mechanical gain threshold and the revised cubic decay-rate example. MATLAB calculations in double precision and exact rational certificate verification have distinct purposes and reports. The paper's finite-success result does not guarantee completion under a fixed numerical budget. An exhausted budget remains unresolved.
 
 Theorem 6 concerns uncertain polynomial matrices and is outside the implemented robust family scope. Existing nominal state-matrix and experimental nominal polynomial-matrix functions have their own documented assumptions. The statements about the boundary and full attainable root set in Theorem 2, the extrema in Corollary 5 and the enclosure bound in Proposition 7 do not by themselves define additional public solvers.
 
@@ -25,9 +25,9 @@ The manuscript cites **qstab 0.18.0**, [doi:10.5281/zenodo.24086085](https://doi
 
 ## Earlier polytope preprint and reproduction
 
-**Michael Šebek, “A Sharp Face Theorem for Robust Stability of Quaternionic Polynomial Polytopes.”** Earlier preprint version 1.0, originally submitted to *Automatica*: [doi:10.5281/zenodo.24136448](https://doi.org/10.5281/zenodo.24136448). The material in `reproducibility/qb03` retains the supplied manuscript source version of 6 November 2026, as recorded in [the source inventory](../reproducibility/qb03/sources.json).
+**Michael Šebek, “A Sharp Face Theorem for Robust Stability of Quaternionic Polynomial Polytopes.”** Earlier preprint version 1.0: [doi:10.5281/zenodo.24136448](https://doi.org/10.5281/zenodo.24136448). The material in `reproducibility/qb03` retains the supplied manuscript source version of 6 November 2026, as recorded in [the source inventory](../reproducibility/qb03/sources.json).
 
-These files reproduce the earlier polynomial data. In particular, its last two cubic generators differ from those in JFI equation (35); the stored certificate below does not reproduce the new Table 1. The files and their original source digests are retained.
+These files reproduce the earlier polynomial data. In particular, its last two cubic generators differ from those in equation (35) of version 2.0; the stored certificate below does not reproduce the new Table 1. The files and their original source digests are retained.
 
 | Key | Reproduce | What it shows |
 |---|---|---|
@@ -57,6 +57,6 @@ Run `run_qstab_intervals('all','Plots',true)` after `qstab_setup('Examples',true
 
 ## Scalar one-parameter manuscript
 
-Michael Šebek, **“Stability Radii of Quaternionic Polynomial Families With One Constant Quaternion Parameter”**, supplied manuscript revision 7 (26 November 2026), is the source for the new study. The author plans submission to *Systems & Control Letters*; no journal acceptance, publication or new DOI is asserted here.
+Michael Šebek, **“Stability Radii of Quaternionic Polynomial Families With One Constant Quaternion Parameter”**, supplied manuscript revision 7 (26 November 2026), is the source for the new study.
 
 The [scalar one-parameter chapter](oneparameter_article.md) maps E1–E7, tangency variants and directional diagnostics to executable keys. `run_qstab_oneparameter` retains source rational data, actual results and independent comparisons. The original thirteen-ray/376-check replay, nine global radius certificates and 42 additional identities are preserved separately from the reusable new solvers. The manuscript PDF and private toolbox source are not redistributed in public.

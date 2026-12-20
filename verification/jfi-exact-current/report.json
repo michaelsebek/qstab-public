@@ -2,7 +2,7 @@
   "schema": "qstab.qb03-jfi.exact-report.1",
   "ok": true,
   "status": "EXACT_CERTIFICATES_OK",
-  "startedUTC": "2026-12-15T20:12:59.557987+00:00",
+  "startedUTC": "2026-12-20T14:12:03.099024+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
@@ -85,7 +85,7 @@
           "46930653706240"
         ]
       ],
-      "verification_runtime_s": 0.24015357899952505,
+      "verification_runtime_s": 0.1489787479995357,
       "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
       "endpoint_h": [
         "6",
@@ -162,7 +162,7 @@
           "46930653706240"
         ]
       ],
-      "verification_runtime_s": 1.4057688280008733,
+      "verification_runtime_s": 0.8162889140003244,
       "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
       "endpoint_h": [
         "6",
@@ -239,7 +239,7 @@
           "1015208911499560600231/134217728"
         ]
       ],
-      "verification_runtime_s": 8.792082112999196,
+      "verification_runtime_s": 5.624229372000627,
       "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
       "endpoint_h": [
         "9",
@@ -316,7 +316,7 @@
           "1015208911499560600231/134217728"
         ]
       ],
-      "verification_runtime_s": 9.50886132999949,
+      "verification_runtime_s": 4.653774427999451,
       "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
       "endpoint_h": [
         "9",
@@ -393,7 +393,7 @@
           "4040742371679/4"
         ]
       ],
-      "verification_runtime_s": 15.839593237000372,
+      "verification_runtime_s": 8.098446770999544,
       "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
       "endpoint_h": [
         "9",
@@ -470,7 +470,7 @@
           "4040742371679/4"
         ]
       ],
-      "verification_runtime_s": 10.63836893899861,
+      "verification_runtime_s": 5.3825160739997955,
       "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
       "endpoint_h": [
         "9",
@@ -547,7 +547,7 @@
           "94345515492876580587635675/281474976710656"
         ]
       ],
-      "verification_runtime_s": 24.287371660000645,
+      "verification_runtime_s": 13.751113965000513,
       "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
       "endpoint_h": [
         "9",
@@ -624,7 +624,7 @@
           "94345515492876580587635675/281474976710656"
         ]
       ],
-      "verification_runtime_s": 12.620395899000869,
+      "verification_runtime_s": 6.836874827999964,
       "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
       "endpoint_h": [
         "9",
@@ -701,7 +701,7 @@
           "315968848851985784395664593/1907348632812500"
         ]
       ],
-      "verification_runtime_s": 38.67265844999929,
+      "verification_runtime_s": 23.66513275899979,
       "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
       "endpoint_h": [
         "9",
@@ -778,7 +778,7 @@
           "315968848851985784395664593/1907348632812500"
         ]
       ],
-      "verification_runtime_s": 17.966323845999796,
+      "verification_runtime_s": 9.158973098000388,
       "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
       "endpoint_h": [
         "9",
@@ -855,7 +855,7 @@
           "13582649040821139701/134217728"
         ]
       ],
-      "verification_runtime_s": 134.05307984200044,
+      "verification_runtime_s": 62.369834865000485,
       "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
       "endpoint_h": [
         "9",
@@ -932,7 +932,7 @@
           "13582649040821139701/134217728"
         ]
       ],
-      "verification_runtime_s": 28.81154100099957,
+      "verification_runtime_s": 12.720830131000184,
       "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
       "endpoint_h": [
         "9",
@@ -1009,7 +1009,7 @@
           "2048127312292256943478854975161241069277711826521/30517578125000000000000000000000000000"
         ]
       ],
-      "verification_runtime_s": 5.492825764000372,
+      "verification_runtime_s": 2.6096649390001403,
       "scope": "all initial simplex domains, exact bisection coverage, affine constant coefficient separation at omega=0, exact transformed polynomial identities and strict Bernstein positivity for omega>0, complete frequency coverage through 30, common Cauchy tail bound, stable reference vertices",
       "endpoint_h": [
         "9",
@@ -1036,18 +1036,18 @@
     "author": "Michael Šebek",
     "preprintVersion": "2.0",
     "doi": "10.5281/zenodo.25250141",
-    "status": "Author preprint submitted to the Journal of the Franklin Institute",
+    "status": "Author preprint",
     "pdfSha256": "6d4ee1ff2233204cc016b135ab84cdcd3e5372d1fc265e64262ba658974d9704"
   },
   "sourceInventory": {
-    "sha256": "cd04259c927ebdb924b0d554bdfe23fd84eebd13be031336ea35c1fe080d4e79",
+    "sha256": "666c4b651c70294f2d99a65308d174c297a461deaac80aa710990a3608c3ce99",
     "verifiedFiles": 24,
     "origin": {
       "authorArchive": "JFI_author_package_r2.zip",
       "authorArchiveSha256": "97c4b72e208f29789c42bc58be422152ed9e580d6b24b64bdb645a1c50a51695",
       "member": "Upload/JFI_supplement.zip",
       "memberSha256": "59565b4acdca00d68e406e9ef859f5771de7c2c3a26be57d0edf3f0c0d2bceac",
-      "description": "Original article-specific exact-rational scripts and certificates from the author R2 package. The family in Eq. (35), gain result in Sec. 5.1 and Table 1 also appear in the public JFI preprint version 2.0. All files under source/ are preserved byte for byte."
+      "description": "Original article-specific exact-rational scripts and certificates from the author R2 package. The family in Eq. (35), gain result in Sec. 5.1 and Table 1 also appear in the public preprint version 2.0. All files under source/ are preserved byte for byte."
     }
   },
   "gain": {
@@ -1436,5 +1436,5 @@
     "s3-4_d7_faces.json",
     "s79-100_d8_triangles.json"
   ],
-  "elapsedSeconds": 308.7442789960005
+  "elapsedSeconds": 156.04065158400044
 }

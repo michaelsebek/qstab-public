@@ -39,7 +39,7 @@ references:
   version: '2.0'
   doi: 10.5281/zenodo.25250141
   url: https://doi.org/10.5281/zenodo.25250141
-  notes: Author preprint, version 2.0; submitted to the Journal of the Franklin Institute.
+  notes: Author preprint, version 2.0.
     The DOI identifies the preprint. The current robust polynomial-family routines implement
     scalar methods; the polynomial-matrix extension in Theorem 6 is outside their scope.
 
@@ -52,9 +52,9 @@ references:
   year: 2026
   doi: 10.5281/zenodo.24136448
   url: https://doi.org/10.5281/zenodo.24136448
-  notes: Earlier preprint, version 1.0, submitted to Automatica. Source for the historical
+  notes: Earlier preprint, version 1.0. Source for the historical
     G07 example and reproducibility/qb03 certificate files, which retain their original data.
-    The revised JFI preprint is cited separately above.
+    Version 2.0 is cited separately above.
 
 - type: unpublished
   authors:
@@ -82,4 +82,4 @@ references:
     given-names: Michael
   title: Stability Radii of Quaternionic Polynomial Families With One Constant Quaternion Parameter
   year: 2026
-  notes: Manuscript revision 7 supplied for software verification on 26 November 2026; planned for Systems & Control Letters. No acceptance or DOI is implied.
+  notes: Manuscript revision 7 supplied for software verification on 26 November 2026.
